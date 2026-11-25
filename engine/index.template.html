@@ -97,7 +97,7 @@ footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);paddin
 </ul></details>
 <nav class="jump" aria-label="Jump to a phase" id="jump"><span>Phase</span></nav>
 <div id="phases"></div>
-<footer><div>Links were checked on 16 November 2026. Paper records and DOIs come from PubMed.</div><div>Progress and speed are saved in this browser only.</div><div id="upd"></div></footer>
+<footer><div>Links were checked on 16 November 2026 unless a link shows another date. Paper records and DOIs marked as database records come from PubMed.</div><div>Progress and speed are saved in this browser only.</div><div id="upd"></div></footer>
 </main>
 <script id="course-data" type="application/json">__DATA__</script>
 <script>
@@ -138,7 +138,7 @@ c.addEventListener("click",function(){function ok(){c.textContent="Copied";setTi
 try{navigator.clipboard.writeText(full).then(ok,manual);}catch(e){manual();}});
 n.appendChild(ta);n.appendChild(c);p.appendChild(n);}
 if(it.note){p.appendChild(el("p","note",it.note));}
-if(it.links&&it.links.length){var L=el("div","links");it.links.forEach(function(l){var w=el("div","link"),a2=el("a","btn",l.label);a2.href=l.url;a2.target="_blank";a2.rel="noopener";w.appendChild(a2);w.appendChild(el("span","chk",CHECK[l.check]||""));L.appendChild(w);});p.appendChild(L);}
+if(it.links&&it.links.length){var L=el("div","links");it.links.forEach(function(l){var w=el("div","link"),a2=el("a","btn",l.label);a2.href=l.url;a2.target="_blank";a2.rel="noopener";w.appendChild(a2);w.appendChild(el("span","chk",(CHECK[l.check]||"").replace("16 Nov",l.on||"16 Nov")));L.appendChild(w);});p.appendChild(L);}
 return p;}
 function row(it){var r=el("div","row "+it.track+" k-"+it.kind),cb=el("input"),d=el("details"),s=el("summary"),top=el("span","sline"),filled=false;
 r.id=rid(it.id);cb.type="checkbox";cb.id="cb-"+it.id.replace(".","-");cb.checked=!!store.done[it.id];cb.setAttribute("aria-label","Done: "+it.title);

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-25",
  "preamble": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears.",
  "phases": [
   {
@@ -194,13 +194,20 @@
      "kind": "audiobook",
      "track": "depth",
      "title": "The Information",
-     "source": "James Gleick. About 16 hours",
-     "mins": 990,
+     "source": "James Gleick, read by Rob Shapiro. 16 h 37 min",
+     "mins": 997,
      "why": "The long narrative version of lesson 1.8: Babbage, Shannon, Turing, and the moment biologists realised DNA is a code. Background more than method. Take it if you like history with your ideas.",
-     "links": [],
+     "links": [
+      {
+       "label": "Audiobook listing",
+       "url": "https://www.audiobooksnow.com/audiobook/the-information/318248/",
+       "check": "opened",
+       "on": "25 Nov"
+      }
+     ],
      "pairs": "1.8",
      "pick": false,
-     "note": "No direct link checked yet. Search the title in Libby or Spotify."
+     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible."
     },
     {
      "id": "1.13",
@@ -212,9 +219,10 @@
      "why": "An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.",
      "links": [
       {
-       "label": "Find on YouTube (search)",
-       "url": "https://www.youtube.com/results?search_query=Crash+Course+Computer+Science+playlist",
-       "check": "search"
+       "label": "Playlist on YouTube (episodes 1 to 9 come first)",
+       "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "1.4",
@@ -445,9 +453,10 @@
      "why": "The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Hinton+The+Forward-Forward+Algorithm%3A+Some+Preliminary+Investigations",
-       "check": "search"
+       "label": "Paper on arXiv",
+       "url": "https://arxiv.org/abs/2212.13345",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "2.5",
@@ -469,9 +478,16 @@
      "why": "Part 1 shows mechanical and electronic analog computers at work; part 2 covers analog chips for neural networks. Good pictures for lessons 2.1 and 2.4.",
      "links": [
       {
-       "label": "Find on YouTube (search)",
-       "url": "https://www.youtube.com/results?search_query=Veritasium+analog+computers+future+computers+will+be+radically+different",
-       "check": "search"
+       "label": "Part 1 on YouTube: The Most Powerful Computers You've Never Heard Of",
+       "url": "https://www.youtube.com/watch?v=IgF3OX8nT0w",
+       "check": "opened",
+       "on": "25 Nov"
+      },
+      {
+       "label": "Part 2 on YouTube: Future Computers Will Be Radically Different",
+       "url": "https://www.youtube.com/watch?v=GVsUOuSjvcg",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "2.4",
@@ -918,9 +934,10 @@
      "why": "The best single explanation of how large language models are built, trained and used, end to end. Mostly talk over slides, so it works with the screen in a dashboard mount.",
      "links": [
       {
-       "label": "Find on YouTube (search)",
-       "url": "https://www.youtube.com/results?search_query=Andrej+Karpathy+Deep+Dive+into+LLMs+like+ChatGPT",
-       "check": "search"
+       "label": "Video on YouTube",
+       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.11",
@@ -1012,9 +1029,16 @@
      "why": "The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Attention+Is+All+You+Need+Vaswani+2017",
-       "check": "search"
+       "label": "Paper in the NeurIPS proceedings",
+       "url": "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+       "check": "opened",
+       "on": "25 Nov"
+      },
+      {
+       "label": "Paper on arXiv",
+       "url": "https://arxiv.org/abs/1706.03762",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.9",
@@ -1065,9 +1089,10 @@
      "why": "Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Binarized+Neural+Networks+Courbariaux+Hubara+Bengio+2016",
-       "check": "search"
+       "label": "Paper on arXiv",
+       "url": "https://arxiv.org/abs/1602.02830",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.15",
@@ -1089,9 +1114,16 @@
      "why": "A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Stern+Murugan+Learning+without+neurons+in+physical+systems",
-       "check": "search"
+       "label": "Publisher page (DOI)",
+       "url": "https://doi.org/10.1146/annurev-conmatphys-040821-113439",
+       "check": "opened",
+       "on": "25 Nov"
+      },
+      {
+       "label": "Free preprint on arXiv",
+       "url": "https://arxiv.org/abs/2206.05831",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.17",
@@ -1113,9 +1145,16 @@
      "why": "The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.",
      "links": [
       {
-       "label": "Find on YouTube (search)",
-       "url": "https://www.youtube.com/results?search_query=3Blue1Brown+neural+networks+series",
-       "check": "search"
+       "label": "Playlist on YouTube",
+       "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+       "check": "opened",
+       "on": "25 Nov"
+      },
+      {
+       "label": "Lessons on 3blue1brown.com",
+       "url": "https://www.3blue1brown.com/topics/neural-networks",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.4",
@@ -2289,9 +2328,16 @@
      "why": "You have this one. Stochastic reaction networks that sample from learned probability distributions.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Poole+Chemical+Boltzmann+Machines+2017",
-       "check": "search"
+       "label": "Publisher page (DOI)",
+       "url": "https://doi.org/10.1007/978-3-319-66799-7_14",
+       "check": "opened",
+       "on": "25 Nov"
+      },
+      {
+       "label": "Caltech repository record",
+       "url": "https://authors.library.caltech.edu/records/tgwe9-zwv34",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "3.17",
@@ -2753,9 +2799,10 @@
      "why": "An earlier convolutional DNA network. Compare with item 5.13.",
      "links": [
       {
-       "label": "Find the paper (search)",
-       "url": "https://scholar.google.com/scholar?q=Xiong+Molecular+convolutional+neural+networks+with+DNA+regulatory+circuits+2022",
-       "check": "search"
+       "label": "Publisher page (DOI)",
+       "url": "https://doi.org/10.1038/s42256-022-00502-7",
+       "check": "opened",
+       "on": "25 Nov"
       }
      ],
      "pairs": "5.10",

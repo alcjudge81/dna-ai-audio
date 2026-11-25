@@ -55,8 +55,9 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made
    it, then the item's `why` text, then where the link is ('in this episode's notes and in the course hub'). For papers add the
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.
-4. **Direct links**: items whose link has `check == "search"` (1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37, 5.57) and
-   1.12 (no link) need a verified direct link. Verify by opening the page; never add a link from memory.
+4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
+   5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
+   New links must still be verified by opening the page; never add a link from memory.
 5. **Desk labs**: turn each lab brief into a ready-to-paste prompt for Claude Code plus a starter notebook under `labs/`.
 6. **Depth to consider adding** (verify first): one or two audio-native episodes on analog in-memory or neuromorphic chips for
    Phase 2; recorded talks by Lulu Qian, Erik Winfree and David Soloveichik for Phase 5.
@@ -65,6 +66,8 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 
 ## Rules
 
-- Every external link must be verified before it goes in the syllabus; record how in the link's `check` field.
+- Every external link must be verified before it goes in the syllabus; record how in the link's `check` field, and pass the
+  check date as `on` (for example `"25 Nov"`) when it is not 16 November. `doi()` means the DOI came from PubMed; for a DOI
+  opened directly, use `web("Publisher page (DOI)", url, "opened", date)`.
 - Paper records and DOIs came from PubMed; keep DOI links when citing them.
 - Commit messages end with the session attribution lines in use at the time.

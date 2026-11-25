@@ -9,8 +9,10 @@ NLM_PREAMBLE = ("Audience: a chemical engineer starting a PhD in DNA computing; 
 APPLE_MLG = "https://podcasts.apple.com/podcast/id1204521130"
 APPLE_MOLPIGS = "https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480"
 
-def web(label, url, check="opened"):   # check: opened | indexed | record | pattern | search
-    return {"label": label, "url": url, "check": check}
+def web(label, url, check="opened", on=None):   # check: opened | indexed | record | pattern | search; on: check date if not 16 Nov
+    d = {"label": label, "url": url, "check": check}
+    if on: d["on"] = on
+    return d
 def pm(pmid):   return web("PubMed record", f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", "record")
 def pmc(pid):   return web("Free full text (PMC)", f"https://pmc.ncbi.nlm.nih.gov/articles/{pid}/", "record")
 def doi(d):     return web("Publisher page (DOI)", f"https://doi.org/{d}", "record")
@@ -65,12 +67,12 @@ PHASES = [
        [web("Episode page with player", "https://player.fm/series/in-our-time-science/p-v-np", "indexed")], track="depth", pairs="1.5",
        note="Also in Apple Podcasts under In Our Time: Science."),
    lesson("1.11", "Search, hashing and nearest neighbours", 12, "How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.", track="depth", pairs="1.5"),
-   ext("1.12", "audiobook", "The Information", "James Gleick. About 16 hours", 990,
+   ext("1.12", "audiobook", "The Information", "James Gleick, read by Rob Shapiro. 16 h 37 min", 997,
        "The long narrative version of lesson 1.8: Babbage, Shannon, Turing, and the moment biologists realised DNA is a code. Background more than method. Take it if you like history with your ideas.",
-       [], track="depth", pairs="1.8", note="No direct link checked yet. Search the title in Libby or Spotify."),
+       [web("Audiobook listing", "https://www.audiobooksnow.com/audiobook/the-information/318248/", "opened", "25 Nov")], track="depth", pairs="1.8", note=BOOK_NOTE),
    ext("1.13", "video", "Crash Course Computer Science, episodes 1 to 9", "Crash Course on YouTube", 100,
        "An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.",
-       [yt("Crash Course Computer Science playlist")], track="depth", pairs="1.4", note=YT_NOTE),
+       [web("Playlist on YouTube (episodes 1 to 9 come first)", "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo", "opened", "25 Nov")], track="depth", pairs="1.4", note=YT_NOTE),
   ]},
 
  {"n": 2, "title": "Analog, digital and the physics of computation",
@@ -106,10 +108,10 @@ PHASES = [
    paper("2.13", "Hinton, arXiv (2022)", "The Forward-Forward Algorithm: Some Preliminary Investigations",
        "The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.",
        "Focus on the final sections on analog hardware and mortal computation, and on why the forward-forward rule avoids the needs of backpropagation. Summarise the algorithm itself in two minutes.",
-       [scholar("Hinton The Forward-Forward Algorithm: Some Preliminary Investigations")], track="depth", pairs="2.5"),
+       [web("Paper on arXiv", "https://arxiv.org/abs/2212.13345", "opened", "25 Nov")], track="depth", pairs="2.5"),
    ext("2.14", "video", "Analog computing, parts 1 and 2", "Veritasium on YouTube", 43,
        "Part 1 shows mechanical and electronic analog computers at work; part 2 covers analog chips for neural networks. Good pictures for lessons 2.1 and 2.4.",
-       [yt("Veritasium analog computers future computers will be radically different")], track="depth", pairs="2.4", note=YT_NOTE),
+       [web("Part 1 on YouTube: The Most Powerful Computers You've Never Heard Of", "https://www.youtube.com/watch?v=IgF3OX8nT0w", "opened", "25 Nov"), web("Part 2 on YouTube: Future Computers Will Be Radically Different", "https://www.youtube.com/watch?v=GVsUOuSjvcg", "opened", "25 Nov")], track="depth", pairs="2.4", note=YT_NOTE),
    paper("2.15", "Kempes, Wolpert, Cohen and Pérez-Mercader, Phil. Trans. R. Soc. A 375:20160343 (2017)", "The thermodynamic efficiency of computations made in cells across the range of life",
        "Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.",
        "Focus on: how the authors count bits and energy for translation and replication; how close each sits to the Landauer bound; and why cells pay more than the minimum. End with implications for the energy budget of an engineered molecular computer.",
@@ -165,7 +167,7 @@ PHASES = [
        [web("Audiobook listing", "https://libro.fm/audiobooks/9780593786949-why-machines-learn", "indexed")], track="depth", pairs="3.4", pick=True, note=BOOK_NOTE),
    ext("3.19", "video", "Deep Dive into LLMs like ChatGPT", "Andrej Karpathy on YouTube. About 3.5 hours", 211,
        "The best single explanation of how large language models are built, trained and used, end to end. Mostly talk over slides, so it works with the screen in a dashboard mount.",
-       [yt("Andrej Karpathy Deep Dive into LLMs like ChatGPT")], track="depth", pairs="3.11", pick=True, note=YT_NOTE),
+       [web("Video on YouTube", "https://www.youtube.com/watch?v=7xTGNNLPyMI", "opened", "25 Nov")], track="depth", pairs="3.11", pick=True, note=YT_NOTE),
    ext("3.20", "podcast", "MLG 005, 007, 008 and 015: the statistical ground floor", "Machine Learning Guide. Linear regression, logistic regression, maths, performance", 141,
        "Cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.",
        mlg(5), track="depth", pairs="3.1"),
@@ -177,7 +179,7 @@ PHASES = [
    paper("3.24", "Vaswani et al., NeurIPS (2017)", "Attention Is All You Need",
        "The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.",
        "Focus on: what self-attention computes, in words; why it parallelises better than recurrence; and the parts of a transformer block. Skip the translation benchmarks.",
-       [scholar("Attention Is All You Need Vaswani 2017")], track="depth", pairs="3.9", pick=True),
+       [web("Paper in the NeurIPS proceedings", "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html", "opened", "25 Nov"), web("Paper on arXiv", "https://arxiv.org/abs/1706.03762", "opened", "25 Nov")], track="depth", pairs="3.9", pick=True),
    paper("3.25", "Lillicrap et al., Nature Communications 7:13276 (2016)", "Random synaptic feedback weights support error backpropagation for deep learning",
        "Shows that the backward pass does not need a perfect copy of the forward weights: fixed random feedback still trains a network. One of the results that makes learning in physical hardware look less hopeless.",
        "Focus on: the weight transport problem; how random feedback weights still deliver useful error signals; and what that relaxes for a physical implementation. Keep the equations verbal.",
@@ -185,14 +187,14 @@ PHASES = [
    paper("3.26", "Courbariaux et al., arXiv (2016)", "Binarized Neural Networks",
        "Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.",
        "Focus on: how a network with one-bit weights is trained while keeping hidden full-precision weights; what accuracy is lost; and why this matters for hardware. Keep it brief.",
-       [scholar("Binarized Neural Networks Courbariaux Hubara Bengio 2016")], track="depth", pairs="3.15"),
+       [web("Paper on arXiv", "https://arxiv.org/abs/1602.02830", "opened", "25 Nov")], track="depth", pairs="3.15"),
    paper("3.27", "Stern and Murugan, Annual Review of Condensed Matter Physics 14:417 (2023)", "Learning without neurons in physical systems",
        "A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.",
        "Focus on: what counts as physical learning; local learning rules and the contrast with backpropagation; examples in mechanical, flow and molecular systems; and the limits on what such systems can learn. End with open questions for molecular systems.",
-       [scholar("Stern Murugan Learning without neurons in physical systems")], length="Longer", track="depth", pairs="3.17", pick=True),
+       [web("Publisher page (DOI)", "https://doi.org/10.1146/annurev-conmatphys-040821-113439", "opened", "25 Nov"), web("Free preprint on arXiv", "https://arxiv.org/abs/2206.05831", "opened", "25 Nov")], length="Longer", track="depth", pairs="3.17", pick=True),
    ext("3.28", "video", "Neural networks series", "3Blue1Brown on YouTube", 120,
        "The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.",
-       [yt("3Blue1Brown neural networks series")], track="depth", pairs="3.4"),
+       [web("Playlist on YouTube", "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", "opened", "25 Nov"), web("Lessons on 3blue1brown.com", "https://www.3blue1brown.com/topics/neural-networks", "opened", "25 Nov")], track="depth", pairs="3.4"),
   ]},
 
  {"n": 4, "title": "Building models like BINND, with Claude",
@@ -365,7 +367,7 @@ PHASES = [
    paper("5.37", "Poole et al., DNA 23 (2017)", "Chemical Boltzmann Machines",
        "You have this one. Stochastic reaction networks that sample from learned probability distributions.",
        "Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements.",
-       [scholar("Poole Chemical Boltzmann Machines 2017")], track="depth", pairs="3.17"),
+       [web("Publisher page (DOI)", "https://doi.org/10.1007/978-3-319-66799-7_14", "opened", "25 Nov"), web("Caltech repository record", "https://authors.library.caltech.edu/records/tgwe9-zwv34", "opened", "25 Nov")], track="depth", pairs="3.17"),
    paper("5.38", "arXiv:2409.00034 (2024)", "Neural CRNs: a natural implementation of learning in chemical reaction networks",
        "A proposal for reaction networks that learn by their own dynamics. Theory, and a good map of earlier chemical-learning proposals.",
        "Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need.",
@@ -435,7 +437,7 @@ PHASES = [
    paper("5.57", "Xiong et al., Nature Machine Intelligence 4:625 (2022)", "Molecular convolutional neural networks with DNA regulatory circuits",
        "An earlier convolutional DNA network. Compare with item 5.13.",
        "Focus on: how convolution was implemented; the number of classes; and time per classification.",
-       [scholar("Xiong Molecular convolutional neural networks with DNA regulatory circuits 2022")], track="depth", pairs="5.10"),
+       [web("Publisher page (DOI)", "https://doi.org/10.1038/s42256-022-00502-7", "opened", "25 Nov")], track="depth", pairs="5.10"),
   ]},
 
  {"n": 6, "title": "Toward AI in DNA",
