@@ -51,6 +51,7 @@ def parse(path):
         items.append(("say", voice, text)); items.append(("pause", 0.55))
     return title, items
 def render(script, out, album="DNA Computing Audio Course", track="", speed=1.0, bitrate="48k"):
+    sha = hashlib.sha256(open(script, "rb").read()).hexdigest()  # hashed before parsing: a mid-render edit leaves the MP3 stale, never falsely fresh
     os.makedirs(CACHE, exist_ok=True); rules = load_lexicon(); title, items = parse(script)
     audio, words, synth, t0 = [], 0, 0.0, time.time()
     for it in items:
@@ -73,7 +74,7 @@ def render(script, out, album="DNA Computing Audio Course", track="", speed=1.0,
     subprocess.run(cmd + [part], check=True); os.remove(tmpw); os.replace(part, out)
     dur = len(wav) / SR
     info = {"title": title, "seconds": round(dur), "minutes": round(dur / 60, 1), "words": words, "bytes": os.path.getsize(out),
-            "synth_seconds": round(synth), "wall_seconds": round(time.time() - t0)}
+            "synth_seconds": round(synth), "wall_seconds": round(time.time() - t0), "script_sha256": sha}
     json.dump(info, open(out[:-4] + ".json", "w")); return info
 if __name__ == "__main__":
     import sys; print(json.dumps(render(sys.argv[1], sys.argv[2])))

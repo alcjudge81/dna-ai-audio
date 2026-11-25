@@ -12,7 +12,7 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `engine/briefs_data.py` | `STYLE` (rules for writing lesson scripts) and a brief for every custom lesson and desk lab. |
 | `briefs.md`, `data/syllabus.json` | Generated copies of the two files above. |
 | `scripts/<id>.txt` | Lesson scripts, written for the ear. The script is the master copy; audio is a render of it. |
-| `audio/<id>.mp3` + `.json` | Rendered audio and its duration sidecar. |
+| `audio/<id>.mp3` + `.json` | Rendered audio and its sidecar (duration, word count, and `script_sha256`: the SHA-256 of the script it was rendered from). |
 | `feed.xml`, `index.html`, `cover.jpg` | The podcast feed and public page served by GitHub Pages from `main`. |
 | `site/index.html` | The private course hub (a claude.ai artifact). `data/hub.json` holds its slug. |
 | `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`. |
@@ -33,6 +33,10 @@ Voices: A = `af_heart` (narrator), B = `am_michael` (short questions only). Rend
 1. Write or edit `scripts/<id>.txt` following `STYLE`.
 2. Render: `nohup python3 engine/render_queue.py > /dev/null 2>&1 &` (renders every script without an up-to-date MP3, in order;
    resumable; a `.failed` file marks a script that crashed). A long render needs the session kept alive with foreground waits.
+   An MP3 is up to date when its sidecar's `script_sha256` matches the script's current bytes; file times are ignored, so a fresh
+   clone renders nothing new. `--dry-run` lists what would render and why, without rendering. `--stamp <id>...` records the
+   current hash for an existing MP3 without rendering; use it only for edits that change nothing spoken. A `lexicon.tsv` change
+   does not change any script hash: to re-render an affected lesson, delete its `audio/<id>.mp3`.
 3. `python3 engine/build_feed.py && python3 engine/build_hub.py`
 4. Commit and push `main` (Pages redeploys in a minute or two).
 5. Republish the hub: `site/publish_files.json` lists the files for the artifact publish tool (patch mode, slug in `data/hub.json`).
@@ -56,7 +60,8 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 5. **Desk labs**: turn each lab brief into a ready-to-paste prompt for Claude Code plus a starter notebook under `labs/`.
 6. **Depth to consider adding** (verify first): one or two audio-native episodes on analog in-memory or neuromorphic chips for
    Phase 2; recorded talks by Lulu Qian, Erik Winfree and David Soloveichik for Phase 5.
-7. **Listen-check**: Alex reports mispronounced names; fix in `engine/lexicon.tsv` and re-render those lessons (the cache makes it cheap).
+7. **Listen-check**: Alex reports mispronounced names; fix in `engine/lexicon.tsv` and re-render those lessons by deleting their MP3s
+   (lexicon edits do not change script hashes; the cache makes re-rendering cheap).
 
 ## Rules
 
