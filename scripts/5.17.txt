@@ -1,0 +1,49 @@
+# 5.17 Self-assembly as computation: tiles, nucleation and equilibrium
+
+Every circuit so far has been a sequence of reactions, driven forwards, racing against leak. Now a different idea. Set up a system whose lowest-energy arrangement is the answer to your problem, and then simply let it settle. No gates, no cascade, no restoration. The physics does the computing. This lesson is about three forms of that idea, and about what the three have in common with a kind of neural network you met in phase three.
+
+Quick recall. Why does tethering gates to a surface allow sequences to be reused?
+
+Because a tethered gate only meets its neighbours. Two gates in different places can carry the same sequence without interfering, since they never meet, so the same sequences can be used again elsewhere on the structure.
+
+Start with tile assembly. A tile is a rigid piece of DNA with four edges, each carrying a short single-stranded sticky end, and tiles stick together when their sticky ends match. Now add one condition: a tile attaches firmly only where it can bind to two neighbours at once, and falls off again if it has only one. That single rule turns growth into computation.
+
+Here is why. Picture a surface growing upwards from a starting row. Each new tile sits in a corner, between a tile to its left and a tile below. Which tile fits there is determined by those two edges. So a tile is a rule: given this input on the left and this input below, place this symbol and present these outputs upward and rightward. That is a lookup table, executed by chemistry, and the finished structure is the record of the computation. Erik Winfree proved in nineteen ninety-eight that this kind of assembly can compute anything a general machine can.
+
+The reason it works is the two-neighbour condition, and it is worth seeing what it buys. A single matching sticky end is weak enough to come apart on its own; two are strong enough to stay. So the system corrects most of its own mistakes, because a wrongly placed tile is usually bound by only one edge and leaves again. That is error correction by thermodynamics rather than by circuitry, and it is the family likeness with lesson one point nine's proofreading: a wrong partner has to satisfy two conditions at once.
+
+In twenty nineteen, Woods and colleagues showed how far this can be taken in practice. They built a single set of tiles that could be reprogrammed, by changing only the starting row, to run many different six-bit algorithms. One set of parts, many programs: closer to a processor than to a circuit.
+
+[B] That is computation by growth. How does growth classify a pattern?
+
+This is the part that surprised people, and it comes from nucleation rather than from growth.
+
+Think about how a crystal starts. Before anything can grow, a small cluster has to form by chance and survive, against the free-energy cost of its surface. That barrier is what makes nucleation sensitive: a tiny change in conditions changes the rate enormously, which is why supersaturated solutions can sit for hours and then crystallise all at once.
+
+In twenty twenty-four, Evans, O'Brien, Winfree and Murugan used that sensitivity as a classifier. They designed a set of nine hundred and seventeen tiles that could assemble into three different structures. Which structure nucleates depends on the concentrations of the tiles: the mixture itself is the input, and the structure that appears is the output. They trained the tile design in software, then tested it on eighteen images of thirty by thirty pixels, each image presented as a pattern of tile concentrations. The system recognised which of the three classes each image belonged to.
+
+There is no circuit anywhere in that. No gate, no cascade, no threshold complex. The competition between nucleation pathways does the work that a neural network's weighted sums and thresholds would do. The cost is time: the experiment is an anneal of about a hundred and fifty hours.
+
+Now the third form, and the newest. In September of this year, Stérin, Eshra, Evans, Adio and Woods published what they call a thermodynamically favoured molecular computer. Here the idea is pushed all the way. Instead of driving a system away from equilibrium and guarding it against leak, they arrange the design so that the correct answer is the equilibrium state. The computation is the relaxation.
+
+Their system is scaffolded, so the pieces have places to sit rather than floating freely, and it ran ten different programs, including the addition of two twenty-five-bit numbers. It can be reused dozens of times. Small instances finish in under a minute, which for this field is startling. And it needs no error correction, because the answer is where the system wants to be anyway.
+
+Stop on that last point. Every other design in this phase spends effort fighting leak, because leak pushes the system towards equilibrium and the answer is not there. If the answer is at equilibrium, then leak is no longer an enemy. It is the mechanism.
+
+[B] So what do these three have in common, besides not being circuits?
+
+They are all the same idea in different materials, and the idea has a name you already know from lesson three point seventeen's fourth way.
+
+In each case, the program is an energy landscape. The design fixes the shape of the landscape: which arrangements are low in energy, and which are high. The input sets where the system starts, or which parts of the landscape are available. And the answer is the state the system settles into.
+
+That is exactly what a Hopfield network is. A Hopfield network stores patterns as the minima of an energy function, and recalls one by starting from a corrupted version and letting the state slide downhill into the nearest minimum. It is recall by relaxation, and the patterns are the valleys.
+
+So a tile set with a designed assembly pathway, a nucleation classifier, an equilibrium computer and a Hopfield network are four instances of one architecture. Phase three's energy-based learning rules, Boltzmann machines and equilibrium propagation, are the learning methods that belong to that architecture, which is why those rules are the natural candidates for teaching these systems rather than designing them.
+
+And there is a practical reason to care, beyond the elegance. This family turns the three questions of lesson zero point one inside out. What carries the signal? Not a concentration standing for a value, but the configuration of a structure. How is it kept clean? By the energy gap between right and wrong arrangements, not by thresholds and amplification. What limits its size? Not leak, but how precisely you can shape a landscape with many valleys, and how long relaxation takes as the system grows. Those are different limits, and nobody yet knows where they sit.
+
+Three sentences. Tile assembly computes as it grows, because a tile placed between two neighbours is a lookup-table rule, and the two-neighbour condition corrects most errors thermodynamically; one reprogrammable tile set ran many six-bit algorithms in twenty nineteen. Nucleation can classify without any circuit: in twenty twenty-four, nine hundred and seventeen tiles that can assemble three ways recognised eighteen thirty-by-thirty images from the concentrations alone, over a hundred-and-fifty-hour anneal, and in twenty twenty-six a scaffolded equilibrium computer ran ten programs, including twenty-five-bit addition, reusable dozens of times and needing no error correction. All of these, and a Hopfield network, are the same architecture: the program is an energy landscape and the answer is where the system settles.
+
+[B] Questions. One: why does the two-neighbour rule give tile assembly its own error correction? Two: in the nucleation classifier, what is the input and what is the output? Three: what do the nucleation classifier, the equilibrium computer and a Hopfield network have in common?
+
+---
