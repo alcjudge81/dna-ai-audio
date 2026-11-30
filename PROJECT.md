@@ -47,14 +47,17 @@ Voices: A = `af_heart` (narrator), B = `am_michael` (short questions only). Rend
 Done: syllabus (146 items), briefs for all 50 lessons and 7 desk labs, the tools above, the hub, and 21 lesson scripts (every keystone).
 Scripts written so far are whatever is in `scripts/`. Everything else below is open.
 
+Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item 3) are the only scripts still missing.
+
 ## Remaining work, in order
 
 1. **Render** all scripts in `scripts/`, rebuild feed and hub, push, republish the hub.
 2. **Write the remaining lesson scripts** from their briefs (any lesson id in `briefs_data.py` with no file in `scripts/`).
    Read `STYLE`, the brief, and the two neighbouring scripts first. Facts marked CHECKED in briefs were verified against the papers.
    Do not add figures that are not in the brief unless you verify them.
-   IN PROGRESS (30 November 2026): 27 of 29 written (1.2 to 5.55, in syllabus order; 5.56 and 6.8 remain), three per push; each batch is reviewed,
-   then rendered. Length matches scripts 1.1 and 5.10 at Alex's request: about 1,200 to 1,700 words, the range of the 21 earlier scripts, shorter than STYLE's.
+   DONE on 30 November 2026: all 29 remaining scripts written, so every lesson id in `briefs_data.py` now has a script.
+   Conventions used, worth keeping for the lead-ins and any rewrite:
+   Length matches scripts 1.1 and 5.10 at Alex's request: about 1,200 to 1,700 words, the range of the 21 earlier scripts, shorter than STYLE's.
    Quick recall answers the previous lesson in syllabus order; a core lesson after a depth lesson recalls the previous core lesson.
    Facts used beyond a brief, and how each was checked, are listed in the commit message that added the script.
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made

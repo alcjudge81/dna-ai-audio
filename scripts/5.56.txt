@@ -1,0 +1,67 @@
+# 5.56 Who's who: labs, meetings and how to read the field
+
+Molecular computing is a small field. A few hundred people, perhaps a dozen groups that publish regularly, and three meetings where most of it is discussed. That is good news for someone arriving: you can genuinely know who is doing what within a few months. This lesson is the orientation, and it ends with a way of reading a new paper in ten minutes.
+
+Quick recall. What does an enumerator tell you that your own design notes do not?
+
+Every reaction your design actually permits, including the ones you never intended. Your notes list the reactions you meant to build.
+
+Start with the names you will keep meeting, grouped by what they work on rather than by where they sit.
+
+The enzyme-free strand-displacement line runs through Erik Winfree and Lulu Qian at Caltech. Between them: tile assembly as computation, enzyme-free logic circuits, the toehold rate measurements, the universal-substrate result, seesaw circuits, leakless design, the first DNA neural network, the winner-take-all classifier, learning in the tube, and heat recharging. If you had to read one group's output end to end, it would be this one. Kevin Cherry's name is on the two neural papers, and Tianqi Song's on the recharging work.
+
+The theory side is where you will meet David Soloveichik: what reaction networks can compute, rate independence, leakless design, and the compilation of binary-weight networks into chemistry. Theory in this field is unusually close to experiment, so these papers are worth reading even when you only want to build things.
+
+Seelig's group works on strand displacement aimed at biology: enzyme-free logic, and a classifier that reads gene-expression signatures, which is the diagnostic use where a molecular computer goes somewhere electronics cannot.
+
+The self-assembly and physics line includes Damien Woods, whose group at Maynooth built the reprogrammable tile set and, this year, the equilibrium computer; and Arvind Murugan, who works on learning in physical materials, and co-authored the nucleation classifier with Constantine Evans. Evans's name appears on both the nucleation and the equilibrium papers, which tells you something about how small the field is.
+
+The enzyme school, strongest in Europe and Japan, builds with polymerases, nickases and exonucleases. Okumura's enzymatic neural networks in cell-sized droplets are the example in this course.
+
+The cellular and protein route is a neighbouring field that keeps crossing over. Analog gene circuits, perceptron-like circuits in bacteria, and a protein-level winner-take-all network in mammalian cells. Zibo Chen is one of the people building the designed-protein version, and there is an interview with him in the depth list.
+
+The storage line has two centres you should know. The Microsoft and academic collaboration that produced the large-scale demonstrations, random access and the similarity search. And your own group at NC State, with Albert Keung and Orlin Velev, which produced the store-and-compute engine and the stability work, and where BINND came from.
+
+And the modelling and measurement people: Zhang's hybridisation kinetics, Buterez's simulated-label networks, and Megan Engel, who uses machine learning to build better molecular models rather than to replace them. That last distinction is worth watching, because it is the alternative to the purely data-driven route your own lab took.
+
+[B] Where does all this get discussed?
+
+Three meetings, and one podcast.
+
+The main one is the conference usually called DNA, properly DNA Computing and Molecular Programming. It is annual, the editions are numbered, which is why you will see a paper cited as DNA twenty-three, and its proceedings are published. It is where the theory and the circuits meet.
+
+FNANO, the Foundations of Nanoscience meeting, is the structural side: origami, assembly, materials. More posters, more pictures, more chemistry.
+
+SEED is the synthetic biology meeting, and it is where the cellular and protein routes live.
+
+And the molpigs podcast is a series of long interviews with people in this field. This course has several of its episodes in the depth list, including Tom Ouldridge on the thermodynamics of molecular computing, Dominic Scalise on what a stored-program chemical computer would take, Jacob Majikes on the practical details that decide whether an experiment works, and the panel on the field's own ten-year plan. It is the fastest way to hear how researchers talk when they are not writing a paper.
+
+One more thing about a field this size. Reviewers, collaborators and competitors are largely the same hundred people, which has two consequences. Claims tend to be careful, because everyone will be reading. And a result can take a long time to be replicated, because nobody is racing to redo someone else's experiment. Treat a single demonstration as a single demonstration.
+
+[B] And the reading method?
+
+Ten minutes, three questions, four notes. The three questions are the ones from the first lesson of this course, and the whole point is that they work on any paper in this field.
+
+Question one: what carries the signal? Concentrations of strands? The configuration of a structure? Sequence itself? The answer usually tells you which school the paper belongs to, and which limits apply to it.
+
+Question two: how is the signal kept clean? Look for a threshold, a catalytic step, an energy gap, an error-correcting code, or nothing at all. If a paper has no answer here, it is a demonstration of a mechanism, not a design for a system, and that is worth knowing in the first two minutes.
+
+Question three: what limits its size? Count the distinct species. Note how long one run takes. Find out how many times it can be run. Those three numbers tell you more than the abstract does.
+
+Then four notes to write down, which is where the ten minutes go.
+
+First: the numbers, in the rows of lesson two point ten's scorecard. Species, time per run, reuse, precision, error per step, cost of input and output. Most papers report only some of these, and which ones are missing is informative.
+
+Second: what is demonstrated and what is proposed. A paper may demonstrate a two-layer network on three classes and propose that the approach scales. Both belong in your notes, in different columns.
+
+Third: the comparison. What is this result better than? If the comparison is with the authors' own previous work, that is progress along one line. If it is with nothing, be careful.
+
+Fourth: what it would take to use this. If you wanted to build on it next month, what would you have to buy, make and measure? That is the question that turns reading into work, and it is usually answered in the supplementary material rather than the paper.
+
+A last practical note. The arXiv and bioRxiv versions of these papers appear months before the journal version, the supplementary material is where the real protocol lives, and a group's own website often has the raw data and the code. BINND's code is public, and desk lab five has you run it.
+
+Three sentences. The field is small enough to know: the Caltech strand-displacement line, the theory community, the self-assembly and physics group, the enzyme school, the cellular and protein neighbours, the storage line including your own group, and the modelling people. It meets at the DNA conference, FNANO and SEED, and talks at length on the molpigs podcast. Read any new paper with the three questions, what carries the signal, how is it kept clean, what limits its size, and write down the scorecard numbers, what is demonstrated against what is proposed, the comparison, and what it would take to build on.
+
+[B] Questions. One: which three questions do you ask of any paper in this field? Two: what does it tell you if a paper has no answer to the second question? Three: why should you treat a single demonstration in a small field as a single demonstration?
+
+---

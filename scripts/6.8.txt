@@ -1,0 +1,73 @@
+# 6.8 What would change my mind: milestones and kill criteria
+
+Two years into a project, you have spent a great deal of effort and the result is ambiguous. Is that the signal that you are nearly there, or the signal that the approach does not work? You cannot answer that honestly in the moment, because by then you want one answer. The only way to answer it is to have written down, in advance, the numbers that would settle it. This lesson is about how to write them.
+
+Quick recall. Which three problems does most of the field wait on, and why those?
+
+Predicting cross-binding at scale, circuits that can be run again and again, and error-driven learning in chemistry. Nothing large can be built without predictable binding, nothing iterative without reuse, and nothing can be called training without learning from error.
+
+Start with why advance numbers are necessary, because the reasons are about people and not about chemistry.
+
+The first reason is that your judgment of evidence changes once you have paid for it. After a year of effort, a weak positive result looks encouraging. Before the year, the same result would have looked like nothing.
+
+The second is the drifting target. Without a number written down, success quietly becomes whatever you achieved. You set out to reach a hundred cycles, you reached twenty-two, and the paper reports a twenty-two-cycle system, which is a real result but not the one you were testing for. The danger is not the paper. It is that you no longer know whether the direction is working.
+
+The third is that ambiguity is comfortable. A project that has neither succeeded nor failed can continue indefinitely, and it is the most expensive state a project can be in.
+
+Your own field has a cure for all three, and you have probably already used it. A plant trial is run with acceptance criteria agreed before the trial starts: these are the numbers we need to see, measured this way, over this period, to proceed. And a stage-gate review asks, at each gate, whether the evidence meets the criteria that were set at the previous gate. Nobody thinks this is pessimism. It is what makes it possible to commit real resources to an uncertain thing.
+
+So here is the shape of what to write, in four parts.
+
+Part one: the milestone. A number, a measurement method, and a date. Not better reuse, but: a hundred cycles, with the output within ten percent of its first-cycle value, measured by fluorescence, within eighteen months.
+
+Part two: the kill criterion. The result that would tell you to stop. It is not simply the milestone unmet. It is a statement about the mechanism: if by this date the best achievable is this, and the trend is flat, the approach has a ceiling below what is useful.
+
+Part three: the measurement. Can you measure the thing at all, to the precision the criterion needs? Lesson six point five's advice was to build the measurement first, and this is why: a criterion you cannot measure is not a criterion. If your milestone is five bits of analog accuracy, and your read-out is good to twenty percent, you cannot tell success from failure, and no amount of chemistry will fix that.
+
+Part four: the leading indicator. The milestone is eighteen months away, and you need something to watch in the meantime: a quantity that moves early, in the direction the milestone needs. Not progress towards the goal, but a mechanism-level number, like the drift per cycle, which has to fall for the goal to be reachable.
+
+[B] Show me three.
+
+Three of the ten problems from lesson six point five, with illustrative numbers. These are mine, for the sake of the example. Yours should come from your own reading of what would be useful and what is reachable, and the numbers matter less than the habit.
+
+Problem two, reuse. The published mark is at least sixteen rounds of computation after heat recharging, with more than two hundred species.
+
+A milestone: a hundred rounds, with the output in the hundredth round within ten percent of the first, on a circuit of at least fifty species, inside eighteen months.
+
+A kill criterion: if the number of usable rounds does not get past about thirty, and the loss per round is not falling as the design is improved, then something accumulates every cycle that recharging does not reverse, and the mechanism has a ceiling. Stop, and report the ceiling, because the ceiling is the useful finding.
+
+The leading indicator: not the number of rounds, but the fractional loss of signal per round, measured over the first five. If that number is not falling, a hundred rounds is not coming.
+
+Problem five, error-driven learning. The state of the art is additive: examples are written into concentrations, with no error signal, as in the twenty twenty-five learning network.
+
+A milestone, and the cleanest one in the whole list: accuracy that rises measurably on a second pass through the same training examples. Additive learning cannot do that, because a second pass adds the same thing again. Error-driven learning can. One number, and it distinguishes the two mechanisms.
+
+A kill criterion: if, after you have built something that can make a prediction, compare it with a label, and act on the difference, the second pass gives no improvement beyond the scatter between replicates, and you can show that the comparison step itself is working, then the error signal is being lost somewhere, and you should find out where before continuing.
+
+The leading indicator: the size and reproducibility of the error signal itself, before any learning is attempted. Can you produce a molecular quantity that reliably reflects the difference between a prediction and a label, and is it bigger than your pipetting noise? That is measurable in weeks, and it decides everything downstream.
+
+Problem one, cross-binding prediction at scale. BINND gives a yes-or-no answer for twenty-base strands, trained with twenty-six baits, under one assay, with an area under the curve of zero point eight eight on a random split and much less when trained on only a few baits.
+
+A milestone: keep the area under the curve above, say, zero point eight five on sequences from baits the model never saw, at two lengths, with salt and temperature as inputs.
+
+A kill criterion: if generalising to unseen baits stays near zero point seven however much data and whatever architecture you try, then the measurable signal is largely bait-specific, and a general predictor is not what this assay can support. That is a finding, and it redirects you towards measuring more baits rather than training better models.
+
+The leading indicator: how the unseen-bait score moves as the number of training baits rises. That curve is already visible in BINND's own results, from about zero point five five with very few baits to about zero point eight with eleven, and extending it is a cheap experiment compared with the alternative.
+
+[B] What usually goes wrong with criteria like these?
+
+Four things, and they are all avoidable.
+
+They are set too lenient, so they are met by something that does not matter. The test for this: if you met the criterion, would anyone change what they do?
+
+They are set on the wrong quantity, usually one that is easy to measure rather than one that decides the question.
+
+They move. This is the common one, and the defence is to write them down, dated, where someone else can see them, and to say out loud when you change them and why. Changing a criterion is legitimate; changing it silently is not.
+
+And they are confused with judgments about the researcher. A kill criterion is a statement about a mechanism's ceiling, not about whether you are good at experiments. Keep the two apart, and make sure the criterion is written so that a negative result is a publishable finding about the mechanism, which is lesson six point five's advice to prefer problems where a negative result teaches.
+
+Three sentences. Advance numbers are needed because the value you place on weak evidence rises once you have paid for it, because an unwritten target drifts to whatever you achieved, and because ambiguity is the most expensive state a project can occupy. Write four things: a milestone with a number, a method and a date; a kill criterion stated as a ceiling on the mechanism; a measurement built first and good enough to tell success from failure; and a leading indicator that moves early. Keep criteria strict enough to matter, on the quantity that decides the question, visible and dated so they cannot move quietly, and phrased so that a negative result is a finding about the mechanism rather than a verdict on you.
+
+[B] Questions. One: why must a kill criterion be written before the work starts? Two: what is the difference between a milestone and a leading indicator? Three: for error-driven learning in chemistry, what single measurement would distinguish it from the additive kind?
+
+---
