@@ -1,0 +1,71 @@
+# 4.3 The project workflow, and ten ways it silently goes wrong
+
+A modelling project does not usually fail with an error message. It fails by producing a number that looks good. Ninety-four percent accuracy, a nice curve, a model you believe in, and somewhere in the pipeline a mistake that made the task easier than the real one. This lesson is the order of work that keeps that from happening, and then the ten failures to check for by name.
+
+Quick recall. Under a random split, what has the model already seen in the test set, and what did the harder test show?
+
+It has seen the same bait strands, because every bait appears in millions of pairs, so a random split puts the same baits in training and in test. The harder test, training on only a few baits, scored far worse: around zero point five five with very few, rising to about zero point eight with eleven.
+
+The workflow has thirteen steps. They are in order for a reason, and the order is the useful part.
+
+One: name the decision the model serves. Not the task, the decision. Will this change which strands I order? Will it replace an assay? If no decision changes, you are building a demonstration, and that is fine, but know it.
+
+Two: choose the metric before you look at any results, and make it match the decision. If you will order the top hundred candidates, your metric is how many of that hundred are real, not overall accuracy.
+
+Three: get a baseline. Two of them, in fact. A trivial one, which predicts the majority class or the mean, so you know what zero skill looks like. And a physical or classical one, such as a thermodynamic calculation or a simple distance measure. BINND's physical baselines scored zero point seven three to zero point seven nine, and without them, zero point eight eight would mean nothing.
+
+Four: look at the data. Actually look. Print rows. Check the ranges. Count how many examples each class has, and how many come from each experimental batch.
+
+Five: design the split, and design it before you train anything. Ask what you want the model to generalise to. New sequences? New baits? New assay conditions? Then split along that axis, and not at random. This is the step that most often decides whether your final number means anything, and it is the step most often left to a default.
+
+Six: build the smallest end-to-end version. Load a little data, run a tiny model, compute the loss, produce a prediction, score it. No tuning. The point is to have the whole pipeline running.
+
+Seven: overfit one batch on purpose. Take sixteen examples and train until the loss is almost zero. If it will not go to zero, something is broken, because any reasonable network can memorise sixteen examples. This is the single best test in the whole list, and it takes two minutes.
+
+Eight: scale up. More data, a bigger model, until the training loss comes down properly.
+
+Nine: regularise. Weight decay, dropout, early stopping, as in lesson three point five.
+
+Ten: tune the hyperparameters, on the validation set.
+
+Eleven: test once. One pass, on the test set, at the end. Every extra look makes it a little less of a test.
+
+Twelve: ablate. Remove one ingredient at a time, and see what it was worth. BINND's interleaved encoding deserves exactly this treatment, and its authors did it.
+
+Thirteen: analyse the errors, and log everything. Which cases does it get wrong, and do they have something in common? And record the seed, the configuration and the data version for every run, so that today's number can be reproduced next month.
+
+[B] That is a tidy list. Now the ten failures.
+
+Each one comes with the check that catches it. These are worth knowing by name, because once you can name a failure you spot it in other people's work too.
+
+One: leakage between training and test. The same information, in two places. Nearly identical sequences on both sides of the split, or a column that encodes the answer. The check: measure the similarity between your training and test sets, and ask of every input column whether it could possibly be known before the label is.
+
+Two: labels misaligned after a shuffle or a join. The features of row five with the label of row nine. It is quiet, because the model simply learns less well than it should. The check: carry an identifier alongside the data all the way through, and after every shuffle or merge, pick three rows at random and verify them by hand against the raw source.
+
+Three: evaluating in training mode. Dropout still switching units off, batch normalisation still using the current batch's statistics instead of the stored ones. The score comes out worse, or oddly unstable, for no real reason. The check: one line that puts the model in evaluation mode, and a test that the same input gives the same output twice.
+
+Four: a mismatch between the loss and the output activation. The classic version is applying a sigmoid yourself and then using a loss that expects raw logits, so the squeeze happens twice. Training barely moves. The check: know which your loss function expects, and feed it that.
+
+Five: class imbalance hiding behind accuracy. If one in a hundred pairs binds, a model that always says no is ninety-nine percent accurate. The check: never report accuracy alone on imbalanced data. Report the trivial baseline beside it.
+
+Six: preprocessing fitted on all the data. Computing a mean, a scaling, or a vocabulary over the whole data set before splitting, so the training process has peeked at the test set. The check: fit every transformation on the training part only, and apply it to the rest.
+
+Seven: tuning on the test set. Trying twenty configurations and reporting the best test score. That number is the best of twenty, which is not what a single run would give. The check: two held-out sets, one for tuning, one touched once.
+
+Eight: an input bug that makes the model learn the base rate. A features array that is all zeros, a dataloader returning the same batch every time. The model converges nicely to predicting the overall proportion, and the loss curve looks plausible. The check: step seven. If one batch cannot be overfitted, suspect the input.
+
+Nine: conclusions from one seed. Two architectures differing by half a point, where re-running either with a different random seed moves it by more than that. The check: five seeds, and report the spread, not just the mean.
+
+Ten: a batch or a condition confounded with the label. All the positive examples measured on Tuesday, all the negatives on Wednesday. The model learns the day. This is the one that most often survives all the way to publication, because every purely computational check passes. The check: record the batch, the plate and the date as columns, and test whether a model given only those can predict the label. If it can, your main result is in trouble.
+
+[B] Which of those would you worry about most in this field?
+
+Numbers one and ten. Sequence data are full of near-duplicates, so leakage is the default state unless you work to prevent it, and biological measurements come in batches, so condition is confounded with label unless the design broke the pattern. BINND's authors addressed both: they checked the overlap in short subsequences between their training and test sets, and they measured across twenty-eight conditions in triplicate rather than one.
+
+And here is the DNA bridge, which is really a bench bridge. Every one of these ten failures has an equivalent in experimental work, and you already guard against most of them. Leakage is measuring your calibration standards as unknowns. A confounded batch is running all your controls on one day. Tuning on the test set is choosing which replicate to report. The habits are the same habits. What is different is that software fails silently: a broken experiment usually looks broken, while a broken pipeline usually looks fine. That is why the checks have to be deliberate, and written down in advance.
+
+Three sentences. Work in order: name the decision, fix the metric, get baselines, look at the data, design the split, build the smallest end-to-end version, overfit one batch, then scale, regularise, tune, test once, ablate and analyse. Ten failures produce a good-looking number from a broken model, and each has a cheap check, of which overfitting one batch and recording batch and date as columns are the two that catch the most. In a field full of near-duplicate sequences and batched measurements, leakage and confounding are the default, so the split and the design are where the honesty of the whole project lives.
+
+[B] Questions. One: why overfit one batch on purpose, and what does it rule out? Two: what is wrong with reporting the best test score out of twenty configurations? Three: how would you check whether the experimental batch is confounded with the label?
+
+---

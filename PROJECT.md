@@ -53,7 +53,7 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 2. **Write the remaining lesson scripts** from their briefs (any lesson id in `briefs_data.py` with no file in `scripts/`).
    Read `STYLE`, the brief, and the two neighbouring scripts first. Facts marked CHECKED in briefs were verified against the papers.
    Do not add figures that are not in the brief unless you verify them.
-   IN PROGRESS (30 November 2026): 15 of 29 written (1.2, 1.4, 1.7, 1.8, 1.9, 1.11, 2.1, 2.9, 3.1, 3.2, 3.5, 3.7, 3.9, 3.11, 3.15), in syllabus order, three per push; each batch is reviewed,
+   IN PROGRESS (30 November 2026): 18 of 29 written (1.2, 1.4, 1.7, 1.8, 1.9, 1.11, 2.1, 2.9, 3.1, 3.2, 3.5, 3.7, 3.9, 3.11, 3.15, 3.22, 3.23, 4.3), in syllabus order, three per push; each batch is reviewed,
    then rendered. Length matches scripts 1.1 and 5.10 at Alex's request: about 1,200 to 1,700 words, the range of the 21 earlier scripts, shorter than STYLE's.
    Quick recall answers the previous lesson in syllabus order; a core lesson after a depth lesson recalls the previous core lesson.
    Facts used beyond a brief, and how each was checked, are listed in the commit message that added the script.

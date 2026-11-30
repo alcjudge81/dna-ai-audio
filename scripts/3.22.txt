@@ -1,0 +1,65 @@
+# 3.22 Generative models in brief: autoencoders and diffusion
+
+So far every model in this phase has taken an input and produced a judgment: will these strands bind, which digit is this. Now turn the machine around. Instead of judging a sequence, ask it to propose one. That is what a generative model does, and it is how a good deal of sequence design is now done.
+
+Quick recall. Which of backpropagation's four demands does feedback alignment remove?
+
+The first one: that the backward path must know the forward weights exactly. Feedback alignment sends the error back through fixed, random connections instead, and the forward weights adapt to make use of them.
+
+Start with the simplest generative design, the autoencoder. It is two networks joined back to back. The encoder takes an input and squeezes it down to a short list of numbers, called the latent code. The decoder takes that code and tries to rebuild the original input. The loss is how badly the rebuild differs from what went in, and nothing else. No labels are needed.
+
+The point of the squeeze is that the code is too small to hold everything, so the network has to keep what matters and throw away the rest. If you can rebuild a twenty-base strand from eight numbers, those eight numbers have captured the structure that the strand's bases share.
+
+You know this move. It is principal component analysis with the linear assumption dropped. In fact, an autoencoder with no nonlinearities finds roughly the same subspace that principal components do. The bends let it find curved structure instead of a flat subspace.
+
+Now, an ordinary autoencoder is a compressor, not a generator. Nothing stops its codes from being scattered about with gaps between them, so if you invent a code at random and feed it to the decoder, you may get nonsense.
+
+The variational autoencoder fixes that. During training it asks for two things at once: rebuild the input, and keep the codes close to a simple, tidy distribution, usually a standard bell curve. The second requirement is a penalty added to the loss. Now the code space is populated and smooth, so you can draw a code at random, pass it through the decoder, and get something plausible. And you can walk from one code to another and watch the output change gradually.
+
+The trade is explicit, and it is the recurring trade in this whole family. Push hard on tidiness and you get smooth, plausible, blurry averages. Push hard on reconstruction and you get sharp outputs but a code space with holes.
+
+[B] Where does diffusion come in?
+
+Diffusion comes from asking the problem backwards. Instead of learning to generate in one jump, learn to clean up.
+
+Training looks like this. Take a real example. Add a little random noise. Add a little more. Keep going for many steps until nothing is left but noise. Now train a network to do one step of the reverse: given a noisy version and a note of how noisy it is, predict the noise that was added, so that it can be subtracted. That is an ordinary supervised problem, and the training data make themselves.
+
+To generate, start from pure noise and run the learned cleanup step many times, each time removing a little of what the network thinks is noise. What emerges is a new sample.
+
+Why does that work better than one big jump? Because each step is a small, local correction, and the network never has to produce a whole structure at once. It is the difference between designing a reactor in a single calculation and relaxing a numerical solution step by step towards consistency: the gradual route is much more forgiving.
+
+The third family is autoregressive generation, which you met in phase three as the way language models work. Build the sequence one position at a time, each position conditioned on everything written so far. Training is just next-item prediction on real sequences. Generation is sampling, position by position. It gives you an explicit probability for any sequence, which is useful for scoring, and it is sequential, which makes generation slow for long sequences.
+
+[B] So how are these actually used to propose DNA?
+
+Three patterns, in rising order of ambition.
+
+Pattern one: sample and screen. Train a generative model on sequences of the kind you want, draw a large sample from it, and then filter with a predictor or a physics calculation. The generator supplies candidates that look like the right sort of thing; the filter decides which ones to order.
+
+Pattern two: conditional generation. Give the model a property as well as a sequence during training, and at generation time ask for sequences with a chosen value of that property. In the language of lesson three point eleven, the condition goes into the input.
+
+Pattern three: search in the latent space. Take a trained variational autoencoder, and use its code space as the search space. Because nearby codes decode to similar sequences, you can move smoothly through it with an optimiser, which you cannot do over discrete bases. Then decode what you find.
+
+Now the evaluation pitfalls, which matter more in this corner of machine learning than anywhere else, because a generative model has no accuracy to report.
+
+First pitfall: the model that only remembers. A generator that reproduces its training sequences with small changes will look wonderful by most measures. Always check how similar each proposal is to the nearest training example, and report that.
+
+Second: measuring the wrong thing. Plausible is not the same as good. A sample can match every statistic of the training set and still fail your actual requirement.
+
+Third: judging a generator with the same model that filtered it. If a predictor chose the proposals, that predictor cannot also be the evidence that they are good. You will meet this again in lesson four point fourteen: an optimiser pushed against a predictor finds the predictor's blind spots.
+
+Fourth: no diversity count. A generator can collapse onto a handful of outputs. Count how many genuinely distinct proposals you get, not how many samples you drew.
+
+Fifth, and in this field the big one: no wet-lab check. Every one of these measures is computational. The only real test is whether the proposed sequences do what they were designed to do on the bench.
+
+Now the DNA bridge, and it has two spans.
+
+The first is the practical one. If you ever need a set of strands that are mutually orthogonal, or deliberately cross-reactive, a generative model plus a binding predictor is one route to proposing them, and BINND is the kind of predictor that would do the filtering. That pairing, generate then screen, is the main use of these models in this field today.
+
+The second span is a conceptual one, and it is worth holding loosely. Diffusion generates by letting a system settle, step by step, towards a state the model prefers. That is the same shape as the energy-landscape computing of lesson three point seventeen's fourth way, and as the self-assembly and equilibrium computers of lesson five point seventeen. A structure that grows into its lowest-energy form is doing something with the flavour of a denoising step. The resemblance is a way of thinking, not a result, and nobody has built a chemical diffusion model.
+
+Three sentences. An autoencoder learns to compress and rebuild, and its variational version keeps the code space tidy so that new codes decode to plausible outputs, at the usual cost in sharpness. Diffusion learns one small denoising step and runs it many times from pure noise, and autoregressive models build a sequence one position at a time and give explicit probabilities. In sequence design these are used to sample and screen, to generate under a condition, or to search a smooth latent space, and the pitfalls are memorised training data, the wrong measure, judging proposals with the predictor that chose them, collapsed diversity, and no experiment.
+
+[B] Questions. One: what does the variational autoencoder add to a plain autoencoder, and why? Two: why is learning one denoising step easier than generating in a single jump? Three: name two ways a generative model for sequences can look good and be useless.
+
+---

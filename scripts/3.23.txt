@@ -1,0 +1,59 @@
+# 3.23 Reinforcement learning and evolution as optimisers
+
+Every learning method so far has needed a labelled answer for each example. But a great deal of learning in the world has no labels. You try something, you find out later whether it went well, and you adjust. That setting has its own theory, and so does its cruder cousin, which simply makes many variants and keeps the ones that work. Both matter here, because both can run on hardware that only goes forwards.
+
+Quick recall. Why is learning one denoising step easier than generating in a single jump?
+
+Because each step is a small, local correction, so the network never has to produce the whole structure at once, and the training data for that one step make themselves by adding noise to real examples.
+
+Start with reinforcement learning, in four words: policy, reward, exploration, credit.
+
+A policy is the thing being learned: a rule that looks at the current situation and chooses an action. In a network, the situation goes in and a choice comes out.
+
+A reward is a number that arrives from the environment, sometimes long after the action that earned it. There is no correct action given to you, only a verdict on what happened.
+
+Exploration is the extra ingredient that supervised learning never needs. If the policy only ever does what currently looks best, it never discovers anything better. So it must sometimes act against its own judgment, on purpose. And every time it explores, it gives up reward it could have collected. That is the trade between exploring and exploiting.
+
+Credit assignment is the hard part. A batch ran well. Which of the forty decisions along the way deserve the credit? Reinforcement learning spends most of its machinery on that question, usually by learning a second thing alongside the policy: an estimate of how much future reward a situation is worth. Then each action can be judged against the estimate for the situation it started from, instead of waiting for the end.
+
+You have run this loop by hand. Operating a plant with a long, delayed, noisy measure of goodness, say yield per tonne of feed, with dozens of knobs and one slow measurement, is exactly this problem. And you know the failure modes: a knob you changed last week gets the credit for something this week, and a tweak that helps the measured number quietly costs you somewhere unmeasured.
+
+[B] And the cruder cousin?
+
+Population methods. Genetic algorithms and evolution strategies.
+
+The recipe is short. Keep a population of candidate solutions, each a full set of parameters. Evaluate every one. Keep the better ones. Make new candidates from them, by random change, and in genetic algorithms also by mixing pieces of two parents. Repeat.
+
+Evolution strategies are the tidier version for continuous parameters. Take your current parameters, make a few hundred copies each with a different small random perturbation, evaluate them all, and then step the parameters in the direction that the better-scoring perturbations point. That step is a noisy estimate of the gradient, built entirely out of forward evaluations.
+
+Here is the property that matters for this course. None of these methods ever runs anything backwards. They ask one question of the hardware: given this parameter set and this input, what comes out? Nothing needs to be differentiable. Nothing needs to be stored for a later backward pass. No mirror network is required.
+
+That means they clear all four of backpropagation's demands from lesson three point four. No weight transport, no stored activations, no signed error signals travelling backwards, and no need to apply a precise tiny update to a chosen weight, because a perturbation is applied to all parameters at once and the selection does the rest.
+
+[B] If they're that convenient, why isn't everything trained this way?
+
+Because of what they cost in evaluations. A gradient from backpropagation costs about two or three forward passes and gives you a direction for every one of your millions of parameters at once. A perturbation-based estimate costs one full evaluation per perturbation, and the quality of the estimate falls off as the number of parameters grows. To train a model with millions of parameters this way, you need an enormous number of evaluations, and that is why these methods are mostly used where gradients are unavailable, or where the parameter count is small, or where evaluations happen to be cheap and massively parallel.
+
+And that last clause is the whole reason this lesson is in the course. Molecules are the cheapest, most parallel evaluators anyone has. Lesson three point seventeen made the point as its seventh way: a tube can hold ten to the twelfth variants and evaluate them all at once. Where a chip evaluates variants one after another, a tube evaluates them side by side.
+
+The wet-lab versions have been running for decades, and you know them by their own names.
+
+Directed evolution: make a library of variants of a protein or a nucleic acid, apply a selection that favours the function you want, amplify the survivors, mutate again, and repeat. Rounds are counted in tens, not millions.
+
+SELEX, the method for finding aptamers, is the same loop aimed at binding. Start with a vast random library of strands. Expose them to a target. Wash away what does not stick. Amplify what did. Mutate, and go again.
+
+Set that beside the population recipe and the correspondence is exact. The library is the population. The selection step is the evaluation. Amplification is making copies of the winners. Mutation during amplification is the random change. Each round is one generation.
+
+[B] So the method exists in chemistry already. What is missing?
+
+What is missing is the target. Directed evolution and SELEX optimise a molecule's own function: how tightly it binds, how fast it catalyses. Nobody has used selection to optimise the weights of a molecular computation, where the thing being scored is how well a circuit computed an answer, over many examples.
+
+Three things stand in the way, and they are worth naming because they are the shape of a real research problem. First, the score has to depend on the circuit's behaviour across several different inputs, not on one encounter with one target. Second, the survivors have to be copyable, which means the parameters must live in sequence, not only in concentration, since sequence is what amplification preserves. And third, each round still needs the selection, the amplification and the mixing, so a round costs hours, and the method needs tens of rounds. That is a budget to design against, and it is a far better fit for molecules than a million sequential gradient steps.
+
+Reinforcement learning, for its part, has a quieter place here. Its natural use is not inside the tube but around it: choosing which experiment to run next. That is lesson four point fourteen's territory, where the policy is yours and the reward is what the bench tells you.
+
+Three sentences. Reinforcement learning learns a policy from delayed rewards, and spends most of its machinery on exploration and on deciding which actions earned the reward. Population methods, genetic algorithms and evolution strategies, need only forward evaluations, so they clear all four of backpropagation's demands, at the price of many evaluations and a poor estimate when there are many parameters. Chemistry already runs that loop as directed evolution and SELEX, with rounds counted in tens, and what nobody has yet done is use selection to optimise a computation rather than a molecule's own function.
+
+[B] Questions. One: what does exploration buy, and what does it cost? Two: why do population methods clear all four demands of backpropagation, and what do they pay instead? Three: in the population recipe, what plays the part of the library, the evaluation, and the copying of winners?
+
+---
