@@ -1306,7 +1306,15 @@
      "track": "core",
      "title": "Desk lab 1: a first training loop",
      "mins": 75,
-     "sum": "Train a tiny network on synthetic data in PyTorch, watch the loss, overfit one batch on purpose, then break it three ways and see what each failure looks like."
+     "sum": "Train a tiny network on synthetic data in PyTorch, watch the loss, overfit one batch on purpose, then break it three ways and see what each failure looks like.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.9",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.10",
@@ -1314,7 +1322,15 @@
      "track": "core",
      "title": "Desk lab 2: a mini-BINND on simulated labels",
      "mins": 120,
-     "sum": "Generate random 20-mer pairs, label them with a thermodynamic calculation, encode them the way BINND does, train a small convolutional network and compare it with a Hamming-distance baseline."
+     "sum": "Generate random 20-mer pairs, label them with a thermodynamic calculation, encode them the way BINND does, train a small convolutional network and compare it with a Hamming-distance baseline.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.10",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.11",
@@ -1322,7 +1338,15 @@
      "track": "core",
      "title": "Desk lab 3: evaluate like a reviewer",
      "mins": 120,
-     "sum": "Re-split the data so test sequences are unlike training ones, check for leakage, draw the curves, and test whether the interleaved encoding really helps."
+     "sum": "Re-split the data so test sequences are unlike training ones, check for leakage, draw the curves, and test whether the interleaved encoding really helps.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.11",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.12",
@@ -1330,7 +1354,15 @@
      "track": "core",
      "title": "Desk lab 4: tune and shrink",
      "mins": 90,
-     "sum": "Run an automated hyperparameter search with early stopping, then build a smaller model and plot accuracy against size and speed."
+     "sum": "Run an automated hyperparameter search with early stopping, then build a smaller model and plot accuracy against size and speed.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.12",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.13",
@@ -1338,7 +1370,15 @@
      "track": "core",
      "title": "Desk lab 5: the real thing",
      "mins": 120,
-     "sum": "Clone the BINND repository, run the released model on a bait-by-prey matrix, and reproduce one evaluation figure on a subset of the public data."
+     "sum": "Clone the BINND repository, run the released model on a bait-by-prey matrix, and reproduce one evaluation figure on a subset of the public data.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.13",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.14",
@@ -1357,7 +1397,15 @@
      "track": "depth",
      "title": "Desk lab 6: a neural network made of reactions",
      "mins": 150,
-     "sum": "Simulate a small winner-take-all DNA network as mass-action equations, then train its concentrations by gradient descent through the simulation."
+     "sum": "Simulate a small winner-take-all DNA network as mass-action equations, then train its concentrations by gradient descent through the simulation.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.15",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "4.16",
@@ -2900,7 +2948,15 @@
      "track": "core",
      "title": "Capstone at the desk: a two-page architecture memo",
      "mins": 180,
-     "sum": "Write the case for one architecture, with a resource estimate and kill criteria, and have Claude review it as a sceptical computer architect."
+     "sum": "Write the case for one architecture, with a resource estimate and kill criteria, and have Claude review it as a sceptical computer architect.",
+     "links": [
+      {
+       "label": "Prompt and notebooks on GitHub",
+       "url": "https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/6.6",
+       "check": "record",
+       "on": "30 Nov"
+      }
+     ]
     },
     {
      "id": "6.7",

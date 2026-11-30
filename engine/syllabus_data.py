@@ -31,7 +31,9 @@ def paper(id, cite, title, why, focus, links, length="Default", track="core", pa
             "mins": 30 if length == "Longer" else 18, "why": why, "links": links, "pairs": pairs, "pick": pick,
             "note": note, "nlm": {"format": "Deep Dive", "length": length, "focus": focus}}
 def lab(id, title, mins, sum, track="core"):
-    return {"id": id, "kind": "lab", "track": track, "title": title, "mins": mins, "sum": sum}
+    # Each lab is a folder in the repository: PROMPT.md to paste into Claude Code, starter.ipynb, reference.ipynb.
+    return {"id": id, "kind": "lab", "track": track, "title": title, "mins": mins, "sum": sum,
+            "links": [web("Prompt and notebooks on GitHub", f"https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/{id}", "record", "30 Nov")]}
 
 YT_NOTE = "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
 BOOK_NOTE = "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible."

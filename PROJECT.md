@@ -15,7 +15,9 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `audio/<id>.mp3` + `.json` | Rendered audio and its sidecar (duration, word count, and `spoken_sha256`: the SHA-256 of the script it was rendered from, after `engine/lexicon.tsv` was applied). |
 | `feed.xml`, `index.html`, `cover.jpg` | The podcast feed and public page served by GitHub Pages from `main`. |
 | `site/index.html` | The private course hub (a claude.ai artifact). `data/hub.json` holds its slug. |
-| `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`. |
+| `labs/<id>/` | Desk labs: `PROMPT.md` (paste into Claude Code), `starter.ipynb`, `reference.ipynb`. Generated from `labs/_src/`. |
+| `labs/dnalab.py` | The finished pieces of desk labs 1 and 2 (pair generation, free energies, encodings, the network, the training loop) that later labs import. `labs/_work/` is git-ignored: data, models and Alex's own notes and memo stay there. |
+| `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
 
 Feed address: `https://alcjudge81.github.io/dna-ai-audio/feed.xml` (Apple Podcasts: Library, the three-dot menu, Follow a Show by URL).
 
@@ -66,7 +68,14 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
    5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
    New links must still be verified by opening the page; never add a link from memory.
-5. **Desk labs**: turn each lab brief into a ready-to-paste prompt for Claude Code plus a starter notebook under `labs/`.
+5. **Desk labs**: DONE on 30 November 2026. All seven labs (4.9, 4.10, 4.11, 4.12, 4.13, 4.15, 6.6) have a prompt and a
+   starter and reference notebook under `labs/<id>/`, and each lab item in the syllabus links to its folder on GitHub.
+   Edit `labs/_src/<id>.py` and `<id>.prompt.md`, then `python3 engine/build_labs.py --run`, which rebuilds all 14 notebooks and
+   runs each top to bottom (about 16 minutes on four cores; labs 3 and 4 are the slow ones). All 14 ran clean on 30 November 2026.
+   Labs 1 to 5 build towards BINND: lab 5 clones `github.com/dna-storage/BINND` (MIT) and runs its released weights
+   (`inference_demo/BINND.pt`, 4,467,969 parameters), which gave ROC area 0.881 on 20,000 pairs of the repository's demo test
+   set, against 0.88 in its model card. Labs need `pip install -r labs/requirements.txt` (torch, primer3-py, optuna, scipy,
+   scikit-learn, matplotlib, jupyter); everything runs on a laptop CPU.
 6. **Depth to consider adding** (verify first): one or two audio-native episodes on analog in-memory or neuromorphic chips for
    Phase 2; recorded talks by Lulu Qian, Erik Winfree and David Soloveichik for Phase 5.
 7. **Listen-check**: Alex reports mispronounced names; fix in `engine/lexicon.tsv`, check `render_queue.py --dry-run`, and render:
