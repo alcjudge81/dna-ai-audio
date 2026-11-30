@@ -49,6 +49,7 @@ def build(src):
             else:
                 code = "\n".join(variant(c["lines"], kind)).strip()
                 if code: nb.cells.append(nbformat.v4.new_code_cell(code))
+        for i, c in enumerate(nb.cells): c.id = f"cell{i:03d}"      # deterministic ids, so a rebuild with no change gives no diff
         os.makedirs(f"{LABS}/{lab}", exist_ok=True)
         out = f"{LABS}/{lab}/{'starter' if kind == 'start' else 'reference'}.ipynb"
         nbformat.write(nb, out); made.append(out)
