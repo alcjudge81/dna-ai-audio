@@ -1,0 +1,63 @@
+# 1.2 State, memory and time
+
+Type a number into a calculator. When you press the second digit, the first is still on the screen. Where was it kept? Every gate from the last lesson forgets instantly: its output depends only on what is at its inputs right now. So how does a machine built from forgetful parts remember anything, and how does it know when to look?
+
+Quick recall. Last lesson ended with three questions. Here is the second: in one sentence, what does gain buy you?
+
+Restoration. A gate with gain turns a sloppy input into a clean, full-strength output, so errors are wiped out at every step instead of piling up. Keep gain in mind, because memory is built from it.
+
+Engineers sort circuits into two kinds. In the first kind, the output depends only on the inputs at this moment. An adder is like that. Give it two numbers and the sum appears; take them away and the sum is gone. These are called combinational circuits. In the second kind, the output depends on what happened before. A counter. A calculator display. Every computer's memory. These are called sequential circuits, and they need something the first kind lacks: a state.
+
+The trick that creates state is feedback. Take two inverters, the gates that turn high into low and low into high. Connect the output of the first to the input of the second, and the output of the second back to the input of the first. Now follow a signal round the loop. If the first output is high, the second is low, and that keeps the first one high. Stable. If the first is low, the second is high, and that keeps the first one low. Also stable. The loop has two states, each of which holds itself up, and it will sit in whichever one you put it in for as long as the power is on. That loop is called a latch, and it stores one bit.
+
+[B] Two stable states and a way to flip between them. That sounds like a reactor I know.
+
+It is one. Picture a stirred tank running an exothermic reaction, with a cooling jacket. Plot the heat generated and the heat removed against temperature. Heat generation follows an S-shaped curve. Heat removal is close to a straight line. They can cross three times. The low crossing is a steady state where the reaction barely runs. The high crossing is the ignited state, where it runs hot and fast. The middle crossing is unstable: nudge it either way and the reactor runs off to one of the other two. Now raise the feed temperature slowly. The reactor stays on the low branch until, at the ignition point, it jumps up. Lower the feed temperature again, and it stays up until a different point, extinction, where it falls back. Between those two points, the state of the reactor depends on its history. That is hysteresis, and hysteresis is memory.
+
+The latch and the reactor are the same system in different clothes. Each has a feedback loop whose gain is greater than one around the middle, and that is what makes the middle unstable and pushes the system to one side or the other. This is the link to last lesson. Without gain there is no bistability, and without bistability there is no memory you can trust. A system with a single steady state forgets: whatever you do to it, it relaxes back.
+
+To write a bit, you push the latch past its unstable middle, the way you ignite a reactor by briefly raising the feed temperature. Practical latches have two extra inputs for this: one sets the bit to one, the other resets it to zero.
+
+Now put latches to work. Add a control line that says when the latch may listen to its input and when it must ignore it. The usual version listens at a single instant: the moment the control line rises from low to high. That device is called a flip-flop. Line up thirty-two or sixty-four flip-flops side by side, and you have a register, which holds a whole number. Registers are where a processor keeps the values it is working on right now.
+
+The control line that tells every flip-flop when to listen is the clock: a steady square wave, high, low, high, low, delivered to every flip-flop at the same moment.
+
+[B] Why does everything have to agree? Why not let each part run as fast as it can?
+
+Because gates are fast, but not equally fast. When the inputs to a circuit change, the new values ripple through it, and different paths pass through different numbers of gates and different lengths of wire. For a short while, some outputs have updated and some have not, and the circuit shows values that are simply wrong. Those are called glitches. Worse are races: two signals heading for the same place, where the final state depends on which one arrives first. And a latch that catches a glitch will faithfully remember it.
+
+The clock solves this with a rule that every part obeys. Between ticks, let everything settle. On the tick, everyone samples at once. Then the next round begins. The time between ticks is set by the slowest path through the logic, plus a margin. The clock, in other words, is a global agreement about when values are valid.
+
+You run plants this way already. A batch recipe is a sequence of phases: charge, heat, hold, cool, discharge. The controller does not start cooling the instant the temperature passes a number. It waits until the hold phase is complete, then moves on. Each phase is a state, and the rules for moving from one to the next make the recipe what computer scientists call a finite-state machine.
+
+That pattern is worth naming, because a processor is built on it. A finite-state machine is a register that holds the current state, plus a block of combinational logic that looks at the state and the inputs and works out the next state. On every tick, the next state is loaded into the register. A counter is the simplest example: its next state is its current state plus one. A traffic light is another. A processor, at heart, is a very large one.
+
+You can build logic without a global clock, by having each stage signal to the next when its output is ready. That is called asynchronous logic. It exists, but it is hard to design and harder to check.
+
+Now take all of this into a test tube. A well-mixed tube has no clock. Every reaction whose reactants are present runs at once, from the moment you mix. There is no settling period and no sampling instant. A downstream gate starts responding to a half-finished upstream signal immediately. Races are everywhere.
+
+[B] Then how has anyone built anything sequential in a tube?
+
+There are five strategies, and you will meet each of them again in phase five.
+
+One: avoid the problem. Build circuits with no feedback that run forward once and are read at the end, which is combinational logic in chemical form. Most DNA circuits so far, including the seesaw circuits from last lesson, work this way. You mix, wait for everything to finish, and read.
+
+Two: separate the timescales. Make some reactions much faster than others, so that the fast ones have settled before the slow ones matter. You know this as the quasi-steady-state approximation. Here it becomes a design tool.
+
+Three: make the clock external. Add a set of instruction strands, wait for the reactions to finish, then add the next set, and repeat. The experimenter, or a liquid-handling robot, is the clock. In twenty twenty-three, Wang and colleagues ran programs this way on data held in DNA, stepping every register in the tube through the same instruction at once. Computer architects call that style single instruction, multiple data.
+
+Four: use temperature. Thermal cycling is already a clock. The polymerase chain reaction, which you know as PCR, runs by heating and cooling a tube over and over, and each cycle is one tick. And in twenty twenty-five, Tianqi Song and Lulu Qian showed that a heat ramp can recharge a spent DNA circuit, so a heat cycle can serve as the reset between rounds of computation.
+
+Five: build the clock out of chemistry. A chemical oscillator is a reaction network whose concentrations rise and fall periodically. In twenty seventeen, Srinivas and colleagues built one from strand displacement alone. It is the closest thing the field has to a chemical clock, and like every enzyme-free circuit it runs on fuel strands that are used up.
+
+Finally, memory itself, which is where the DNA bridge is clearest. A molecular system can remember in two very different ways.
+
+The first is concentration: how much of a particular strand is in the tube. That is the latch's kind of memory: live state, easily disturbed. Any stray reaction, any dilution, changes it, and it is gone when the tube is thrown away.
+
+The second is sequence: the order of bases along a strand. Sequence does not drift with the chemistry around it, and kept cold, DNA lasts thousands of years. It is non-volatile, like a disk rather than a register. That makes it the natural storage tier, which is where your lab works, and the next lesson places it in the memory hierarchy. Designs that last will probably use both: sequence for what must be kept, concentration for what is being computed.
+
+Three sentences. Feedback with gain creates two stable states, and a bistable system is a memory, whether it is a pair of inverters or an ignited reactor. A clock is a global agreement about when values are valid, and it exists because signals arrive at different times and would otherwise race. A well-mixed tube has no clock, so molecular designs avoid feedback, separate timescales, step the tube from outside, cycle the temperature, or build an oscillator, and they keep state either in concentrations, which are easily disturbed, or in sequence, which lasts.
+
+[B] Questions. One: what does a latch need, besides feedback, to have two stable states, and what is the reactor version? Two: what goes wrong in a circuit that has no clock? Three: name three ways to give a tube of DNA a sense of time.
+
+---

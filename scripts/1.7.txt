@@ -1,0 +1,49 @@
+# 1.7 Abstraction: building with billions of parts
+
+A modern processor contains tens of billions of transistors. Nobody alive could say what each one is doing. Yet teams of people design chips like that, and the chips work. How do you build reliably with billions of parts you cannot think about one at a time? And why can molecular programmers not yet do the same with a few hundred strands?
+
+Quick recall. What does universality rule out for any new kind of computer?
+
+It rules out computing anything that existing computers cannot. A new substrate changes only how fast, how cheap, how dense, and how much energy. Hold on to that, because it is why this lesson's trick works. If the substrate does not change what can be computed, you are free to hide it.
+
+The trick is layering. Here is the stack in a computer, from the bottom up. Transistors: switches made of silicon. Gates: a few transistors wired so that the group behaves as an AND gate, an OR gate, or an inverter. Blocks: gates wired into adders, registers and memories. The processor: blocks wired into the fetch, decode and execute machine from lesson one point four. The operating system: programs that share the processor, memory and storage among everything else. And programming languages, in which people write what they want done.
+
+Each layer offers a contract to the layer above. The gate's contract says: give me inputs within these voltage ranges, and within this much time I will give you the right output, also within range. The designer one layer up reads the contract and never looks underneath. A programmer writing in a language has no idea which transistors switch, and no need to know. Each layer hides the one below.
+
+You were taught to design plants the same way. Unit operations: a pump, a heat exchanger, a distillation column, each described by its own performance curves. A process engineer puts a pump on the flowsheet because its curve says it delivers this flow at this head. Nobody designs a plant from molecular dynamics. The flowsheet is a layered abstraction: units with contracts, joined by standard interfaces, pipes of standard sizes with flanges that bolt together.
+
+[B] But a pump curve is only roughly right. Why do the contracts in a chip hold so well?
+
+That is exactly the right worry, and in electronics it has a precise answer. The contracts hold because of restoration, from lesson one point one. A gate that snaps sloppy inputs to clean outputs means that small imperfections at one layer never leak upward. The gate above does not need to know whether the gate below was a little slow, a little weak, or a little hot. As long as its input lands inside the accepted range, its output is clean. Restoration is what seals the layers off from one another.
+
+The second ingredient is standard interfaces. Every gate in a family speaks the same voltages and the same timing. So any output can drive any input in that family, and parts can be swapped and combined freely.
+
+Without restoration, errors would compound from layer to layer, and the designer of each layer would have to know the quirks of every layer below. With it, each layer can be designed by people who know only the contract beneath them.
+
+Layering also lets software do most of the design. A chip designer today describes behaviour, not transistors. In a hardware description language, they write the equivalent of: on each clock tick, add these two registers and put the result in that one. Then a chain of tools takes over. Synthesis turns the description into a network of gates. Place and route decides where every gate sits on the chip and how the wires run between them. Simulation checks that the result behaves as described, before anything is made.
+
+At the bottom of that chain sit the design rules. The factory publishes them: wires at least this far apart, at least this wide, these layers overlapping by at least this much. A design-rule checker refuses any layout that breaks them. Obey the rules, and the factory can promise that your chips come out working at a known yield. Design rules are where the physics of manufacturing is turned into a contract.
+
+[B] Does molecular programming have any of this?
+
+More than you might expect, and less than it needs.
+
+It has layers. At the bottom is the sequence level: the actual bases. Above it is the domain level, where a designer thinks in named stretches of sequence, a toehold here, a branch-migration domain there, and reasons about which domains pair with which, without writing down a single base. Above that sit gates, like the seesaw gate, and above those, circuits.
+
+It has compilers and checkers. For seesaw circuits there is a compiler that turns a logic circuit into a list of strands; Thubagere and colleagues used it in twenty seventeen to build large circuits from cheap, unpurified strands. There is Visual DSD, from Microsoft Research, a language and simulator for strand-displacement systems. There is Peppercorn, which takes a set of molecules described at the domain level and works out the reactions they can undergo. There is Nuskell, which compiles a chemical reaction network into a strand-displacement design and checks that the translation is faithful. And to turn domains into real sequences, there is NUPACK, which analyses how a set of strands will pair and designs sequences meant to pair as intended. Lesson five point fifty-five, in the depth track, takes these tools one at a time.
+
+So far the stack looks familiar. Here is what is missing.
+
+First, a characterised parts library. An electronics designer picks a gate from a catalogue with its delay and power written down. A DNA designer picks a gate design whose rate constants depend on the particular sequences, the salt, the temperature, and the other strands in the tube. The contract is not yet reliable enough to stop looking underneath.
+
+Second, a design-rule checker for sequence space. On a chip, two wires far enough apart do not interact. In a tube, every strand can meet every other, and unintended binding, crosstalk, grows with the number of distinct sequences in the tube. Nobody can yet hand you a rule that says: these sequences, at these concentrations, will not interfere. Producing that check is the job a binding predictor like BINND is built for. It takes two sequences and says whether they will bind.
+
+Third, cheap, pure parts. Synthesised strands come with errors, some of them cut short, and purifying them costs money.
+
+The upshot is that the molecular abstraction leaks. A circuit that is correct at the domain level can fail for reasons at the sequence level that the domain level cannot see. In electronics, the leaks are sealed well enough that a programmer never thinks about them. In molecular programming, finding and sealing them is research, and it is the kind of research your lab does.
+
+Three sentences. Digital engineering scales because each layer offers a contract and hides the layer below, and the contracts hold because gates restore their signals and share standard interfaces. Design automation then turns a description of behaviour into a checked chip, with design rules carrying the physics of manufacturing. Molecular programming has the layers and several of the compilers, but lacks a characterised parts library, a design-rule checker for sequence space, and cheap pure strands, so its abstraction still leaks.
+
+[B] Questions. One: what two properties of digital electronics let each layer hide the one below? Two: what would a design-rule checker for DNA have to tell you, and why is it hard? Three: name one layer or tool that molecular programming has, and one thing it lacks.
+
+---

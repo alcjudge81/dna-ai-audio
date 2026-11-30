@@ -53,6 +53,10 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 2. **Write the remaining lesson scripts** from their briefs (any lesson id in `briefs_data.py` with no file in `scripts/`).
    Read `STYLE`, the brief, and the two neighbouring scripts first. Facts marked CHECKED in briefs were verified against the papers.
    Do not add figures that are not in the brief unless you verify them.
+   IN PROGRESS (30 November 2026): 3 of 29 written (1.2, 1.4, 1.7), in syllabus order, three per push; each batch is reviewed,
+   then rendered. Length matches scripts 1.1 and 5.10 (about 1,300 to 1,700 words), shorter than STYLE's range, at Alex's request.
+   Quick recall answers the previous lesson in syllabus order; a core lesson after a depth lesson recalls the previous core lesson.
+   Facts used beyond a brief, and how each was checked, are listed in the commit message that added the script.
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made
    it, then the item's `why` text, then where the link is ('in this episode's notes and in the course hub'). For papers add the
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.

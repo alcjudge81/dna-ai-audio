@@ -1,0 +1,51 @@
+# 1.4 The stored-program machine and the memory hierarchy
+
+Inside a modern computer, the arithmetic is the cheap part. Getting the numbers to the arithmetic costs more time and more energy than doing anything with them. That sounds backwards. How did it come about, and what does it have to do with a strand of DNA sitting in a freezer?
+
+Quick recall. What goes wrong in a circuit that has no clock?
+
+Signals arrive at different times, so outputs glitch and signals race, and a latch can capture a wrong value and keep it. The clock lets everything settle, then has every part sample at once.
+
+Start with the design that almost every computer follows. It carries the name of John von Neumann, whom you will meet again in lesson one point nine, and it has two main parts.
+
+The first is a memory: a long row of numbered boxes, each holding a number. The second is a processor, which does arithmetic and logic on a few numbers at a time, held in its registers. The key idea is in what the memory holds. It holds the data, and it also holds the program. The instructions are just numbers too, stored in the same boxes as everything else.
+
+The processor runs one loop, for ever. Fetch: read the next instruction from memory. Decode: work out what it says. Execute: do it, which usually means fetching some data, doing some arithmetic, and writing a result back. Then fetch the next instruction. That loop is the finite-state machine from last lesson, at the largest scale.
+
+Why keep the program in memory? Because then changing what the machine does is as easy as writing new numbers. The alternative is a machine whose program is fixed in its wiring, and changing the program means rewiring the machine. Storing the program as data is what makes one machine able to run any program, an idea you will meet properly next lesson.
+
+[B] So everything, program and data alike, lives in memory. Then memory had better be fast.
+
+It had better be, and it isn't, at least not all of it. In practice, memory is not one thing. It is a hierarchy of tiers, and the tiers differ enormously in speed. Here are rough access times, from fastest to slowest.
+
+A register, inside the processor: under a nanosecond. A cache, which is a small, fast memory right next to the processor: a few nanoseconds. Main memory, called random-access memory: about a hundred nanoseconds. Flash, as in a solid-state drive: about a hundred microseconds. A spinning disk: about ten milliseconds. Tape, in a robotic library: seconds to minutes. And DNA storage: hours to days.
+
+That range is too wide to feel, so stretch time. Say a register access, call it one nanosecond, took one second instead. Then a cache access takes a few seconds. Main memory takes about a hundred seconds: long enough to make a coffee. Flash takes about a hundred thousand seconds, a little over a day. A disk, about four months. Tape, about thirty years at the quick end. And one access to DNA storage, at an hour, comes out at roughly a hundred thousand years.
+
+Capacity and cost per bit run the other way. The fast tiers are small and expensive per bit. The slow tiers are vast and cheap. DNA is the extreme: about two hundred and fifteen petabytes per gram has been demonstrated, by Erlich and Zielinski in twenty seventeen, and the theoretical ceiling is far higher. A petabyte is a million gigabytes. So again: two hundred and fifteen million gigabytes in a gram.
+
+You know this arrangement from a plant. Nobody keeps the whole inventory at the reactor. There is a small charge vessel beside it, a day tank nearby, a tank farm across the site, and a warehouse beyond that. Each step outward is bigger, cheaper per tonne, and slower to draw from. A computer's memory is laid out the same way, and the art of caching is keeping what you will need next in the day tank.
+
+Now the problem. The processor and the memory are joined by a channel, and every instruction and every number has to come through it. In a modern machine, moving data between memory and processor costs more time and more energy than the arithmetic itself. That is called the von Neumann bottleneck.
+
+Picture a plant whose reactors are fast and cheap, linked to the tank farm by one long transfer line. Add more reactors and nothing improves, because the plant is limited by pumping, not by reaction. Hold-up tanks near the reactors help, until the next batch needs something that isn't in them.
+
+For AI, the bottleneck is severe. A neural network's knowledge lives in its weights, and running the network means using every weight. For a large model, the weights do not fit in the fast tiers, so they have to stream in from main memory on every pass. The arithmetic for each weight is tiny: one multiply and one add. So the speed of the whole job is set not by how fast the processor multiplies, but by how fast memory can deliver weights. That delivery rate is called memory bandwidth, and it is a number to watch in phase three.
+
+[B] So what do engineers do about it?
+
+Three things, in rising order of ambition. First, caches: keep copies of what you will need soon close to the processor. Second, faster memory: graphics processors, the chips that train most AI, are built around memory that can deliver data very quickly. Third, stop moving the data at all, and compute where it sits. That is called in-memory computing. In lesson two point four you will see a grid of resistors that multiplies a matrix by a vector in the very place where the matrix is stored.
+
+Now place DNA. It is the bottom tier: the densest and the slowest. As a plain archive, it would sit below tape, read rarely, holding things that must last.
+
+The interesting question is the one your lab asks. What if you did not have to bring the data up the hierarchy to compute on it? Today, pulling a file out of DNA means amplifying it, sequencing it, which takes hours, decoding it, and only then computing on it in silicon. If the operation could instead happen in the tube, on the molecules where the data already are, the slowest trip in the whole hierarchy is skipped. That is the premise of the Keung lab's store-and-compute work: compute where the data already is. You heard it in the radio segment, and phase five shows what has been done so far.
+
+[B] Isn't that just in-memory computing again, in a different material?
+
+It is the same idea, with a twist worth noticing. In silicon, in-memory computing is a cure for a bottleneck: the trip from main memory to the processor takes a hundred nanoseconds, and you would like to avoid it. For DNA, the trip takes hours. So for the slowest tier, computing in place may not be an optimisation at all. It may be the only way to compute on that data quickly. The slower the storage, the stronger the case for doing the work where the data lives.
+
+Three sentences. A stored-program machine keeps instructions and data in the same memory and runs a loop of fetch, decode and execute. Memory comes in tiers, from registers at under a nanosecond to DNA at hours or days, with capacity and cheapness rising as speed falls. Moving data now costs more than computing with it, which is the von Neumann bottleneck, and DNA's answer is to compute where the data already sit.
+
+[B] Questions. One: what is the von Neumann bottleneck? Two: put these in order from fastest to slowest: flash, DNA, main memory, cache, disk. Three: why does the case for computing inside storage get stronger the slower the storage is?
+
+---
