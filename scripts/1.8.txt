@@ -1,0 +1,55 @@
+# 1.8 Information, noise and error correction
+
+Every channel you have ever used makes mistakes. Phone lines crackle, radio fades, disks have flaws. Yet the files you download arrive exact, bit for bit. How can a noisy channel deliver a perfect copy? And is there a limit to how much a noisy channel can carry?
+
+Quick recall. What would a design-rule checker for DNA have to tell you, and why is it hard to build?
+
+It would have to say which sequences, at which concentrations, will not interfere with one another. It is hard because in a tube every strand can meet every other, and crosstalk grows with the number of distinct sequences. Hold on to that word, interference, because this lesson is about living with noise.
+
+Begin with what information is. Information is a reduction of uncertainty. Before a coin is tossed, you do not know how it will land. Afterwards, someone tells you, and now you do. The amount you learned is measured in bits, and one bit is the answer to a question with two equally likely answers. A fair coin: one bit. A choice among four equally likely options: two bits, because two yes-or-no questions settle it. Among eight: three bits. In general, the number of bits is the logarithm to base two of the number of options: how many times you would have to halve the options to get down to one.
+
+Now load the coin, so that it lands heads nine times in ten. Before the toss you are already fairly sure. Being told heads surprises you very little. Being told tails surprises you a lot, but it rarely happens. Claude Shannon, who founded this subject in nineteen forty-eight, defined the information of a source as its average surprise, and he called it entropy. For the fair coin, the average is one bit per toss. For the nine-in-ten coin it works out to a little under half a bit. That is also the limit for compression: a long record of tosses of that coin can be squeezed to about half a bit per toss, and no further.
+
+[B] Entropy? Is that the same entropy as in thermodynamics?
+
+Same mathematics. Both are an average, over all the possibilities, of the logarithm of how unlikely each one is. In statistical mechanics, the possibilities are the microstates of a system. In Shannon's version, they are the messages a source might send. Lesson two point seven makes the connection physical, when it asks what erasing a bit costs in heat.
+
+Now send bits through a channel that makes mistakes. Say each bit has a one-in-a-hundred chance of being flipped. The naive view is that this channel is simply unreliable: about one bit in a hundred will be wrong, and that is that. Shannon showed something much stranger. Every noisy channel has a definite capacity: a maximum rate at which you can send information with as few errors as you like, by encoding cleverly. Below that rate, any error rate you choose, however tiny, can be reached. Above it, nothing works.
+
+For the channel that flips one bit in a hundred, the capacity works out to about nine tenths of a bit for every bit sent. So you give up about a tenth of the channel to redundancy, and in return you can make the errors as rare as you please.
+
+You know a law with this shape. In distillation there is a minimum reflux ratio. Above it, enough stages will reach any purity you want. Below it, no number of stages will. Channel capacity plays the same part. On one side of it, enough coding buys any reliability you want. On the other side, no code will.
+
+So how do codes do it? By adding redundancy, carefully.
+
+The crudest code is repetition. Send every bit three times and take a majority vote at the far end. One flip in three is corrected, but you have cut your rate to a third.
+
+Next, parity. Add one bit to each block, chosen so that the count of ones is even. A single flip makes the count odd, so you know something went wrong, but not where.
+
+Hamming codes, named after Richard Hamming, whom you will meet again at the end of the course, go one better. They add several parity bits, each checking a different overlapping group, so the pattern of failed checks points at the bit that flipped. Seven bits carry four bits of data and correct any single error.
+
+Reed-Solomon codes work on symbols, groups of bits, rather than single bits. That makes them good at bursts, where a scratch wipes out a run of neighbouring bits, and at erasures, where you know which symbols are missing. They are what lets a scratched compact disc play.
+
+Then fountain codes, which matter most to you. A fountain code turns a file into a stream of packets, each a different mixture of pieces of the file, and it can make as many as you like. Any sufficient set of packets recovers the file. It does not matter which ones arrive, only that enough of them do, like filling a bucket from a fountain without caring which drops you catch. In twenty seventeen, Erlich and Zielinski applied this to DNA, in a scheme called DNA Fountain, and came close to the capacity of the channel. It is the same paper behind the two hundred and fifteen petabytes per gram from lesson one point four.
+
+[B] What does the DNA channel get wrong that a wire doesn't?
+
+More kinds of thing. Substitutions: one base read as another. Insertions and deletions: a base added or dropped, which shifts everything after it, and which most classic codes were never designed for. Whole strands lost: some sequences are made badly or never get read. And uneven copy numbers: some strands are present in many copies, others in few.
+
+So DNA storage uses two layers of code. An inner code, inside each strand, deals with errors within the strand. An outer code, across strands, recovers strands that went missing altogether; a fountain code is one choice for this layer. And the redundancy you pay for is not only extra bases. It is also sequencing depth: reading each strand many times over so that a consensus can be taken. Depth costs money and time, so it is part of the price of the code.
+
+Last, the analog side, and this is the DNA bridge for computing rather than storage. A DNA circuit's signal is a concentration, and a concentration is an analog value. How many bits can one analog value carry?
+
+The rule is the one this lesson began with: the number of bits is the logarithm to base two of the number of levels you can reliably tell apart. And the number of levels is roughly the full range divided by the blur that noise puts on the signal.
+
+Take a signal whose power is a hundred times the power of its noise. Power goes as the square of amplitude, so the signal is about ten times the size of the noise, and you can tell about ten levels apart. That is about three point three bits.
+
+Now take a concentration that you know to plus or minus five percent. Divide the full range into steps ten percent wide, and you get about ten levels: again, a little over three bits.
+
+So a concentration in a tube, known to five percent, carries a little over three bits. Compare a single number in a laptop, which carries thirty-two or sixty-four. That small number comes back in lesson two point two, where it sets the price of precision, and again in phase three, when you ask how many bits a neural network really needs.
+
+Three sentences. Information is a reduction of uncertainty, measured in bits, and entropy is the average surprise of a source. A noisy channel still has a definite capacity, and codes, from repetition through Hamming and Reed-Solomon to fountain codes, buy reliability with redundancy up to that limit, with DNA needing inner codes, outer codes and sequencing depth because it garbles bases and loses whole strands. One analog value carries the logarithm of its distinguishable levels, so a concentration known to five percent holds a little over three bits.
+
+[B] Questions. One: why does a fair coin carry one bit, and a loaded coin less? Two: what can a fountain code do that a repetition code cannot? Three: how many bits does a concentration known to plus or minus five percent carry, and why?
+
+---

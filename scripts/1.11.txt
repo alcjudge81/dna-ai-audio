@@ -1,0 +1,47 @@
+# 1.11 Search, hashing and nearest neighbours
+
+Your lab notebook has a thousand pages, and you want the page where you tried a particular buffer. If you know the date, and the notebook is in date order, you find it in seconds. If all you remember is the buffer, you have to read every page. Computers face that problem constantly, and the solutions they found have a molecular twin that you will work with directly.
+
+Quick recall. What does kinetic proofreading spend, and what does it buy?
+
+It spends energy, and time, on an irreversible delay. It buys accuracy: a wrong partner has to survive two chances to leave, so in the ideal case the error rate is squared.
+
+Start with the plainest way to find something: look at every item until you hit it. That is linear search, and its cost grows in proportion to the number of items. A million items, up to a million looks.
+
+If the items are sorted, you can do far better. Look at the middle one. Your target is either before it or after it, so half the list is gone. Look at the middle of what is left, and halve again. That is binary search. A million items take about twenty looks. A billion take about thirty. It is the logarithm from lesson one point eight again: the number of halvings it takes to get down to one.
+
+The price is that the data must be kept sorted, and sorted by the thing you search on. A notebook in date order is no help when you are searching by buffer.
+
+Now a cleverer idea: compute where an item lives from the item itself. Take the key, say the name of a buffer, and feed it through a hash function: a fixed recipe that scrambles the key into a number, which you use as the number of a storage box. Put the item in that box. To find it later, compute the same number and go straight to the box. One look, whether you hold a thousand items or a billion. That is a hash table.
+
+[B] What if two keys scramble to the same box?
+
+That is called a collision, and it is fine. Each box holds a short list, and a good hash function spreads keys so evenly that the lists stay short. Think of a sample store where the shelf for every sample is worked out from its name by a fixed rule. Anyone can walk straight to the right shelf, and if two samples share a shelf, there are only a couple to check.
+
+Hardware goes one step further. An ordinary memory takes an address and returns what is stored there. A content-addressable memory works the other way round: you give it the content, and it compares that against every stored entry at the same moment and tells you where it is. Network routers use this to decide where each packet goes. The catch is that every stored entry needs its own comparison circuit, which makes it a costly kind of memory.
+
+All of this finds exact matches. Very often, though, what you want is the most similar item, not an identical one.
+
+In one dimension, that is easy: sort the items and look either side of the query. In two or three dimensions, you can divide space into boxes and search the query's box and its neighbours. But modern data are described by hundreds of numbers: an image, a sequence, a document, each a point in a space of hundreds of dimensions. And there, geometry turns strange. The number of neighbouring boxes you would have to check grows exponentially with the number of dimensions, and points spread out so that nearly everything is about the same distance from everything else. Exact nearest-neighbour search slides back towards reading every item.
+
+The way out is to accept an answer that is close, not guaranteed best. Locality-sensitive hashing turns the hash idea inside out. An ordinary hash function sends similar keys to unrelated boxes. A locality-sensitive one is designed so that similar items tend to land in the same box. Here is one recipe. Slice the space with a random flat plane, and record which side of it each point falls on. Do that with a dozen random planes. Two points that are close together will usually fall on the same side of most planes, so they usually end up with the same pattern, and the pattern is the box. Look only in the query's box, and you will usually find a near neighbour, fast.
+
+This is the machinery behind what are called vector databases. A neural network turns each item into a list of numbers, called an embedding, placed so that similar items sit close together. The database answers a query by approximate nearest-neighbour search. In modern AI, this is how a language model is handed the right documents: turn the question into a vector, fetch the stored passages nearest to it, and put them in front of the model. That is called retrieval, and you will meet it again in phase three.
+
+[B] And the molecular twin?
+
+Hybridisation. A probe strand needs no address. It finds its complement by sequence, wherever in the tube it is, and it is tested against every molecule in the tube at once: ten to the fifteenth of them is an ordinary number for a tube. That is a content-addressable memory with no comparison circuits to build. The comparison is the chemistry.
+
+Primers for the polymerase chain reaction are keys. In DNA storage, each file carries short address sequences at its ends, and a matching pair of primers copies that file and leaves the others alone. That is lookup by content, with base pairing choosing the box.
+
+And similarity search has been done too. In twenty twenty-one, Bee and colleagues trained a neural network to turn images into DNA sequences, so that similar images got sequences that bind to each other. A query image becomes a probe, and the probe pulls out the stored records most like it. Their database held one point six million images. That is locality-sensitive hashing done by hybridisation: the network plays the part of the hash function, and the chemistry does the comparing, across all one point six million records at once.
+
+[B] If the tube compares everything at once, where's the catch?
+
+Two catches, and they are exactly what your lab measures. The first is time. A computer's lookup takes nanoseconds. A lookup in a tube waits for hybridisation, which takes seconds to hours, depending on concentrations. The second is specificity. A probe meant to bind close matches also binds, a little, to sequences that are only somewhat similar, and sometimes to ones that are not similar in the way the encoding intended. Whether the scheme works depends on knowing which pairs of sequences bind and which do not. And that is the question BINND answers: given two strands, will they bind?
+
+Three sentences. Sorting makes search logarithmic, hashing makes it a single look by computing the address from the content, and content-addressable memory compares a query against everything at once. Finding the most similar item is hard in many dimensions, so practical systems use approximate methods like locality-sensitive hashing, which is how vector databases and retrieval work. Hybridisation is a physical lookup by content across ten to the fifteenth molecules at once, and its price is reaction time and specificity, which is what a predictor like BINND is built to measure.
+
+[B] Questions. One: why does a hash table not slow down as it grows? Two: why is nearest-neighbour search hard in many dimensions, and what is the way out? Three: in the twenty twenty-one similarity search, what played the part of the hash function, and what did the comparing?
+
+---

@@ -1,0 +1,57 @@
+# 1.9 Reliable computing from unreliable parts
+
+In nineteen fifty-six, John von Neumann asked a question that every builder of molecular circuits now faces. If every part of a machine fails some of the time, can the machine as a whole still compute reliably, for as long as you like? The answer is yes, with conditions. And biology found its own version of the answer long before anyone asked.
+
+Quick recall. How many bits does a concentration known to plus or minus five percent carry, and why?
+
+A little over three. Steps ten percent wide divide the full range into about ten distinguishable levels, and the logarithm to base two of ten is about three point three.
+
+Start with von Neumann's setting. Imagine gates that each give the wrong output some small fraction of the time, at random. Chain a thousand of them and, left alone, an error somewhere is almost certain, and it travels on through everything downstream.
+
+His answer has two parts. The first is redundancy: carry every signal on a bundle of several wires instead of one, each computed by its own gate. The second is what he called restoring organs: every so often, take a majority vote across the bundle and send the winner forward on all the wires. As long as most copies are right, the vote is right, and the bundle leaves the restoring organ cleaner than it went in.
+
+Then comes the key result, which is a threshold. If the error rate of each gate is below a certain value, you can run a computation as long as you like, with an overall error as small as you like, by adding enough redundancy. You pay an overhead in extra parts, but the computation never has to fail. Above the threshold, errors win, whatever you do.
+
+[B] Why should there be a threshold at all? Why doesn't voting always help?
+
+Do the sum for a vote of three. Say each copy is wrong one time in a hundred. The vote is wrong only if at least two of the three copies are wrong together, and that happens about three times in ten thousand. One vote has made the signal about thirty times cleaner. Now say each copy is wrong four times in ten. Two or more wrong out of three then happens about a third of the time, barely better than a single copy. And at one in two, the vote is no better than a coin. Voting multiplies small error rates down and leaves large ones where they were. That is the threshold. And in von Neumann's full version, the voting gates themselves are unreliable too, which pulls the threshold lower still.
+
+You know this from plant safety as two-out-of-three voting. A safety system that trips a reactor on high pressure does not trust a single transmitter. It reads three, and acts on the majority, so that one failed transmitter neither trips the plant for nothing nor leaves it blind.
+
+Modern computers use the same idea in quieter forms: memory that stores extra check bits and corrects a flipped bit as it is read, and checksums on every packet sent across a network, so that a damaged packet is noticed and sent again. These are last lesson's error-correcting codes, applied to the computation as well as to the channel.
+
+Now biology, which faces the same problem in its starkest form. A ribosome building a protein has to pick the right transfer RNA out of a crowd of nearly identical wrong ones. The right one binds a little more tightly, but only a little. If the choice were made by binding at equilibrium alone, that small difference in binding energy would allow about one wrong pick in a hundred. Yet the ribosome gets about one in ten thousand wrong. And copying DNA, with proofreading and repair, reaches about one error in a billion or better.
+
+How? Hopfield in nineteen seventy-four, and Ninio in nineteen seventy-five, proposed the mechanism now called kinetic proofreading. After the first binding, an energy-consuming step that cannot run backwards pushes the complex into a second state. In that second state the candidate can still fall off, and wrong candidates fall off faster than right ones. Only after this second chance to leave is the product made. So a wrong partner has to survive two independent tests, each with the same discrimination, and in the ideal case the error rate is squared. One in a hundred becomes one in ten thousand, which is roughly what the ribosome achieves.
+
+You would recognise the structure in a purification train. A crude separation, then a hold step where impurities leave faster than product, then the final cut. Each stage multiplies the purity, and each stage costs energy.
+
+[B] So accuracy costs energy.
+
+It costs energy, and it costs time, because the delay that gives wrong partners a chance to leave also lets some right ones leave. This is the triangle of speed, accuracy and energy. You can improve any corner, but only by paying at another. Lesson two point seven returns to it as thermodynamics.
+
+Now the errors in DNA circuits. There are four main kinds.
+
+Leak: a gate releases its output when no input has arrived. Crosstalk: a strand binds partly to a partner it was never meant to meet. Synthesis errors: strands that come out of the synthesiser cut short or with a wrong base, so a fraction of every gate is faulty from the start. And pipetting: concentrations that are off by a few percent before anything happens at all.
+
+The remedies line up with von Neumann's and Hopfield's.
+
+Thresholds, as in the seesaw gate: soak up small spurious signals before they can travel on, then amplify whatever remains. That is a restoring organ, built from molecules.
+
+Clamps: short extra domains at the ends of gates that make spurious reactions less likely.
+
+Leakless designs. In twenty eighteen, Wang and colleagues showed how to design gates so that a spurious output needs several unlikely events to happen together, instead of one. If each event is rare, several at once are very rare. That is the proofreading idea, multiplying small probabilities, done in base pairs.
+
+And purification: remove the faulty strands before you start, at a cost in money and time.
+
+[B] Which of these problems is the worst?
+
+For large well-mixed circuits, leak and crosstalk, because both grow with the number of species in the tube. Lesson five point six names them as walls that well-mixed circuits run into.
+
+Here is the arithmetic to carry away. Every layer of a circuit without restoration passes its errors on and adds its own. Say each layer adds a stray signal of five percent of full scale, and the errors simply add. After two layers, ten percent. After ten layers, half of full scale, and a zero can no longer be told from a one. Put a threshold in every layer or two, and the stray signal is soaked up and the count starts again. So the error added per layer, set against how often you restore, decides how deep a circuit can go. And remember the quick recall: a concentration known to five percent carries a little over three bits. Add a stray five percent on top of that, and the blur doubles, so the number of levels you can tell apart halves. In a tube, a single unrestored layer like that costs you a whole bit. That is why phase five keeps asking of every design: where is the restoration?
+
+Three sentences. Von Neumann showed that unreliable parts can compute reliably for as long as you like, if the error per gate is below a threshold and majority votes keep restoring the signal. Biology does it by kinetic proofreading, spending energy on an irreversible delay so that wrong partners get two chances to leave, which trades energy and speed for accuracy. DNA circuits suffer leak, crosstalk, faulty strands and pipetting error, their remedies are the same ideas in base pairs, and the error each layer adds sets how deep a circuit can go before it must be restored.
+
+[B] Questions. One: what is a restoring organ, and what does the threshold result promise? Two: what does kinetic proofreading spend, and what does it buy? Three: name two kinds of error in DNA circuits, and a remedy for each.
+
+---
