@@ -7,7 +7,7 @@ capstone memo. Each folder holds:
 - `PROMPT.md`: paste it into Claude Code as your first message. It sets the lab's steps and how Claude should work with you.
 - `starter.ipynb`: the notebook you build in. It runs top to bottom as it stands; cells marked **Build** are yours to write with
   Claude, and until you do, the cells after them print a reminder instead of failing.
-- `reference.ipynb` (labs 1, 2, 3, 4 and 6): a worked version, for comparing afterwards.
+- `reference.ipynb` (labs 1 to 6): a worked version, for comparing afterwards.
 
 | Lab | Lesson | Time | What you build |
 |---|---|---|---|
