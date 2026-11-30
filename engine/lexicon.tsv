@@ -19,6 +19,7 @@
 \bKeung\b	Kyunng
 \bOkumura\b	Ohkoomoora
 \bMurugan\b	Mooroogun
+\bOuldridge\b	Oldridge
 # Rules apply in order, case-sensitively. Check a candidate with Kokoro(...).tokenizer.phonemize(text, 'en-us'), then render_queue.py --dry-run.
 \bCal ?[Tt]ech\b	Kal-tech
 \b([Rr])ead-?out(s?)\b	\1eed-out\2

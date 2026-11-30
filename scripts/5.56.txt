@@ -1,6 +1,6 @@
 # 5.56 Who's who: labs, meetings and how to read the field
 
-Molecular computing is a small field. A few hundred people, perhaps a dozen groups that publish regularly, and three meetings where most of it is discussed. That is good news for someone arriving: you can genuinely know who is doing what within a few months. This lesson is the orientation, and it ends with a way of reading a new paper in ten minutes.
+Molecular computing is a small field. The same names recur across its papers, and most of it is discussed at three meetings. That is good news for someone arriving: you can genuinely know who is doing what within a few months. This lesson is the orientation, and it ends with a way of reading a new paper in ten minutes.
 
 Quick recall. What does an enumerator tell you that your own design notes do not?
 
@@ -16,7 +16,7 @@ Seelig's group works on strand displacement aimed at biology: enzyme-free logic,
 
 The self-assembly and physics line includes Damien Woods, whose group at Maynooth built the reprogrammable tile set and, this year, the equilibrium computer; and Arvind Murugan, who works on learning in physical materials, and co-authored the nucleation classifier with Constantine Evans. Evans's name appears on both the nucleation and the equilibrium papers, which tells you something about how small the field is.
 
-The enzyme school, strongest in Europe and Japan, builds with polymerases, nickases and exonucleases. Okumura's enzymatic neural networks in cell-sized droplets are the example in this course.
+The enzyme school builds with polymerases, nickases and exonucleases. Okumura's enzymatic neural networks in cell-sized droplets are the example in this course.
 
 The cellular and protein route is a neighbouring field that keeps crossing over. Analog gene circuits, perceptron-like circuits in bacteria, and a protein-level winner-take-all network in mammalian cells. Zibo Chen is one of the people building the designed-protein version, and there is an interview with him in the depth list.
 
@@ -32,11 +32,11 @@ The main one is the conference usually called DNA, properly DNA Computing and Mo
 
 FNANO, the Foundations of Nanoscience meeting, is the structural side: origami, assembly, materials. More posters, more pictures, more chemistry.
 
-SEED is the synthetic biology meeting, and it is where the cellular and protein routes live.
+SEED, short for Synthetic Biology: Engineering, Evolution and Design, is the synthetic biology meeting, run by the American Institute of Chemical Engineers, your own professional society, and it is where the cellular and protein routes live.
 
 And the molpigs podcast is a series of long interviews with people in this field. This course has several of its episodes in the depth list, including Tom Ouldridge on the thermodynamics of molecular computing, Dominic Scalise on what a stored-program chemical computer would take, Jacob Majikes on the practical details that decide whether an experiment works, and the panel on the field's own ten-year plan. It is the fastest way to hear how researchers talk when they are not writing a paper.
 
-One more thing about a field this size. Reviewers, collaborators and competitors are largely the same hundred people, which has two consequences. Claims tend to be careful, because everyone will be reading. And a result can take a long time to be replicated, because nobody is racing to redo someone else's experiment. Treat a single demonstration as a single demonstration.
+One more thing about a field this size. Reviewers, collaborators and competitors are largely the same people, which has two consequences. Claims tend to be careful, because everyone will be reading. And a result can take a long time to be replicated, because few groups are racing to redo someone else's experiment. Treat a single demonstration as a single demonstration.
 
 [B] And the reading method?
 
