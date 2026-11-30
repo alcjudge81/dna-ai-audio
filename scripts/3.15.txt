@@ -1,0 +1,51 @@
+# 3.15 How much precision does learning need?
+
+An ordinary computer stores each number in thirty-two or sixty-four bits. A trained neural network can run with every weight squeezed into four bits, just sixteen possible values, and barely notice. Yet try to train that same network at four bits, and it fails. Why does running a network need so little precision, and learning so much more? The answer decides whether a tube of DNA, with its three to five bits, could ever do either.
+
+Quick recall. What limits the speed of a large model on a modern chip, if not arithmetic?
+
+Memory traffic. To produce each token, the chip has to read every weight once, and memory cannot deliver weights as fast as the arithmetic units could use them. Which gives you the first reason people care about precision: fewer bits per weight means less traffic.
+
+Floating point, in one sentence: a number stored like scientific notation, as a few significant digits plus an exponent, so that the same bits can cover tiny and enormous values with the same relative precision. As lesson three point fourteen said, thirty-two bits gives about seven decimal digits, and sixteen bits gives three or four. The other common format is plain integers. Eight bits gives two hundred and fifty-six evenly spaced levels, with one scale factor stored for a whole block of weights.
+
+Now inference: running a network that is already trained. Eight-bit integers are routine. Four bits is common for large language models. And you can go further still. In twenty fifteen, a method called BinaryConnect trained networks whose weights, when used, were just plus one or minus one. In twenty sixteen, binarised networks made the activations plus or minus one as well. Ternary networks allow minus one, zero and plus one. These cost some accuracy, but they work.
+
+[B] How can a weight that's only plus or minus one possibly be good enough?
+
+Three reasons. The first is redundancy. A large network has far more weights than it strictly needs, so no single weight is critical.
+
+The second is averaging. Each neuron adds up hundreds or thousands of weight-times-input terms. The rounding errors of independent weights point in random directions, so in the sum they partly cancel, and the sum is far more precise than any one of its terms. You know this from blending. Each component flow can be off by a few percent, yet a property of the blend, which averages many streams, comes out much tighter, as long as the errors do not all lean the same way.
+
+The third is training for it. A network can be trained with its future rounding in mind, so that it learns weights that still work after they have been rounded. It is the same trick as the hardware-aware training of lesson two point four: if you cannot make the machine precise, teach the program to tolerate the machine.
+
+Now training, which is a different story. Remember the fourth demand from lesson three point four: the updates are tiny, about a thousandth of a weight's value or less, and they must accumulate faithfully over millions of steps.
+
+Picture a weight of about one half, stored in eight bits, so that its levels are one two-hundred-and-fifty-sixth apart: about four thousandths. A gradient step wants to change it by one ten-thousandth. Round to the nearest level, and the change vanishes. The next step: the same. The weight never moves, and the network never learns. Low precision does not make training noisy. It makes training stop.
+
+There are two standard fixes.
+
+The first is to keep a hidden high-precision copy. The network computes with low-precision weights, but every update is added to a full-precision master copy, and the low-precision weights are refreshed from it. Most low-precision training works this way. The price is the extra copy.
+
+The second is stochastic rounding. Instead of rounding to the nearest level, round up or down at random, with a probability set by how close you are. A change of one fortieth of a level gets rounded up one time in forty, and down the rest of the time. Any single step is wrong, but on average the update survives. In twenty fifteen, Gupta and colleagues showed that networks could be trained with sixteen-bit numbers this way.
+
+Think of a dosing pump that can only deliver whole strokes. To average three tenths of a stroke a minute, you fire one stroke at random in three minutes out of ten. Every minute is wrong. The total is right.
+
+[B] And the randomness doesn't hurt the training?
+
+Often it helps. Noise in the weights or the activations acts as a regulariser, rather like dropout. And training with noise that imitates a particular piece of hardware produces a network that tolerates that hardware. The analog chips of lesson two point four rely on exactly that.
+
+So here is the DNA bridge, in two halves.
+
+Inference first. A concentration known to five percent carries a little over three bits, and a bulk DNA signal is good for three to five. That is below the eight bits of routine inference, but it is right at the four bits that language models use, and well above the single bit of a binary network. So running a trained network in a tube is feasible as far as precision goes, provided the network was trained to expect it.
+
+Training is the more interesting half. The fourth demand, tiny updates that accumulate faithfully, sounds hopeless for a pipette. But look at it from the molecule's side. A concentration is a count of molecules. At one nanomolar in ten microlitres, that is about six billion of them. Add a few more molecules, and the total goes up by a few. Molecules do not round. So a concentration is a naturally fine-grained accumulator: it can register a tiny increment, and it adds increments faithfully.
+
+There is even a loose chemical cousin of stochastic rounding. Whether any particular molecule reacts is a random event, so a very small average dose arrives as a random number of molecules, right on average.
+
+The hard parts are elsewhere: setting a concentration precisely in the first place, and reading it back precisely. Both cost the converters of lesson two point nine. A concentration is a good accumulator and a poor register. Learning in a tube, if it comes, will have to use the first property and avoid needing the second.
+
+Three sentences. Inference survives on eight, four, or even one bit per weight because networks are redundant, rounding errors cancel in large sums, and networks can be trained to expect rounding. Training needs more, because each update is a tiny fraction of a weight and low-precision storage rounds it away, so people keep a high-precision master copy or use stochastic rounding, and noise often helps as a regulariser. A tube's three to five bits are enough for inference, and a concentration is a fine accumulator of tiny updates, but it is hard to set and to read precisely.
+
+[B] Questions. One: why can a trained network make predictions with only a few bits per number, when training it needs many more? Two: what does stochastic rounding do, and why does it rescue training? Three: why is a concentration a good accumulator but a poor register?
+
+---

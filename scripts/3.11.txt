@@ -1,0 +1,55 @@
+# 3.11 Foundation models, embeddings and in-context learning
+
+BINND was trained from scratch on a hundred and forty-four million labelled pairs. Most labs never have a fraction of that many labels. Modern AI's main answer to scarce labels is to train once, enormously, on data with no labels at all, and then adapt cheaply. Does that answer help a lab that works with short synthetic strands?
+
+Quick recall. In attention, what do the query, the key and the value each do?
+
+The query says what a position is looking for. The key advertises what each position contains. And the value is what each position hands over, mixed in proportion to how well its key matched the query.
+
+Start with the trick that makes the data label itself. Take a mountain of text. Hide a word, and ask the model to predict it. Or show it the start of a sentence, and ask for the next word. Every sentence ever written becomes a training example, with the answer already inside it. That is pretraining: learning by prediction on unlabelled data. And to get good at predicting the next word in general, a model has to pick up grammar, facts about the world, and patterns of argument, because all of those make prediction easier.
+
+There is a familiar shape to this. Building a general thermodynamic property model from a vast database of measurements of every kind is expensive, and you do it once. Then you apply it, cheaply, to your particular separation. The pretrained model is the general property model.
+
+Then there are two main ways to put a pretrained model to work on your own task.
+
+The first is fine-tuning. Keep training the whole pretrained model, a little, on your labelled examples, with a small learning rate, so that it adapts without forgetting what it knew.
+
+The second is to freeze the model and use its embeddings. Run each of your inputs through the pretrained model, and take its internal representation: a list of numbers that summarises the input, called an embedding. Then train only a small model on top, called a head, to make your prediction. The head can be as simple as a logistic regression, or one of your boosted trees. With a few hundred labels, a small head may be all you can afford to fit.
+
+Both are called transfer learning: borrowing what was learned from abundant unlabelled data to make scarce labels go further.
+
+[B] And learning from the prompt? I keep hearing about that.
+
+That is the strangest finding of the large language models. Put a few examples in the model's input. Kilopascal, pressure. Joule, energy. Newton, and then a blank. The model continues the pattern and answers force, on a task it was never specifically trained for. No weights change at all. The examples act as a temporary program, and the model's attention, from lesson three point nine, reads them as it produces each new word.
+
+That is in-context learning: a model changing its behaviour because of examples placed in its input, with no change to its weights.
+
+Retrieval adds a library to that. Before answering, the system looks up relevant documents by comparing embeddings, which is the vector database from lesson one point eleven, and places them in the input, where in-context learning can use them. The weights hold general skill. The retrieved documents hold the specific facts.
+
+And one sentence on what are called scaling laws. Across many orders of magnitude, a language model's prediction error has fallen smoothly and predictably, as a power law, as the model, the data and the computing were all increased together, and that is why the field kept building bigger models.
+
+Now biology. The same recipe has been applied to proteins and to DNA.
+
+Protein language models are trained on very large collections of natural protein sequences, by hiding amino acids and predicting them. Their embeddings carry information about structure and function. And they can score mutations without any labelled data for the protein in question: a change that the model finds surprising, in context, is more likely to be harmful.
+
+DNA language models are trained in the same way on genomes, often from many species at once, and are then adapted to tasks such as recognising regulatory regions.
+
+[B] So should I fine-tune one of those to predict binding?
+
+Perhaps. But here is the caveat, and it is the reason BINND was built the way it was.
+
+These models learned the statistics of natural sequences: what evolution produced and kept. A twenty-base synthetic oligo, designed by a person, sitting in pulldown buffer next to a streptavidin bead, is a long way from a genome. Whether it binds a partner depends on base pairing, salt, surfaces and the assay itself, not on patterns that evolution left behind. So a model pretrained on genomes may bring little to the task. A small network trained on the right data, measured binding between synthetic strands, can win.
+
+That is what BINND showed. A compact convolutional network, trained only on measured pairs, beat the physics-based tools by about ten points of area under the curve, and nearly matched a transformer that took thirteen and a half times as long to train. When the domain is narrow and the right data are plentiful, the right data beat the big model.
+
+[B] Is there anything here for the chemistry itself, not just the modelling?
+
+One idea worth holding, labelled clearly as an idea. In-context learning is learning without changing any weights. For a substrate where weights are hard to update, and chemistry is exactly that, a system whose behaviour adapts to examples placed in its input, rather than by rewriting its weights, is an attractive thing to want. Nobody has built a chemical version. It is a question, not a result.
+
+There is also a practical lesson for your own projects. If you ever face a binding question with only a few hundred labelled pairs, start with a good baseline and simple features, try frozen embeddings with a small head, and treat a giant pretrained model as one candidate among several, to be tested on a held-out set, not assumed to win.
+
+Three sentences. Pretraining by prediction on unlabelled data builds a general model once, and fine-tuning or frozen embeddings with a small head transfer it cheaply to tasks with scarce labels. In-context learning changes a model's behaviour through examples in its input with no change to its weights, retrieval feeds it documents found by embedding similarity, and error has fallen as a smooth power law as models, data and computing grew. Protein and DNA language models carry the recipe into biology, but short synthetic oligos under assay conditions are far from natural genomes, so a small network trained on the right data can win, as BINND did.
+
+[B] Questions. One: what is in-context learning? Two: what is the difference between fine-tuning a pretrained model and using its frozen embeddings with a small head? Three: why might a language model trained on genomes be the wrong tool for predicting whether two twenty-base oligos bind?
+
+---

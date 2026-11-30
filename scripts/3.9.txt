@@ -1,0 +1,53 @@
+# 3.9 Sequences: from recurrence to attention
+
+Take this sentence: the strand that the polymerase copied last week, which had been sitting in the freezer, failed. To know what failed, you have to connect the last word back to the strand, across more than a dozen words. Any model of sequences has to carry information across distance. There are two main ways to do it, and the second is what today's language models are built on.
+
+Quick recall. Why did BINND interleave its two strands, and what does a small filter see as a result?
+
+So that each base sits right beside its would-be partner. A small filter then sees a candidate base pair together with its neighbouring pairs, which is where the stacking energy of a duplex lives.
+
+The first way is to read the sequence one token at a time and keep a running summary. A recurrent network holds a list of numbers called the hidden state. At each step it takes the next token and the old state, mixes them through a small network, and produces a new state. The same small network, with the same weights, is used at every step: weight sharing along time, the way a convolution shares weights along a sequence. When the reading is done, the hidden state is a summary of everything read.
+
+You have run a recurrent network for years. A stirred tank is one. Its contents are the hidden state. Each new slug of feed mixes in, and the outlet is a blend weighted towards recent inputs, with older inputs fading exponentially at a rate set by the residence time. Ask the tank what came in three residence times ago, and it can barely tell you: about five percent of it is left.
+
+That is the first problem with recurrent networks: they forget. Information from far back fades. And during training, the error signal sent back through many steps tends to shrink to nothing or blow up.
+
+The fix was a design called long short-term memory. It adds gates: learned valves that decide, at each step, what to write into a protected memory cell, what to erase from it, and what to read out. Picture a holding tank on a side line, with an inlet valve, a drain valve and an outlet valve, each opened or closed by the current input. It lets the network keep a fact for a long time when the fact matters.
+
+But the second problem is worse, at least for hardware. Recurrence is sequential. Step one hundred cannot start until step ninety-nine is finished. A sequence of a thousand tokens is a thousand steps in a row, however many arithmetic units you own. In the language of lesson one point five, the depth equals the length of the sequence. On a graphics processor, built for width, that is a poor fit.
+
+[B] So the second way gives up the running summary?
+
+It does. Attention lets every position look directly at every other position, all at once.
+
+Here is how. Each position produces three lists of numbers from its own content, using three learned matrices. A query: what am I looking for? A key: what do I contain, as an advertisement to everyone else? And a value: what will I hand over if I am chosen?
+
+Then, for each position, compare its query with every position's key. The comparison is a dot product: multiply matching entries and add them up, giving one number for how well they match. Turn those match scores into weights that sum to one, with the softmax from lesson three point two. Finally, take the weighted mix of everyone's values. That mix is the position's new representation.
+
+Think of it as lookup by content. A hash table, from lesson one point eleven in the depth track, takes a key and returns the one item that matches exactly. Attention takes a query and returns a blend of all the items, weighted by how well each one's key matches. It is soft, graded, and, crucially, differentiable.
+
+[B] Why does it matter that it's soft?
+
+Because a hard lookup has no slope. Either it found the item or it did not, and a tiny change in the query changes nothing, until suddenly it changes everything. Gradient descent needs to know which direction is better. A soft lookup gives a graded answer, so the gradient can say how to adjust the queries, the keys and the values to make the answer better. That is how the network learns what to look for and what to advertise.
+
+A transformer is built from blocks, and each block has four parts. Attention, so that positions can exchange information. A small feed-forward network, two layers, applied to each position on its own, to process what was gathered. Residual connections around both, so that each part only learns a correction, as in lesson three point five. And layer normalisation, to keep the signals in range. Then you stack many blocks.
+
+One curiosity. Attention by itself ignores order. Shuffle the positions, and each output simply moves along with its input. So position has to be added separately, as a positional encoding: a list of numbers added to each token's input that says where in the sequence it sits. For DNA, where order is everything, that is not a detail.
+
+And the input itself is chopped into tokens: words or pieces of words for text, single bases or short runs of bases for DNA. Each token is mapped to a learned list of numbers, its embedding, which is the starting point that the blocks transform.
+
+Now the hardware, which is the reason this architecture won. Everything within a layer runs in parallel. All the queries against all the keys is one big matrix multiplication. So a transformer turns sequence processing from a long chain of steps into wide matrix arithmetic, which is exactly what a graphics processor is built for.
+
+The price is in the counting. Every position scores every other, so a sequence of length L needs L squared scores in every layer. Double the length, and the attention work goes up four times. A thousand tokens means a million scores per layer.
+
+[B] So where does DNA come in?
+
+Here. Hybridisation is a hard lookup by content. A probe binds the strands whose sequence matches, everywhere in the tube, all at once. Attention is its soft, arithmetic cousin: every query is compared with every key in parallel, and the result is weighted by how well they match.
+
+In fact, hybridisation is softer than it first looks. Partial matches bind partly, depending on how many bases pair and on the conditions. Predicting that graded response is exactly what BINND is for. And lesson five point twenty returns to the likeness. When the twenty twenty-one DNA similarity search pulls out the stored records most like a query, it has the shape of attention: a query, a tube full of keys, and a result weighted by the quality of the match. The difference is in the price list. Attention pays for its comparisons in arithmetic that grows as the square of the length. Hybridisation pays in reaction time and in specificity.
+
+Three sentences. A recurrent network reads one token at a time into a hidden state, like a stirred tank, so it forgets old inputs and cannot use parallel hardware across the sequence, and gated memory helps only the first problem. Attention lets every position compare its query with every other position's key and take a weighted mix of their values, a soft and differentiable lookup by content, and a transformer block wraps that with a small feed-forward network, residual connections, normalisation, and separately encoded positions. It runs in parallel across positions, which suits graphics processors, at a cost that grows with the square of the length, and hybridisation is the hard, chemical version of the same lookup.
+
+[B] Questions. One: why can a recurrent network not make use of parallel hardware across a sequence? Two: in attention, what do the query, the key and the value each do? Three: why does the cost of attention grow with the square of the sequence length?
+
+---
