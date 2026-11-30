@@ -63,7 +63,7 @@
      "mins": 14,
      "sum": "How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -93,7 +93,7 @@
      "mins": 13,
      "sum": "How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -134,7 +134,7 @@
      "mins": 13,
      "sum": "How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -145,7 +145,7 @@
      "mins": 15,
      "sum": "Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -156,7 +156,7 @@
      "mins": 14,
      "sum": "Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -186,7 +186,7 @@
      "mins": 12,
      "sum": "How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.",
      "pairs": "1.5",
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -244,7 +244,7 @@
      "mins": 14,
      "sum": "What an analog computer is, how one was programmed, and why a reaction network is one.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -376,7 +376,7 @@
      "mins": 12,
      "sum": "Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -625,7 +625,7 @@
      "mins": 12,
      "sum": "What changes and what stays the same when you move from the tree-based methods you know to networks that learn their own features.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -636,7 +636,7 @@
      "mins": 13,
      "sum": "Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -682,7 +682,7 @@
      "mins": 15,
      "sum": "Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -722,7 +722,7 @@
      "mins": 12,
      "sum": "Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -757,7 +757,7 @@
      "mins": 16,
      "sum": "Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -792,7 +792,7 @@
      "mins": 14,
      "sum": "Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -867,7 +867,7 @@
      "mins": 14,
      "sum": "Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -1005,7 +1005,7 @@
      "mins": 12,
      "sum": "How models learn to generate, in enough detail to follow sequence-design papers.",
      "pairs": "3.11",
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -1016,7 +1016,7 @@
      "mins": 12,
      "sum": "Learning from reward and from selection, and why population methods suit hardware that can only run forwards.",
      "pairs": "3.17",
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
@@ -1216,7 +1216,7 @@
      "mins": 16,
      "sum": "The order of work on a modelling project, and ten failures that produce a good-looking number from a broken model, each with the check that catches it.",
      "pairs": null,
-     "script": false,
+     "script": true,
      "audio": false
     },
     {
