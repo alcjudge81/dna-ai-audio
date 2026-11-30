@@ -22,6 +22,10 @@ HOW TO WRITE A LESSON SCRIPT (plain text, for the ear)
 - Style: plain sentences. No headings read aloud. No 'in this lesson we will'. Use '---' on its own line for a section pause.
 - File format: first line '# <id> <title>'. Blank line between paragraphs. Save as scripts/<id>.txt.
 - Pronunciation fixes go in engine/lexicon.tsv (regex<TAB>spoken form), not in the script.
+- Logic gates: write the name in capitals and follow it with 'gate' (an AND gate, a NAND gate, an XOR gate); the lexicon gives
+  the spoken form ('ex-or' for XOR). On first mention say 'exclusive or' for XOR and 'exclusive nor' for XNOR.
+- 'reuse' is read as the noun (ree-YOOSS) unless a cue the lexicon can see marks the verb: to, can, we, you and similar before
+  it, or it, them, this, these, those after it. Phrase verb uses that way ('you can reuse the strands').
 """
 
 BRIEFS = {

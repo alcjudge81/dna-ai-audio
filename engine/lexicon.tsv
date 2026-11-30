@@ -12,8 +12,30 @@
 \bStérin\b	Stair-an
 \bPrimer3\b	Primer three
 \bRoBERTa\b	Roberta
-\bCALCUL\b	cal-cul
+\bCALCUL\b	calk-yull
 \bSciPy\b	sigh pie
 \bNumPy\b	num pie
 \bk T\b	kay tee
 \bKeung\b	Kyunng
+# Rules apply in order, case-sensitively. Check a candidate with Kokoro(...).tokenizer.phonemize(text, 'en-us'), then render_queue.py --dry-run.
+\bCal ?[Tt]ech\b	Kal-tech
+\b([Rr])ead-?out(s?)\b	\1eed-out\2
+# reuse: verb ends in z, noun in s. Verb only with a cue before it (to, can, we, you...) or a pronoun object after it; otherwise noun.
+\b([Tt]o|[Cc]an|[Cc]ould|[Ww]ill|[Ww]ould|[Mm]ust|[Ss]hould|[Mm]ay|[Mm]ight|[Cc]annot|[Ww]e|[Yy]ou|[Tt]hey|I|[Nn]ever|[Tt]hen|[Ll]et['’]s|[Dd]on['’]t|[Dd]oesn['’]t|[Dd]idn['’]t|[Nn]ot|once, and) reuse\b	\1 ree-yooz
+\b[Rr]euse (?=(?:it|them|this|these|those)\b)	ree-yooz 
+(?:^|(?<=[.!?] ))Reuse (?=the\b)	ree-yooz 
+\b[Rr]euse\b	ree-yooss
+# Logic gates, written in capitals in scripts. Plain 'and'/'or' are read unstressed, and 'ANDs' loses its s, so respell.
+\bAND(s?)\b	annd\1
+\bOR(s?)\b	ore\1
+\bNOT(s?)\b	not\1
+\bNAND(s?)\b	nand\1
+\bNOR(s?)\b	nor\1
+\bXOR(s?)\b	ex-or\1
+\bXNOR(s?)\b	ex-nor\1
+\bBUF\b	buffer
+\bIMPLY\b	imply
+\bNIMPLY\b	en-imply
+\bToffoli\b	toe-fo-lee
+\bCCNOT\b	see-see-not
+\bCSWAP\b	see-swap
