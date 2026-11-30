@@ -30,7 +30,7 @@ Ten: tune the hyperparameters, on the validation set.
 
 Eleven: test once. One pass, on the test set, at the end. Every extra look makes it a little less of a test.
 
-Twelve: ablate. Remove one ingredient at a time, and see what it was worth. BINND's interleaved encoding deserves exactly this treatment, and its authors did it.
+Twelve: ablate. Remove one ingredient at a time, and see what it was worth. BINND's interleaved encoding deserves exactly this treatment: train the same network with the strands simply placed end to end, and see what interleaving was worth. Desk lab three asks you to do that.
 
 Thirteen: analyse the errors, and log everything. Which cases does it get wrong, and do they have something in common? And record the seed, the configuration and the data version for every run, so that today's number can be reproduced next month.
 
@@ -60,7 +60,7 @@ Ten: a batch or a condition confounded with the label. All the positive examples
 
 [B] Which of those would you worry about most in this field?
 
-Numbers one and ten. Sequence data are full of near-duplicates, so leakage is the default state unless you work to prevent it, and biological measurements come in batches, so condition is confounded with label unless the design broke the pattern. BINND's authors addressed both: they checked the overlap in short subsequences between their training and test sets, and they measured across twenty-eight conditions in triplicate rather than one.
+Numbers one and ten. Sequence data are full of near-duplicates, so leakage is the default state unless you work to prevent it, and biological measurements come in batches, so condition is confounded with label unless the design broke the pattern. BINND's authors checked the first directly: they measured the overlap in short subsequences between their training and test sets. On the second, their measurements spanned twenty-eight conditions in triplicate, which is the raw material for exactly that kind of check.
 
 And here is the DNA bridge, which is really a bench bridge. Every one of these ten failures has an equivalent in experimental work, and you already guard against most of them. Leakage is measuring your calibration standards as unknowns. A confounded batch is running all your controls on one day. Tuning on the test set is choosing which replicate to report. The habits are the same habits. What is different is that software fails silently: a broken experiment usually looks broken, while a broken pipeline usually looks fine. That is why the checks have to be deliberate, and written down in advance.
 

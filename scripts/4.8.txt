@@ -50,7 +50,7 @@ Three things, and they do not delegate.
 
 The split: what counts as a fair test of the thing you actually want to know. That is a scientific judgment about your domain, not a software decision.
 
-What counts as generalisation: new sequences, new baits, new conditions, a new assay. BINND's authors scored zero point eight eight on a random split and far less when holding out baits, and both numbers are honest answers to different questions. Which question you are asking is yours to decide, and to state.
+What counts as generalisation: new sequences, new baits, new conditions, a new assay. BINND's authors scored zero point eight eight on a random split and far less when the model was trained on only a few baits, and both numbers are honest answers to different questions. Which question you are asking is yours to decide, and to state.
 
 And when to stop: whether the result is good enough to act on, whether to order the strands, whether to go back to the bench. No assistant can hold your priorities.
 

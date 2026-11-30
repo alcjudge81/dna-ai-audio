@@ -16,7 +16,7 @@ Nearest-neighbour thermodynamics is the foundation: the free energy of a duplex,
 
 What are they good at? Equilibrium duplexes in bulk solution, which is what their parameters were measured for. What are they blind to? Kinetics, because they describe where the system ends up, not how it gets there. Surfaces, because a strand tethered to a bead is in a different situation from one in free solution. And artefacts of your particular assay, which they know nothing about.
 
-That last point is the lesson of BINND's ten-point margin. The physics tools answer: at equilibrium, free in solution, how stable is this duplex? The pulldown asks: after binding on a bead and surviving the washes, is the prey still there? Those are different questions, and the gap between them is what the network learned.
+That last point is the lesson of BINND's margin over them: about nine points of area under the curve over Primer3, the best of them, and fifteen over NUPACK. The physics tools answer: at equilibrium, free in solution, how stable is this duplex? The pulldown asks: after binding on a bead and surviving the washes, is the prey still there? Those are different questions, and the gap between them is what the network learned.
 
 [B] So what are the decisions, if I were designing one of these myself?
 
@@ -38,7 +38,7 @@ Decision four: where the labels come from. There are three sources, and they are
 
 Simulation, which is cheap and abundant. In twenty twenty-one, Buterez trained deep networks on over two and a half million sequence pairs labelled by calculation, aimed at exactly the problem of choosing non-interfering sequences for DNA storage. Measurement, which is expensive and real: BINND's hundred and forty-four point six million measured pairs. And a hybrid, where a model learns the residual: take the physics prediction, and train a network to predict the difference between it and the truth. That way the model starts from everything the physics knows and spends its capacity only on what the physics misses, which is often the best use of a small measured set.
 
-Remember BINND's own experiment on this. The same architecture trained on simulated labels scored sixty-six percent on real data; trained on measurements, eighty-three. A model cannot learn what its labels do not contain.
+Remember BINND's own experiment on this. A network trained on simulated free energies scored sixty-six percent on the real data; BINND, trained on measurements, eighty-three. A model cannot learn what its labels do not contain.
 
 [B] Which other examples should I know?
 

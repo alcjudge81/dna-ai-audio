@@ -18,7 +18,7 @@ Stack layers, so that the output of one is the input of the next, and you have a
 
 They would not, and you already know why from lesson one point one. A matrix times a matrix is just another matrix. So ten linear layers in a row compute nothing that one linear layer could not. Without a nonlinearity, a stack of layers collapses into a single linear map, however deep you make it. That is the same reason no linear device can be a logic gate. The bend is what lets depth buy you anything.
 
-And ReLU is a good bend for practical reasons. It is cheap to compute. Its slope is either zero or one, which keeps signals in the backward pass from shrinking or swelling as they pass through many layers. And, as you will hear in phase five, it is one of the easier bends to build out of chemistry.
+And ReLU is a good bend for practical reasons. It is cheap to compute. Its slope is either zero or one, so unlike an S-shaped bend, it does not shrink the signal in the backward pass a little more at every layer it passes through. And, as you will hear in phase five, it is one of the easier bends to build out of chemistry.
 
 Now the counting. A layer with n inputs and m outputs has n times m weights, one for every pairing of an input with an output, plus m biases, one for each output. Take a layer from a thousand inputs to a hundred outputs. That is a hundred thousand weights, plus a hundred biases: a hundred thousand one hundred parameters. Add up every layer, and you have the size of the model.
 

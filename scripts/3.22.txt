@@ -28,7 +28,7 @@ To generate, start from pure noise and run the learned cleanup step many times, 
 
 Why does that work better than one big jump? Because each step is a small, local correction, and the network never has to produce a whole structure at once. It is the difference between designing a reactor in a single calculation and relaxing a numerical solution step by step towards consistency: the gradual route is much more forgiving.
 
-The third family is autoregressive generation, which you met in phase three as the way language models work. Build the sequence one position at a time, each position conditioned on everything written so far. Training is just next-item prediction on real sequences. Generation is sampling, position by position. It gives you an explicit probability for any sequence, which is useful for scoring, and it is sequential, which makes generation slow for long sequences.
+The third family is autoregressive generation, which you met in lesson three point eleven as the way language models are trained. Build the sequence one position at a time, each position conditioned on everything written so far. Training is just next-item prediction on real sequences. Generation is sampling, position by position. It gives you an explicit probability for any sequence, which is useful for scoring, and it is sequential, which makes generation slow for long sequences.
 
 [B] So how are these actually used to propose DNA?
 
