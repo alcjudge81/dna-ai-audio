@@ -4,7 +4,7 @@ Almost every circuit in this phase is built from one reaction. An incoming stran
 
 Quick recall. Name the four threads of this history, and one landmark in each.
 
-Search, which ended with Adleman. Structures, from Seeman's junctions through tile assembly to origami. Circuits, from enzyme-free logic to the seesaw square-root circuit. And storage, from the first megabyte demonstrations to computing on stored data.
+Structures, from Seeman's junctions through tile assembly to origami. Circuits, from enzyme-free logic to the seesaw square-root circuit. Storage, from the first megabyte demonstrations to computing on stored data. And the neural thread, from the four-neuron network of twenty eleven to learning in the tube in twenty twenty-five.
 
 Start with vocabulary, because the whole field is designed in it. A domain is a stretch of sequence, typically five to twenty bases, treated as a single unit with a name. Designers reason about domains, not bases, which is the abstraction layer from lesson one point seven.
 
@@ -44,7 +44,7 @@ Which brings us to the arithmetic, and this is the thing to take away and use.
 
 For a reaction between two species, the half-time is about zero point seven divided by the rate constant times the concentration.
 
-Put in numbers. At the diffusion-limited ceiling, a few million per molar per second, with each species at a hundred nanomolar: zero point seven divided by about a tenth of a second, which is about seven seconds. That is one step, under the most generous conditions anyone uses.
+Put in numbers. Take a fast reaction, a million per molar per second, close to the ceiling, with each species at a hundred nanomolar. The rate constant times the concentration is a tenth per second, and zero point seven divided by a tenth is about seven seconds. That is one step, under generous conditions.
 
 Now dilute by a hundred, to one nanomolar, and the half-time goes up by a hundred: about twelve minutes. Say those two again, because they bound everything in this phase. A hundred nanomolar, seven seconds. One nanomolar, twelve minutes.
 

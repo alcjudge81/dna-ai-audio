@@ -42,7 +42,7 @@ Bayesian optimisation is the formal version. Keep a model that gives you both a 
 
 For a batch of experiments rather than one, there is an extra wrinkle: the most informative candidates tend to resemble each other, so a naive batch spends all its measurements learning the same thing. The fix is to choose a batch that is spread out as well as informative.
 
-A practical note, since this is your situation. Bayesian optimisation came from settings with very few, very expensive measurements. Where you can measure a hundred thousand pairs in one pulldown, a simpler scheme often does as well: propose a diverse batch, measure it, retrain, repeat, and spend your care on the diversity of the batch rather than on the sophistication of the rule.
+A practical note, since this is your situation. Bayesian optimisation came from settings with very few, very expensive measurements. Where one pulldown measures many thousands of pairs at once, a simpler scheme often does as well: propose a diverse batch, measure it, retrain, repeat, and spend your care on the diversity of the batch rather than on the sophistication of the rule.
 
 Then automation closes the loop. A liquid handler makes the candidates, an assay measures them, the results go into the model, the model proposes the next batch. People call this a self-driving laboratory, and in some fields it is real. The cycle time is set by the slowest step in the circuit, which for a pulldown and a sequencing run is days, not minutes. That number is worth writing down, because it is the thing any such plan lives or dies by, in exactly the way lesson two point nine said.
 

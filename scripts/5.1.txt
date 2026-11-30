@@ -38,7 +38,7 @@ Five, in a sentence each, and this is a crude map, not a census.
 
 The Caltech line, from Winfree through Qian: enzyme-free strand displacement, careful design, restoration, circuits and neural networks that work without any protein machinery.
 
-The enzyme school, strongest in Europe and Japan: use polymerases, nickases and exonucleases, and accept a more delicate system in exchange for sustained dynamics and sharper thresholds.
+The enzyme school: use polymerases, nickases and exonucleases, and accept a more delicate system in exchange for sustained dynamics and sharper thresholds.
 
 The self-assembly and physics school, now including the equilibrium-computing work: let the program be an energy landscape, and let the system find its own answer.
 
@@ -46,7 +46,7 @@ The storage line, which includes the Microsoft team and your own group at NC Sta
 
 And the theory community: what reaction networks can compute, what is rate-independent, what thermodynamics permits.
 
-Finally, the honest scoreboard, which is the thing to carry away. Distinct molecular species in one working circuit: a few hundred. Time for a multilayer circuit to produce an answer: hours. Reuse: tens of cycles, and only since twenty twenty-five. Analog accuracy: a few percent at best, which is five or six bits. Learning in the tube: demonstrated once, of the additive kind, with no error signal. Storage density: about two hundred and fifteen petabytes per gram, demonstrated.
+Finally, the honest scoreboard, which is the thing to carry away. Distinct molecular species in one working circuit: a few hundred. Time for a multilayer circuit to produce an answer: hours. Reuse: tens of cycles, and only since twenty twenty-five. Analog accuracy: a few percent at best, which is three to five bits. Learning in the tube: demonstrated once, of the additive kind, with no error signal. Storage density: about two hundred and fifteen petabytes per gram, demonstrated.
 
 Set that against a chip with billions of transistors switching in picoseconds, and the comparison is absurd. That is the right reaction, and it is also why the interesting question is never whether molecules can beat silicon at silicon's job. Lesson two point ten gave you the scorecard; lesson six point one does the arithmetic properly.
 

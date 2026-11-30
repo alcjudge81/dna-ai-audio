@@ -12,7 +12,7 @@ Group one: thermodynamics at the sequence level. Three tools.
 
 NUPACK answers the central equilibrium question. Give it a set of strands and their concentrations, and it computes how they will distribute themselves among the structures they could form: which pair with which, what fraction is in each state, what each strand's likely structure is. It also works the other way, designing sequences meant to adopt the structures you specify. Underneath is the nearest-neighbour model you know, extended to sets of interacting strands.
 
-ViennaRNA is the equivalent from the RNA world, with its own long-standing parameter sets, and it is the tool to reach for when the molecules are RNA.
+ViennaRNA is the equivalent from the RNA world: it predicts how RNA strands fold, from the physics of base pairing, and it is the tool to reach for when the molecules are RNA.
 
 Primer3 is the practical designer: choose primers for amplification, with rules about melting temperature, self-structure, and the risk of binding somewhere unintended. It is narrow and extremely well used.
 
@@ -32,9 +32,9 @@ So the pattern in this group: Nuskell compiles downward from a network to a desi
 
 Group three: dynamics, at two very different levels of detail.
 
-Multistrand simulates the kinetics of strand displacement at the level of individual base pairs: it follows single molecules through their possible states and gives you distributions of how long reactions take. Use it when you want to know why a reaction is slow, not merely that it is.
+Multistrand is a stochastic simulator of the kinetics of a few interacting strands: instead of one rate constant per reaction, it follows the molecules themselves, at random, run after run. Use it when you want to know why a reaction is slow, not merely that it is.
 
-oxDNA is a coarse-grained physical model. Each nucleotide is a rigid body with stacking and pairing interactions, and the simulation follows the actual three-dimensional motion. Use it for structures and mechanics: whether an origami folds, how a hairpin opens, what a tethered arm can reach. It is much more expensive than everything else here, and it answers questions nothing else can.
+oxDNA is a coarse-grained physical model. Each nucleotide is a rigid body with stacking and pairing interactions, and the simulation follows the actual three-dimensional motion. Use it for structures and mechanics: how DNA nanostructures assemble, what shape they hold, how they bend, and how a nanodevice moves. It is far more costly to run than everything else here, and it answers questions nothing else can.
 
 And last, the humblest tool, which you already own. A plain differential equation solver. Write the mass-action equations for your network and integrate them. For most circuit-level questions, how long until the output reaches half scale, how much leak accumulates over an hour, what happens if a concentration is twenty percent off, this is faster to set up and easier to trust than anything specialised, because you can see every assumption. Desk lab six does exactly this for a winner-take-all network.
 
@@ -56,7 +56,7 @@ Two cautions to carry with all of them. First, every one of these tools is a mod
 
 That second point is why the BINND line of work exists, and it is the honest summary of this whole lesson. The software here is good, genuinely useful, and the reason designs work at all. But the missing tool is the one lesson one point seven named: a design-rule checker for sequence space that can tell you, for hundreds of sequences at working concentrations, which pairs will interfere. Peppercorn finds the unintended reactions your domains permit. Nothing yet reliably finds the unintended reactions your actual sequences permit, and that is a measurement problem as much as a software problem.
 
-Three sentences. At the sequence level, NUPACK and ViennaRNA answer equilibrium questions and Primer3 designs primers, all within the conditions their parameters came from. At the domain level, Nuskell compiles a reaction network into a design and verifies it, Peppercorn enumerates every reaction a design actually permits, and Visual DSD lets you write and simulate designs. For dynamics, a plain differential equation solver answers most circuit-level questions, Multistrand gives base-pair-level kinetics and oxDNA gives three-dimensional mechanics, and the tool still missing is a reliable interference checker for real sequences at working concentrations.
+Three sentences. At the sequence level, NUPACK and ViennaRNA answer equilibrium questions and Primer3 designs primers, all within the conditions their parameters came from. At the domain level, Nuskell compiles a reaction network into a design and verifies it, Peppercorn enumerates every reaction a design actually permits, and Visual DSD lets you write and simulate designs. For dynamics, a plain differential equation solver answers most circuit-level questions, Multistrand gives stochastic kinetics for a few strands and oxDNA gives three-dimensional mechanics, and the tool still missing is a reliable interference checker for real sequences at working concentrations.
 
 [B] Questions. One: what does an enumerator tell you that your own design notes do not? Two: when would you reach for oxDNA rather than NUPACK? Three: what is every one of these tools silent about, and which lesson's missing tool would fill the gap?
 

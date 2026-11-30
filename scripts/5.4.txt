@@ -32,7 +32,7 @@ That sounds restrictive until you notice what is in the class. The minimum of tw
 
 Why is the minimum so natural? Because of a reaction you know well. Let A and B react together to make C, with nothing else going on. Whichever is in shorter supply runs out first, and the amount of C you get is the smaller of the two starting amounts. The minimum, computed by stoichiometry. It does not matter how fast the reaction is, or whether it speeds up halfway. Only the amounts matter.
 
-That is what rate-independent means, and it is the recall question for the next lesson: the final answer is the same whatever the reaction rates are. Only the amounts matter, not the speeds.
+That is what rate-independent means: the final answer is the same whatever the reaction rates are. Only the amounts matter, not the speeds.
 
 [B] And the stochastic style?
 
@@ -44,7 +44,7 @@ Now the bridge from paper to tube, which is the twenty ten result. Soloveichik, 
 
 Two prices come with it. First, the cost in strands: a single line on your whiteboard becomes several designed complexes, each needing its own sequences, and lesson five point six explains why that is the binding constraint. Second, the fidelity is approximate. The implemented reactions behave like the formal ones only within a range of concentrations and timescales, and the fuel is consumed, so the network runs down.
 
-The theory has been built, too, not only compiled. In twenty thirteen, Chen and colleagues ran reaction networks compiled to DNA, including a consensus algorithm, where a population of molecules in two states converges on one. And in twenty seventeen, Srinivas and colleagues built an oscillator from strand displacement alone, which is a genuinely dynamic network rather than a one-shot circuit.
+And it has been built in the lab, not only proved on paper. In twenty thirteen, Chen and colleagues ran reaction networks compiled to DNA, including a consensus algorithm, where a population of molecules in two states converges on one. And in twenty seventeen, Srinivas and colleagues built an oscillator from strand displacement alone, which is a genuinely dynamic network rather than a one-shot circuit.
 
 Now the DNA bridge, which for this lesson is really a chemical engineering bridge. Of everything in this course, this is where your training gives you the most unfair advantage.
 

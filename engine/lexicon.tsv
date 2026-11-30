@@ -17,6 +17,8 @@
 \bNumPy\b	num pie
 \bk T\b	kay tee
 \bKeung\b	Kyunng
+\bOkumura\b	Ohkoomoora
+\bMurugan\b	Mooroogun
 # Rules apply in order, case-sensitively. Check a candidate with Kokoro(...).tokenizer.phonemize(text, 'en-us'), then render_queue.py --dry-run.
 \bCal ?[Tt]ech\b	Kal-tech
 \b([Rr])ead-?out(s?)\b	\1eed-out\2

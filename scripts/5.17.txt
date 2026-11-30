@@ -32,7 +32,7 @@ Stop on that last point. Every other design in this phase spends effort fighting
 
 [B] So what do these three have in common, besides not being circuits?
 
-They are all the same idea in different materials, and the idea has a name you already know from lesson three point seventeen's fourth way.
+They are all the same idea in different materials, and you met the idea in lesson three point seventeen's fourth way: energy-based networks, whose classic example is the Hopfield network.
 
 In each case, the program is an energy landscape. The design fixes the shape of the landscape: which arrangements are low in energy, and which are high. The input sets where the system starts, or which parts of the landscape are available. And the answer is the state the system settles into.
 
