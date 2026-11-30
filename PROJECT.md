@@ -67,7 +67,9 @@ Scripts written so far are whatever is in `scripts/`. Everything else below is o
 6. **Depth to consider adding** (verify first): one or two audio-native episodes on analog in-memory or neuromorphic chips for
    Phase 2; recorded talks by Lulu Qian, Erik Winfree and David Soloveichik for Phase 5.
 7. **Listen-check**: Alex reports mispronounced names; fix in `engine/lexicon.tsv`, check `render_queue.py --dry-run`, and render:
-   the hash covers the lexicon, so only the lessons whose spoken text changed re-render.
+   the hash covers the lexicon, so only the lessons whose spoken text changed re-render. 30 Nov 2026: first round of notes done
+   (Caltech, read-out, CALCUL, reuse noun versus verb, logic gate names); 1.1, 2.7, 3.17, 5.6, 5.8, 5.10, 5.15, 6.2, 6.4 and 6.5
+   re-rendered. Kokoro is deterministic, so unchanged sentences come out identical.
 
 ## Rules
 

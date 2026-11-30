@@ -25,10 +25,10 @@
 <item>
 <title>1.1 Bits, gates and the digital abstraction</title>
 <description>What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3212036" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3207140" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:03:00 +0000</pubDate>
-<itunes:duration>535</itunes:duration>
+<itunes:duration>534</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -80,7 +80,7 @@
 <item>
 <title>2.7 What a bit costs: the thermodynamics of computation</title>
 <description>Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3194912" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3195776" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:22:00 +0000</pubDate>
 <itunes:duration>532</itunes:duration>
@@ -146,10 +146,10 @@
 <item>
 <title>5.6 Digital circuits in a test tube, and the scaling wall</title>
 <description>How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.6.mp3" length="2674930" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.6.mp3" length="2673058" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.6</guid>
 <pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
-<itunes:duration>446</itunes:duration>
+<itunes:duration>445</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -157,7 +157,7 @@
 <item>
 <title>5.8 DNA neural networks I: how a tube computes a weighted sum</title>
 <description>Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2930678" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931110" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.8</guid>
 <pubDate>Mon, 16 Nov 2026 13:29:00 +0000</pubDate>
 <itunes:duration>488</itunes:duration>
@@ -168,10 +168,10 @@
 <item>
 <title>5.10 DNA neural networks II: analog accuracy, reuse and learning in the tube</title>
 <description>The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3105078" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106662" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.10</guid>
 <pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
-<itunes:duration>517</itunes:duration>
+<itunes:duration>518</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>10</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -179,7 +179,7 @@
 <item>
 <title>5.15 Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
 <description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533396" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533828" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.15</guid>
 <pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
 <itunes:duration>422</itunes:duration>
@@ -212,7 +212,7 @@
 <item>
 <title>6.2 The design space: seven routes to molecular AI</title>
 <description>Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663051" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663339" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.2</guid>
 <pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
 <itunes:duration>610</itunes:duration>
@@ -223,7 +223,7 @@
 <item>
 <title>6.4 The interface and the clock</title>
 <description>The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.4.mp3" length="2665688" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.4.mp3" length="2665832" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.4</guid>
 <pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
 <itunes:duration>444</itunes:duration>
@@ -234,7 +234,7 @@
 <item>
 <title>6.5 Open problems, and how to choose yours</title>
 <description>Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.5.mp3" length="2995315" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.5.mp3" length="2993299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.5</guid>
 <pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
 <itunes:duration>499</itunes:duration>
