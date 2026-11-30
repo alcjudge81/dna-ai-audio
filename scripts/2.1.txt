@@ -1,0 +1,53 @@
+# 2.1 Computing by analogy
+
+Before digital computers took over, engineers often solved their equations by building a machine that obeyed the same equations, and then watching it. No numbers, and no program in the sense you know, just a physical system that behaved like the problem. That is analog computing. The claim of this lesson is that a reaction network is one of these machines, and that you have been running analog computers for your whole career.
+
+Quick recall. What is a restoring organ, and what does the threshold result promise?
+
+A restoring organ takes a majority vote across redundant copies of a signal and sends the winner on. The threshold result promises that if each part's error rate is below a certain value, redundancy and restoration let you compute for as long as you like, with as small an error as you like. Keep that in mind, because the machines in this lesson have no restoring organs.
+
+An analog computer is a physical system that obeys the same equations as the problem you want to solve. You arrange for some physical quantity to stand for each variable, let the physics run, and measure. The word is the same as analogy: the machine is an analogy of the problem.
+
+The simplest is the slide rule. Its scales are marked so that distance along them is the logarithm of the number. Sliding one scale along another adds two lengths, and adding logarithms multiplies numbers. So a slide rule multiplies by adding distances.
+
+A grander one is Lord Kelvin's tide predictor, first built in eighteen seventy-three. The tide in a harbour is a sum of many regular oscillations, each set by the motions of the moon and the sun. Kelvin's machine produced ten of the main oscillations mechanically, added them together, and traced the sum as a curve: the tides for a harbour, worked out in advance.
+
+Then, in nineteen thirty-one, Vannevar Bush's differential analyzer at the Massachusetts Institute of Technology: long rotating shafts linking a set of mechanical integrators, each a wheel running on a spinning disc. Connect the shafts to match a differential equation, run the machine, and the solution comes out as the turning of an output shaft. It could handle equations up to sixth order, and it had to be laboriously set up again for each new problem.
+
+Later, the shafts became wires. An electronic analog computer is built from a few standard blocks. Integrators, whose output voltage is the running integral of their input. Summers, which add voltages. Multipliers. And knobs that scale a voltage by a set fraction. The heart of most of these is the operational amplifier, a very high-gain amplifier that, with a capacitor in its feedback path, integrates. All the blocks sit behind a patch panel, and you program the machine by plugging cables between them.
+
+This is your own field's history. In the nineteen fifties and sixties, process simulation and process control ran on analog machines. Engineers modelled reactors and columns on them. And a controller of that era was itself an analog computer, working out a proportional, an integral and a derivative of the error, continuously.
+
+[B] How did you actually program one?
+
+With a recipe that a chemical engineer can follow in their sleep. Give each state variable an integrator, whose output is that variable. Then wire into each integrator's input whatever the equation says that variable's rate of change should be.
+
+Take a stirred tank with a first-order reaction. In words: the rate of change of concentration equals what flows in, minus what flows out, minus what reacts. One integrator holds the concentration. Its input is a sum of three signals: a constant for the feed, and two copies of the integrator's own output, fed back through knobs set to the flow rate over the volume and to the rate constant. Add an energy balance, and you need a second integrator for temperature, a function block for the Arrhenius term, and cables carrying each integrator's output into the other's input. That is the whole method: one integrator per state variable, and wiring that copies the equations.
+
+Then comes the craft, which is scaling. The machine's voltages have a fixed range. Too small, and noise swamps them; too large, and the amplifiers saturate. So you scale each variable in magnitude, so that its largest expected value fills most of the range. And you scale in time. A reactor that takes an hour to settle can be made to settle in a second on the machine, so you can watch a whole start-up on a screen, or a fast process can be slowed down to watch.
+
+The strengths are real. Every variable evolves at once, in continuous time, so a model with a hundred equations runs no slower than a model with one, because every integrator works in parallel. The weaknesses are just as real. Three to four digits of precision at best. Drift, as components warm up and age. Set-up labour: rewiring and rescaling for every new problem. And limited dynamic range: a variable that spans many orders of magnitude does not fit in the range of one voltage.
+
+[B] And no restoring organ anywhere.
+
+None. Every block passes on its errors and adds its own. Next lesson puts a price on that.
+
+Now the turn. Look at a chemical reaction network the way an analog programmer would.
+
+Its state variables are concentrations. Its equations are mass-action kinetics: each concentration changes at a rate made of rate constants times products of concentrations. And nobody has to build an integrator. The tube integrates. At every moment, each concentration is the running total of everything that has made it and everything that has consumed it. Multiplication comes free as well, because the rate of a reaction between two species is proportional to the product of their concentrations.
+
+So a reaction network is an analog computer. Its state variables are concentrations, mass-action kinetics does the integration, and its program is the choice of reactions and rate constants.
+
+[B] But I can't choose any reactions I like. Nature gives me the ones it gives me.
+
+That is where DNA changes things. In twenty ten, Soloveichik, Seelig and Winfree showed that any reaction network you can write down can, in principle, be compiled into DNA strand-displacement reactions. Each reaction on paper becomes a few displacement steps, driven by fuel strands. So the reaction network itself becomes programmable: write down the reactions you want, and a compiler hands you the strands. You will hear that paper in phase five.
+
+And the analog programmer's craft comes along with it. Magnitude scaling becomes the choice of concentration ranges: too low, and every reaction is slow and noisy; too high, and you run out of room, because the total concentration in a tube is capped. Time scaling becomes the choice of rate constants and concentrations, which together set how fast everything runs.
+
+That gives you a way to read every DNA circuit you meet. Ask the analog programmer's questions. Which concentration stands for which variable? What range does it have to cover? What sets the timescale? And where will the drift come from? Then remember the list of weaknesses, because a reaction network inherits all of it. Electronic analog machines managed three to four digits. A tube manages a good deal less, and the next lesson shows why.
+
+Three sentences. An analog computer is a physical system that obeys the same equations as the problem, from the slide rule and Kelvin's tide predictor to Bush's differential analyzer and the patch-panel machines that once ran process simulation and control. You program one with an integrator per state variable and wiring that copies the equations, then scale every variable in magnitude and in time, and you get fully parallel, continuous computing at the price of low precision, drift and set-up labour. A chemical reaction network is an analog computer whose state variables are concentrations and whose integrator is mass-action kinetics, and since twenty ten we know that any such network can in principle be built from DNA.
+
+[B] Questions. One: a chemical reaction network is an analog computer. What are its state variables, and what does the integrating? Two: what two kinds of scaling did an analog programmer do, and what do they become in a tube? Three: name two weaknesses of analog computers.
+
+---

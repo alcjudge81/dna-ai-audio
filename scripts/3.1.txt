@@ -1,0 +1,49 @@
+# 3.1 From random forests to deep learning
+
+You have trained random forests and boosted trees, and on a table of process data they are very hard to beat. So when the BINND team had a question about binding, why did they reach for a neural network instead? The answer is not fashion. It is about what each kind of model assumes about the data, and what it can learn for itself.
+
+Quick recall. Why can a chip have billions of wires while a well-mixed DNA circuit has hundreds?
+
+On a chip, a wire is a place, and places do not interfere with one another. In a solution, nothing has a place, so every wire has to be a distinct sequence, and every pair of sequences is a chance for crosstalk. The number of pairs grows as the square of the number of species.
+
+Start with what does not change, because most of it does not. Supervised learning is the same game whichever model you use. You have examples. Each has inputs, called features, and an answer, called the label. A model is a function with adjustable parts that turns features into a prediction. A loss is a single number that says how wrong the predictions are. Training means adjusting the model to make the loss small on the examples it sees. And testing means measuring the loss on examples it has never seen, because what matters is how it does on next month's data from the plant, not last month's.
+
+In BINND, the features are two strands, twenty bases each. The label is whether they bound in the pulldown: yes or no. The loss measures how surprised the model was by the true answer.
+
+Now trees. A tree asks a series of yes-or-no questions about the features. Is the temperature above three hundred and fifty? Did the catalyst come from supplier B? Each answer sends you down a branch, and the leaf at the end gives the prediction. A random forest averages many trees, each grown on a resampled copy of the data. Boosting adds trees one at a time, each one fixing the errors of those before it. On a table where each column means something by itself, temperature, pressure, feed ratio, this is superb. It needs modest data and modest tuning, and it is hard to fool.
+
+Now hand a tree raw sequence. Encode a twenty-base strand as eighty yes-or-no features: position one is A, position one is C, and so on. A tree can learn that position seven being G and position eight being C matters. But a binding motif, say a run of bases that pairs strongly, can sit anywhere along the strand. The tree has to learn it separately at position one, at position two, at position three, each time as a different set of splits, each time from different examples. It has no idea that position seven sits next to position eight. And it has no idea that the same pattern, shifted along, is the same pattern.
+
+That is what people mean when they say trees have no notion of locality or composition. They do not know which features are neighbours, and they cannot build bigger patterns out of smaller ones and use those pieces again elsewhere.
+
+The classic answer is feature engineering. A person computes meaningful features by hand, such as the fraction of G and C, the longest complementary run, or a predicted free energy from nearest-neighbour thermodynamics, and the tree works on those. That works, and it is often the right call. But the model can never be better than the features somebody thought of.
+
+[B] So deep learning engineers the features for you?
+
+That is the one change, and it changes everything. The model learns the features too. You give it raw inputs: bases, pixels, sound. The model is built as a stack of layers, each transforming the output of the layer below. Early layers learn simple features: these two bases pair. Later layers combine them into bigger ones: a stretch of six pairs here, with a mismatch there.
+
+And the whole stack is trained at once, end to end. The error at the output is used to adjust every layer, all the way down, so the features the early layers learn are whatever the final prediction needs. For that to work, every layer has to be differentiable: smooth enough that you can ask how a tiny change in any weight would change the loss. The method that then adjusts the weights is gradient descent, which the next few lessons take apart.
+
+[B] What's the catch?
+
+Three catches. It needs data, because learning features from scratch takes far more examples than fitting a tree to good features. It needs compute, because millions of weights are adjusted millions of times. And it needs the right assumptions built into its shape.
+
+That last one is the subtle part. A network is not free of assumptions. Its architecture carries them. A convolutional network assumes that local patterns matter, and that the same pattern can turn up anywhere: just right for motifs in a sequence. A transformer, through a mechanism called attention, assumes that any position may need to interact with any other, depending on what is there. Choose the architecture, and you have chosen your prior beliefs about the data.
+
+So here is a rule of thumb. A five-hundred-row assay table, with features that each mean something: boosting, nearly every time. A hundred and forty-four point six million raw sequence pairs, as in BINND: a network. In between, try both, and let a held-out test decide. Once more: five hundred rows, boosting. A hundred and forty-four million pairs, a network.
+
+Finally, a translation table, because deep learning renames things you already know.
+
+Model: the same as yours, the function that makes predictions. Parameters, also called weights: the adjustable numbers inside it. A tree's parameters are its split points and leaf values; a network's are millions of multipliers. Loss: your objective function, by another name. Batch: a small handful of examples used for one adjustment of the weights, rather than the whole data set at once. Epoch: one full pass through all the training data; training usually runs for many epochs. Optimiser: the procedure that turns errors into weight changes, usually gradient descent or one of its variants. Hyperparameter: a setting that you choose rather than the model learning it. For a forest, the number of trees or the maximum depth. For a network, the learning rate, the number of layers, the batch size. Validation set: data held out from training and used to tune the hyperparameters and to decide when to stop. And the test set is held out further still, and used once, at the end. If you have cross-validated a forest, the validation set is the fold you tuned on.
+
+Now the DNA bridge, which has two spans.
+
+The first is BINND itself. It made exactly the choice this lesson describes: raw sequence pairs, abundant data, and a network whose built-in assumptions match base pairing. Lesson three point seven shows how its encoding does that.
+
+The second is hardware. A trained network is, almost entirely, multiplications and additions arranged in layers: the matrix times a vector from lesson one point five, wide and shallow. That is a shape that might suit molecules. A tree is a chain of decisions, each depending on the one before. People have built decision trees from DNA as well, and a twenty twenty-five paper doing so is in the phase five depth list. But the reason this course spends a whole phase on networks is that their arithmetic is the kind that chemistry might do: weighted sums, in parallel, followed by a simple bend.
+
+Three sentences. Supervised learning is the same game for trees and networks: features, labels, a loss, training, and an honest test on unseen data. Trees are superb on tables of meaningful columns but have no sense of locality or composition, so on raw sequence they need hand-made features, while deep networks learn the features themselves by training a stack of differentiable layers end to end, at the price of data, compute, and assumptions built into the architecture. A five-hundred-row assay table wants boosting, a hundred and forty-four million sequence pairs want a network, and a network's arithmetic is the kind molecules might one day do.
+
+[B] Questions. One: why do trees struggle with raw sequence? Two: what does it mean to train a network end to end? Three: what is the difference between a validation set and a test set?
+
+---

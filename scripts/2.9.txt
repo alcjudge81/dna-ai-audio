@@ -1,0 +1,57 @@
+# 2.9 Where analog meets digital: converters and hybrid machines
+
+In an analog chip for AI, the grid that does the arithmetic is cheap. The converters at its edges, which turn digital numbers into voltages and currents back into numbers, take most of the area and most of the energy. That pattern is not an accident of one technology. It turns up wherever an analog core meets a digital world, and that includes a tube of DNA on a lab bench.
+
+Quick recall. Last time: name the two ways to make DNA's energy advantage real.
+
+Shrink the volumes, so that far fewer copies carry each bit. Or give each molecule distinct work to do, as in a search across stored data, instead of using a million million identical copies for one signal.
+
+Every hybrid machine has two border crossings. On the way in, a digital-to-analog converter turns a number into a physical quantity: a voltage, a current, a concentration. On the way out, an analog-to-digital converter measures a physical quantity and turns it into a number. I will call them the converter in and the converter out.
+
+Why are they expensive? Because a converter has to produce, or tell apart, a certain number of distinct levels, and that number doubles with every extra bit. An eight-bit converter must distinguish two hundred and fifty-six levels. A twelve-bit converter must distinguish four thousand and ninety-six. As a rough rule, each extra bit of resolution doubles to quadruples the cost of the converter, in energy, in area, or in time. That is the precision bill from lesson two point two again, now charged at the border.
+
+You know this border from plant instrumentation. The process runs in pipes and vessels. The control system runs in numbers. Between them sit transmitters, which turn a pressure or a flow into a number, and control valves, which turn a number back into a flow. Every measurement point costs money to install and to maintain, and a transmitter with finer resolution costs more. Nobody instruments every pipe. You measure where it matters.
+
+In the analog chips of lesson two point four, this is the largest of the four invoices: the converters take most of the chip. And that gives the design rule for any hybrid machine. Cross the boundary as rarely as possible, and restore when you do.
+
+The second half of that rule is subtle. Converting a value to digital means snapping it to the nearest level, and snapping to levels is exactly what restoration is. So a conversion is a chance to wipe out the noise that has built up on the analog side. The best hybrid designs compute in analog for a few stages, where it is cheap, then convert, which restores, then carry on. That is the hybrid strategy from lesson two point two, seen from the border.
+
+[B] Fine. What are the converters for a tube?
+
+Start with the converter in: writing. It has two forms.
+
+The first is synthesis: making new strands to order, one base at a time. You pay by the base, and you wait days from order to tube. As a converter, it has a long delay and a high price, but it can write anything.
+
+The second is dispensing. If the strands already exist, writing a value means delivering the right volume of a stock solution. A liquid-handling robot is a converter from numbers to concentrations, accurate to a few percent. In the language of lesson one point eight, that is about three bits.
+
+Then the converter out: reading. There are three main ways.
+
+Fluorescence. A reaction releases a dye, and you watch the tube glow. You get an answer in seconds, continuously, while the reaction runs. But only for a few signals at a time, because only a handful of colours can be told apart.
+
+Sequencing. This reads the molecules themselves, billions of reads, and counts each kind. It is the richest reading there is, and it takes hours.
+
+Nanopores. A strand is pulled through a tiny pore and read as it passes, so the results stream out while the run is still going.
+
+Sequencing deserves a second look, because it is an unusual converter. Its output is a count, so its resolution depends on how many reads you pay for. Counting noise falls as one over the square root of the count. To know the share of one species to about one percent, you need about ten thousand reads of it, since the square root of ten thousand is a hundred. So with sequencing, you buy resolution with depth, and depth costs money and time.
+
+And the clock. In a tube, the clock is whatever steps the protocol along: a robot that adds the next reagent, a thermal cycler that heats and cools, a pump that moves fluid on to the next chamber. Each tick is measured in minutes.
+
+One warning about all of these numbers. They move fast. Synthesis gets cheaper, sequencing gets quicker, robots get more precise, mostly for reasons that have nothing to do with computing. Treat every figure in this lesson as an order of magnitude, and check it again when you need it.
+
+[B] So in a molecular computer, the converters are slower than the computer itself.
+
+Often much slower, and that settles the design. Three consequences follow, and they are worth learning as rules.
+
+First, few, fat steps. If each tick of the clock costs minutes and each crossing costs hours, then every step should do as much work as possible. A design with a thousand thin steps is dead on arrival.
+
+Second, read rarely. Every reading costs time and money. Read at the end, or at a few chosen checkpoints, and read as little as answers the question.
+
+Third, keep the state in the molecules between steps. Do not read the tube out, compute the next move on a laptop, and write it back in, because that crosses the border twice on every step, and the converters will dominate everything.
+
+Here is the contrast to carry into phase five. A DNA neural network that does a whole classification in the tube and reports one fluorescent answer at the end obeys all three rules. A scheme in which a computer reads the tube after every step, works out new concentrations, and dispenses them back obeys none of them. The second may still be a fine experiment. It is not yet a fast computer.
+
+Three sentences. Converters sit at every border between analog and digital, each extra bit of resolution multiplies their cost, and in analog AI chips they dominate, so the rule is to cross rarely and restore when you do. In a tube, the converter in is synthesis or dispensing, the converter out is fluorescence, sequencing or a nanopore, and the clock is whatever steps the protocol, usually a robot or a thermal cycler. Because those crossings take minutes to days, molecular designs should use few, fat steps, read rarely, and keep their state in the molecules.
+
+[B] Questions. One: in a tube, what plays the part of the converter going in, the converter coming out, and the clock? Two: why does each extra bit of converter resolution cost so much? Three: state the three design rules that follow from slow converters.
+
+---
