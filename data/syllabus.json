@@ -60,11 +60,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "State, memory and time",
-     "mins": 14,
+     "mins": 11,
      "sum": "How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.3",
@@ -90,11 +90,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "The stored-program machine and the memory hierarchy",
-     "mins": 13,
+     "mins": 8,
      "sum": "How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.5",
@@ -131,33 +131,33 @@
      "kind": "lesson",
      "track": "core",
      "title": "Abstraction: building with billions of parts",
-     "mins": 13,
+     "mins": 8,
      "sum": "How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.8",
      "kind": "lesson",
      "track": "core",
      "title": "Information, noise and error correction",
-     "mins": 15,
+     "mins": 9,
      "sum": "Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.9",
      "kind": "lesson",
      "track": "core",
      "title": "Reliable computing from unreliable parts",
-     "mins": 14,
+     "mins": 8,
      "sum": "Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.10",
@@ -183,11 +183,11 @@
      "kind": "lesson",
      "track": "depth",
      "title": "Search, hashing and nearest neighbours",
-     "mins": 12,
+     "mins": 8,
      "sum": "How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.",
      "pairs": "1.5",
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "1.12",
@@ -241,11 +241,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Computing by analogy",
-     "mins": 14,
+     "mins": 9,
      "sum": "What an analog computer is, how one was programmed, and why a reaction network is one.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "2.2",
@@ -373,11 +373,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Where analog meets digital: converters and hybrid machines",
-     "mins": 12,
+     "mins": 7,
      "sum": "Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "2.10",
@@ -622,22 +622,22 @@
      "kind": "lesson",
      "track": "core",
      "title": "From random forests to deep learning",
-     "mins": 12,
+     "mins": 9,
      "sum": "What changes and what stays the same when you move from the tree-based methods you know to networks that learn their own features.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.2",
      "kind": "lesson",
      "track": "core",
      "title": "A network is a stack of matrix multiplications",
-     "mins": 13,
+     "mins": 8,
      "sum": "Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.3",
@@ -679,11 +679,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Making training work",
-     "mins": 15,
+     "mins": 9,
      "sum": "Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.6",
@@ -719,11 +719,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Convolutions: pattern detectors that slide",
-     "mins": 12,
+     "mins": 8,
      "sum": "Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.8",
@@ -754,11 +754,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Sequences: from recurrence to attention",
-     "mins": 16,
+     "mins": 8,
      "sum": "Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.10",
@@ -789,11 +789,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Foundation models, embeddings and in-context learning",
-     "mins": 14,
+     "mins": 8,
      "sum": "Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.12",
@@ -864,11 +864,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "How much precision does learning need?",
-     "mins": 14,
+     "mins": 8,
      "sum": "Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.16",
@@ -1002,22 +1002,22 @@
      "kind": "lesson",
      "track": "depth",
      "title": "Generative models in brief: autoencoders and diffusion",
-     "mins": 12,
+     "mins": 9,
      "sum": "How models learn to generate, in enough detail to follow sequence-design papers.",
      "pairs": "3.11",
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.23",
      "kind": "lesson",
      "track": "depth",
      "title": "Reinforcement learning and evolution as optimisers",
-     "mins": 12,
+     "mins": 8,
      "sum": "Learning from reward and from selection, and why population methods suit hardware that can only run forwards.",
      "pairs": "3.17",
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "3.24",
@@ -1213,11 +1213,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "The project workflow, and ten ways it silently goes wrong",
-     "mins": 16,
+     "mins": 10,
      "sum": "The order of work on a modelling project, and ten failures that produce a good-looking number from a broken model, each with the check that catches it.",
      "pairs": null,
      "script": true,
-     "audio": false
+     "audio": true
     },
     {
      "id": "4.4",
@@ -1243,22 +1243,22 @@
      "kind": "lesson",
      "track": "core",
      "title": "PyTorch by ear: the anatomy of a training script",
-     "mins": 14,
+     "mins": 9,
      "sum": "Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "4.6",
      "kind": "lesson",
      "track": "core",
      "title": "Sequence-to-function models for nucleic acids",
-     "mins": 15,
+     "mins": 9,
      "sum": "Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "4.7",
@@ -1294,11 +1294,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Directing Claude to build a model",
-     "mins": 15,
+     "mins": 8,
      "sum": "What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "4.9",
@@ -1345,11 +1345,11 @@
      "kind": "lesson",
      "track": "depth",
      "title": "From model to design: optimisation, active learning and the wet-lab loop",
-     "mins": 12,
+     "mins": 9,
      "sum": "Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.",
      "pairs": "4.6",
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "4.15",
@@ -1501,22 +1501,22 @@
      "kind": "lesson",
      "track": "core",
      "title": "The field in one sitting",
-     "mins": 15,
+     "mins": 9,
      "sum": "Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.2",
      "kind": "lesson",
      "track": "core",
      "title": "Strand displacement, the transistor of DNA computing",
-     "mins": 15,
+     "mins": 9,
      "sum": "Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.3",
@@ -1547,11 +1547,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Chemistry as a programming language",
-     "mins": 15,
+     "mins": 9,
      "sum": "Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.5",
@@ -1824,11 +1824,11 @@
      "kind": "lesson",
      "track": "core",
      "title": "Self-assembly as computation: tiles, nucleation and equilibrium",
-     "mins": 13,
+     "mins": 8,
      "sum": "Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.",
      "pairs": null,
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.18",
@@ -2772,22 +2772,22 @@
      "kind": "lesson",
      "track": "depth",
      "title": "Tools of the trade: simulators, compilers and sequence design",
-     "mins": 12,
+     "mins": 8,
      "sum": "What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.",
      "pairs": "1.7",
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.56",
      "kind": "lesson",
      "track": "depth",
      "title": "Who's who: labs, meetings and how to read the field",
-     "mins": 10,
+     "mins": 9,
      "sum": "The groups, the conferences and a way of reading a new paper in ten minutes.",
      "pairs": "5.1",
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     },
     {
      "id": "5.57",
@@ -2931,11 +2931,11 @@
      "kind": "lesson",
      "track": "depth",
      "title": "What would change my mind: milestones and kill criteria",
-     "mins": 12,
+     "mins": 9,
      "sum": "How to set numbers in advance that would tell you a direction is working or dead.",
      "pairs": "6.5",
-     "script": false,
-     "audio": false
+     "script": true,
+     "audio": true
     }
    ]
   }

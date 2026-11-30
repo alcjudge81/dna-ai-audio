@@ -51,7 +51,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 
 ## Remaining work, in order
 
-1. **Render** all scripts in `scripts/`, rebuild feed and hub, push, republish the hub.
+1. **Render** all scripts in `scripts/`, rebuild feed and hub, push, republish the hub. DONE on 30 November 2026 for all 50 lessons (feed: 50 episodes); render every new script the same way.
 2. **Write the remaining lesson scripts** from their briefs (any lesson id in `briefs_data.py` with no file in `scripts/`).
    Read `STYLE`, the brief, and the two neighbouring scripts first. Facts marked CHECKED in briefs were verified against the papers.
    Do not add figures that are not in the brief unless you verify them.
