@@ -1,0 +1,9 @@
+# Desk labs: Python 3.10 or later. Tested on 30 Nov 2026 with Python 3.13, torch 2.15 (CPU), primer3-py 2.4, optuna 5.1.
+torch
+numpy
+scipy
+scikit-learn
+matplotlib
+primer3-py
+optuna
+jupyter

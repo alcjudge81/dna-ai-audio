@@ -5,3 +5,5 @@ __pycache__/
 render.log
 site/shot.png
 STOP_RENDER
+labs/_work/
+.ipynb_checkpoints/
