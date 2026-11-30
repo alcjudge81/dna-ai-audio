@@ -1,0 +1,57 @@
+# 5.1 The field in one sitting
+
+Thirty years separate Adleman's tube of DNA from circuits that learn from examples. In between there is a field with its own eras, its own schools, and its own disappointments. This lesson is the map of it: not every paper, but the shape, so that when you meet a new one you know which conversation it belongs to.
+
+Quick recall. What does the shuffled-labels test detect, and why is it so valuable?
+
+Shuffle the training labels and retrain, and the model should be unable to do better than guessing. If it still scores well, something in the inputs is carrying the answer, so you have found leakage before it found you.
+
+The story has a prologue. In nineteen eighty-two, Seeman proposed using DNA not as a carrier of genetic information but as a building material: branched junctions, assembled into lattices. That is the founding idea of the whole field. DNA's attraction is that its binding rules are simple, predictable and programmable, which no other material offers.
+
+Era one: the search era. In nineteen ninety-four, Adleman solved a seven-city path problem in a tube, as lesson one point five described, and for a few years people hoped molecules might out-search silicon. By the end of the decade, the arithmetic had settled it. Exponential growth eats any constant factor.
+
+Era two: structures. In nineteen ninety-eight, Erik Winfree showed that self-assembling tiles can compute as they grow: the pattern of the finished structure is the output of a computation. In two thousand, Yurke's group built molecular tweezers, a device driven open and shut by added strands, which is the first glimpse of strand displacement as an actuator. And in two thousand and six, Rothemund's DNA origami made it routine to fold a long strand into an arbitrary shape with a few hundred short staples. Origami matters here because it gives you addressable positions: somewhere to put things.
+
+Era three: circuits. Also in two thousand and six, Seelig and colleagues built enzyme-free logic circuits from strand displacement alone, with signal restoration. Then the theory arrived. In two thousand and nine, Zhang and Winfree measured how the rate of a displacement reaction depends on its toehold, across six orders of magnitude, which turned design from guesswork into calculation. In twenty ten, Soloveichik, Seelig and Winfree showed that any chemical reaction network can in principle be compiled into DNA, which made chemistry a programming language.
+
+And then, in twenty eleven, two papers from Lulu Qian and Erik Winfree at Caltech that set the agenda for a decade. The first built a circuit of a hundred and thirty strands that computes a square root, using seesaw gates with thresholds and catalysis: restoration, in molecules. The second, with Jehoshua Bruck, built a four-neuron associative memory: the first DNA neural network.
+
+Era four: engineering. By twenty seventeen the field was working on the things that stop circuits scaling. A compiler for seesaw circuits, and a way to use cheap unpurified strands. Leakless design, in twenty eighteen, making a spurious output require several unlikely events at once. And a chemical oscillator built from strand displacement alone, the closest thing to a clock.
+
+[B] You have given me two threads. Where does storage come in?
+
+It is the third thread, and for you it is the important one.
+
+In twenty twelve and twenty thirteen, the first megabyte-scale demonstrations showed that files really can be written into synthesised DNA and read back. In twenty seventeen, DNA Fountain brought the coding theory of lesson one point eight to it, approaching the channel's capacity, with a demonstrated density of about two hundred and fifteen petabytes per gram. In twenty eighteen came random access: primer pairs that fetch one file out of a pool, so that a store becomes a library rather than a tape you must read from the start.
+
+Then the thread turns towards computing. In twenty twenty-one, Bee and colleagues searched one point six million images by similarity, in chemistry, using a neural network that encoded images into sequences so that similar images bind. In twenty twenty-three, Wang and colleagues ran strand-displacement programs in parallel on every stored register in a tube, including a universal cellular automaton. And in twenty twenty-four, your own lab published the store-and-compute engine: files held on microscale particles, read without destroying them, erased and rewritten, with simple enzymatic computations run on the stored data.
+
+Now the neural thread, the fourth, which is the newest and the thinnest.
+
+Twenty eighteen: Cherry and Qian's winner-take-all network, which recognised patterns from handwritten digits, up to nine classes, and is the subject of lesson five point eight. Twenty twenty-two: Okumura and colleagues built neural networks with enzymes rather than displacement alone, which bought a sharp nonlinearity and more than one layer. Twenty twenty-four: Evans, O'Brien, Winfree and Murugan showed pattern recognition with no circuit at all, in the nucleation kinetics of self-assembly. And twenty twenty-five brought three things at once, which lesson five point ten takes apart: learning from examples in the tube, recharging circuits with heat, and a design aimed squarely at analog accuracy.
+
+Twenty twenty-six, this year, has brought two more. A thermodynamically favoured molecular computer, which computes by relaxing to equilibrium rather than being driven away from it. And BINND, which predicts binding from measured data and designs networks of strands with it.
+
+[B] And the schools? Who thinks what?
+
+Five, in a sentence each, and this is a crude map, not a census.
+
+The Caltech line, from Winfree through Qian: enzyme-free strand displacement, careful design, restoration, circuits and neural networks that work without any protein machinery.
+
+The enzyme school, strongest in Europe and Japan: use polymerases, nickases and exonucleases, and accept a more delicate system in exchange for sustained dynamics and sharper thresholds.
+
+The self-assembly and physics school, now including the equilibrium-computing work: let the program be an energy landscape, and let the system find its own answer.
+
+The storage line, which includes the Microsoft team and your own group at NC State: treat DNA as a memory tier first, and ask what computing can be done inside it.
+
+And the theory community: what reaction networks can compute, what is rate-independent, what thermodynamics permits.
+
+Finally, the honest scoreboard, which is the thing to carry away. Distinct molecular species in one working circuit: a few hundred. Time for a multilayer circuit to produce an answer: hours. Reuse: tens of cycles, and only since twenty twenty-five. Analog accuracy: a few percent at best, which is five or six bits. Learning in the tube: demonstrated once, of the additive kind, with no error signal. Storage density: about two hundred and fifteen petabytes per gram, demonstrated.
+
+Set that against a chip with billions of transistors switching in picoseconds, and the comparison is absurd. That is the right reaction, and it is also why the interesting question is never whether molecules can beat silicon at silicon's job. Lesson two point ten gave you the scorecard; lesson six point one does the arithmetic properly.
+
+Three sentences. The field began with Seeman's structural idea and Adleman's search experiment, then moved through self-assembly and origami, into circuits built on strand displacement with the theory and the seesaw gates of two thousand and nine to twenty eleven, and then into the engineering of compilers, leakless design and oscillators. A separate storage thread went from the first megabyte demonstrations through coding and random access to computing on stored data, and a thin neural thread runs from the two thousand and eleven four-neuron network to the learning, reuse and accuracy results of twenty twenty-five. The scoreboard is a few hundred species, hours per run, reuse in the tens of cycles, three to five bits, and learning only just begun.
+
+[B] Questions. One: why did the search era end? Two: name the four threads of this history, and one landmark in each. Three: on the scoreboard, which row do you think most limits what can be built today, and why?
+
+---

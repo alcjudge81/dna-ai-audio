@@ -1,0 +1,57 @@
+# 4.14 From model to design: optimisation, active learning and the wet-lab loop
+
+A predictor that only grades candidates is a referee. The moment you let an optimiser search against it, the predictor becomes a designer, and something strange starts to happen: the optimiser gets very good at finding sequences the model loves and reality does not. This lesson is about using a predictor to design, and about not being fooled while you do it.
+
+Quick recall. Which three judgments do not delegate, and why is the split one of them?
+
+The split, what counts as generalisation, and when to stop. The split is yours because deciding what would be a fair test of the thing you actually want to know is a judgment about your domain, not a software decision.
+
+Start with the simplest way to design: screening. Generate a large set of candidates, by random sampling or by rule, score every one with your model, and order the best few. It is crude, it is embarrassingly parallel, and it is often the right thing to do. It never asks the model about regions of sequence space you did not propose, which turns out to be a safety feature.
+
+The second method is a population search, as in lesson three point twenty-three. Keep a set of candidates, score them with the model, keep the better ones, mutate and recombine, repeat. Now the search is directed by the model, and it will travel a long way from anything you sampled at the start.
+
+The third method uses the model's own gradients, and it needs a trick. A sequence is discrete: each position is one of four bases, and you cannot take a derivative with respect to a letter. So you relax it. Instead of a one-hot column with a single one, allow four fractions that add to one: a soft, blended base at each position. Now the input is continuous, you can ask the model how to change those fractions to raise its prediction, and you can climb. At the end, you snap each position to its largest fraction and get a real sequence back.
+
+This is a familiar move. It is the same thing you do when a discrete design problem, how many trays, which units, is relaxed into a continuous one, solved, and then rounded back. And it has the same hazard: the relaxed optimum may be nowhere near the best discrete answer, and the snapped-back sequence may score much worse than the blend did.
+
+[B] You said optimisers find the model's blind spots. Why would they?
+
+Because of what the model is. A network is accurate on the kind of data it was trained on, and arbitrary everywhere else. Training taught it nothing about regions where it saw no examples, and in those regions its surface still has peaks, which are artefacts of its own shape.
+
+An optimiser is a machine for finding the highest point on that surface. It does not know, and cannot know, which peaks are real. So the harder you optimise, the more likely you are to be standing on an artefact. In the computer vision literature these are called adversarial examples: inputs built to score extremely well and mean nothing. You do not need an adversary to produce them. A keen optimiser and a confident model are enough.
+
+There is a neat way to say it. Screening tests the model where your data are. Optimisation tests the model where your data are not.
+
+So four defences, and you should use all of them.
+
+One: an ensemble. Train five models, with different seeds, or different architectures, or different folds. Score every candidate with all five. Keep candidates that all of them like, and distrust any candidate where they disagree, because disagreement is a sign that you have left the region the data covered. The spread across the ensemble is your best cheap estimate of uncertainty.
+
+Two: a constraint on novelty. Require that each proposal is not too far from the training data, measured by whatever similarity is relevant, such as the overlap in short subsequences. This gives up some of the search space on purpose.
+
+Three: an independent check. Score the final candidates with a method the optimiser was not allowed to see: a physics calculation, or a model held out from the whole design process. Anything the optimiser could optimise against stops being evidence.
+
+Four: validate on the bench. In the end this is the only one that settles anything, and it is the reason the loop exists.
+
+[B] And how do I choose which candidates to make, if I can only afford a few?
+
+That is active learning, and it is a different question from design. Design asks: which sequence is best? Active learning asks: which experiment would teach me the most?
+
+The two answers are not the same, and the difference is worth holding. The best candidate by prediction is usually one the model is already confident about, so measuring it teaches you little. The most informative experiment is often one the model is unsure about, because the result will move it.
+
+Bayesian optimisation is the formal version. Keep a model that gives you both a prediction and an uncertainty for every candidate. Then choose what to measure next by a rule that balances the two: prefer candidates that are predicted to be good, and prefer candidates the model is unsure about. One standard rule is simply prediction plus a multiple of uncertainty, which selects anything that is either promising or poorly understood, or both. You then measure, add the results, retrain, and choose again.
+
+For a batch of experiments rather than one, there is an extra wrinkle: the most informative candidates tend to resemble each other, so a naive batch spends all its measurements learning the same thing. The fix is to choose a batch that is spread out as well as informative.
+
+A practical note, since this is your situation. Bayesian optimisation came from settings with very few, very expensive measurements. Where you can measure a hundred thousand pairs in one pulldown, a simpler scheme often does as well: propose a diverse batch, measure it, retrain, repeat, and spend your care on the diversity of the batch rather than on the sophistication of the rule.
+
+Then automation closes the loop. A liquid handler makes the candidates, an assay measures them, the results go into the model, the model proposes the next batch. People call this a self-driving laboratory, and in some fields it is real. The cycle time is set by the slowest step in the circuit, which for a pulldown and a sequencing run is days, not minutes. That number is worth writing down, because it is the thing any such plan lives or dies by, in exactly the way lesson two point nine said.
+
+Now the DNA bridge. BINND is the clearest case in this course of a predictor used as a designer. Its authors did not stop at predicting binding. They used the model to design a twenty-six by ninety-six network of strands intended to cross-bind in a chosen pattern, and then verified it by pulldown. Prediction, design, experiment: the loop, closed once.
+
+And notice the general shape, because it is the setting for the rest of the course. On one side, a model running on silicon, proposing molecules. On the other, chemistry answering. That is a hybrid machine, with the slow step at the interface, and lesson six point two treats it as one of the seven routes to molecular AI.
+
+Three sentences. A predictor becomes a designer when an optimiser searches against it, by screening, by population search, or by gradient ascent on a relaxed, continuous version of the sequence that is snapped back at the end. The harder you optimise, the more likely you are standing on an artefact of the model rather than a real peak, so use an ensemble and watch for disagreement, constrain novelty, check with something the optimiser never saw, and validate at the bench. Choosing what to measure next is a separate question from choosing what is best, answered by balancing predicted quality against uncertainty, keeping each batch diverse, and designing against the cycle time of the slowest step.
+
+[B] Questions. One: why does hard optimisation against a model tend to find its blind spots? Two: what does disagreement across an ensemble tell you? Three: why is the best predicted candidate often not the most informative experiment?
+
+---

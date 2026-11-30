@@ -1,0 +1,63 @@
+# 5.2 Strand displacement, the transistor of DNA computing
+
+Almost every circuit in this phase is built from one reaction. An incoming strand takes the place of a strand already bound in a complex, and releases it. That is strand displacement. This lesson is about its mechanism, the one design knob that controls its speed across six orders of magnitude, and the arithmetic you can do in your head to tell how long a circuit will take.
+
+Quick recall. Name the four threads of this history, and one landmark in each.
+
+Search, which ended with Adleman. Structures, from Seeman's junctions through tile assembly to origami. Circuits, from enzyme-free logic to the seesaw square-root circuit. And storage, from the first megabyte demonstrations to computing on stored data.
+
+Start with vocabulary, because the whole field is designed in it. A domain is a stretch of sequence, typically five to twenty bases, treated as a single unit with a name. Designers reason about domains, not bases, which is the abstraction layer from lesson one point seven.
+
+Domains come in two functional kinds. A toehold is short: four to eight bases. A branch-migration domain is longer, fifteen or twenty. And the whole mechanism is the difference between them.
+
+Now the reaction. You have a complex: a long strand with a shorter strand bound along part of it, leaving one domain unpaired and sticking out. That exposed single-stranded domain is the toehold. An incoming strand arrives whose sequence is complementary to the toehold and to the domain next door.
+
+Three steps. First, the incoming strand binds the exposed toehold. Just a few base pairs: weak, reversible, and it can fall off again. Second, while it is held there, the junction between the two strands walks along: one base pair at a time, the incoming strand takes over a position and the resident strand gives one up. That is branch migration, and it is a random walk, with no preference in either direction, because each step trades one base pair for an equivalent one. Third, when the walk reaches the far end, the resident strand is holding on by nothing and floats away.
+
+So what drives it? Count the base pairs at the start and at the end. At the start, the toehold is unpaired. At the end, the toehold's bases are paired, and the resident strand, which was holding the same number of pairs as the incoming strand now holds, is free. The net gain is the toehold: those few base pairs' worth of free energy. That is the whole driving force, and it is why the reaction goes to completion rather than sitting at a halfway equilibrium.
+
+[B] And the rate? Where does the toehold come in again?
+
+The toehold is the rate knob, and this is the single most useful quantitative fact in the field.
+
+Make the toehold longer, and the incoming strand stays bound long enough for the random walk to get going, instead of falling off. So the rate constant climbs: roughly tenfold for each extra toehold base. Then it saturates. Once the toehold is long enough that the incoming strand essentially never falls off before the walk completes, adding more bases buys nothing, and the rate is limited by how fast the strands find each other by diffusion. That ceiling is a few million per molar per second.
+
+Zhang and Winfree measured this in two thousand and nine, across six orders of magnitude of rate constant, from very slow with no toehold at all up to that diffusion ceiling. Six orders, controlled by a handful of bases. That is the design freedom this field is built on, and it has no equivalent in electronics, where you cannot change a transistor's speed by a factor of a million by renaming it.
+
+Two refinements, both of which you will meet constantly.
+
+Toehold exchange: arrange for the reaction to open a new toehold on the product as it closes the old one. Then the net change in base pairs is nothing, the reaction is reversible, and it can run both ways. That is what you want for a circuit that has to settle to an equilibrium rather than fire once.
+
+Catalysis: arrange for the incoming strand to be released again at the end, by a fuel strand, so that one input can trigger many outputs. That is the gain of lesson one point one, and it is what makes restoration possible.
+
+And the noise floor: leak. Even with no input present, a complex sometimes releases its output anyway, through a rare spontaneous event, such as a complex breathing open at its end. Measured as a rate constant, leak runs at roughly one to ten per molar per second. Set that against a toehold-mediated rate of a few million, and you have a ratio of around a million to one: the dynamic range of the mechanism. That ratio is where every scaling limit in the next lessons comes from.
+
+[B] Is it fair to call this a transistor?
+
+Partly, and the ways it is not are the important ones.
+
+Like a transistor: a small signal controls the release of a larger one, there is gain available, the output has the same form as the input, and the devices can be chained.
+
+Unlike a transistor, in three ways. First, it is consumed. A gate complex fires once and is spent, and so is the fuel. A transistor switches indefinitely. Second, it is slow. A transistor switches in tens of picoseconds; a displacement step takes seconds to minutes. Third, and most important, the rate depends on concentration, so speed and circuit size are linked. A transistor's speed does not depend on how many other transistors are on the chip. A strand's does, because the total concentration in a tube is capped, so every extra species leaves less for the others.
+
+Which brings us to the arithmetic, and this is the thing to take away and use.
+
+For a reaction between two species, the half-time is about zero point seven divided by the rate constant times the concentration.
+
+Put in numbers. At the diffusion-limited ceiling, a few million per molar per second, with each species at a hundred nanomolar: zero point seven divided by about a tenth of a second, which is about seven seconds. That is one step, under the most generous conditions anyone uses.
+
+Now dilute by a hundred, to one nanomolar, and the half-time goes up by a hundred: about twelve minutes. Say those two again, because they bound everything in this phase. A hundred nanomolar, seven seconds. One nanomolar, twelve minutes.
+
+Three consequences follow, and they are the whole reason the next lessons look as they do.
+
+A multilayer circuit takes hours, because each layer costs several half-times and the later layers work at whatever concentration is left.
+
+Concentration is your only real speed knob, once the toehold is saturated, and raising it runs into the cap on total concentration.
+
+And a circuit with many species is slow for an unavoidable reason, not a fixable one. Lesson six point one calls this the dilution law and does the arithmetic properly.
+
+Three sentences. Strand displacement is a toehold binding, a random walk of the branch point, and the release of the resident strand, driven by the few base pairs that the toehold gains. The toehold's length sets the rate constant across about six orders of magnitude, rising roughly tenfold per base until it saturates at a diffusion-limited few million per molar per second, with leak at one to ten per molar per second as the noise floor, and toehold exchange buys reversibility while catalysis buys gain. It is transistor-like in function but consumed, slow, and concentration-dependent, so one step takes about seven seconds at a hundred nanomolar and about twelve minutes at one nanomolar.
+
+[B] Questions. One: what drives a strand-displacement reaction to completion, and what sets its rate? Two: how large is the ratio between a fast displacement rate constant and the leak rate constant, and why does that number matter? Three: a reaction at a rate constant of a million per molar per second, with species at ten nanomolar. Roughly how long is its half-time?
+
+---
