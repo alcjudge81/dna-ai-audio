@@ -1,0 +1,49 @@
+# 3.7 Convolutions: pattern detectors that slide
+
+A binding site for a transcription factor can sit almost anywhere in a promoter. If you built a detector that had to learn the site separately at every possible position, you would spend nearly all your data learning the same thing over and over. A convolution is the idea of learning it once, and sliding it everywhere.
+
+Quick recall. What does dropout do, and why does it help?
+
+During training, it switches off a random fraction of the units on every step, so the network cannot lean on any single unit and has to spread what it knows. That makes it generalise better, and makes it more tolerant of noise.
+
+Start with how a sequence goes into a network. A strand of length L becomes a grid four rows high and L columns long, one row for each base. In each column there is a single one, in the row of the base at that position, and zeros everywhere else. That is called one-hot encoding.
+
+A filter is a small grid of weights, four rows high and, say, eight columns wide. Lay it over the first eight columns of the sequence. Multiply each weight by the number underneath it, add everything up, add a bias, and apply a ReLU. That gives one output. Now slide the filter along by one position and do it again. And again, to the end. The outputs form a track running along the sequence, saying how strongly the filter's pattern appears at each position.
+
+Here is what that arithmetic really does. Because each column of the input holds a single one, multiplying and adding just picks out one weight per position: the weight for whichever base is actually there. So a filter is a table of scores. For each of its eight positions, it holds a score for A, for C, for G and for T, and its output is the total score of the eight bases under the window. If you have met a position weight matrix, the standard tool for scoring a motif, that is exactly what this is, except that the scores are learned by gradient descent instead of counted from aligned binding sites.
+
+You know the sliding part from process data. A moving average on a sensor trace is one small window of fixed weights, slid along in time. A convolution is that, with the weights learned.
+
+[B] Why is sliding the same filter everywhere such a win?
+
+Because of how much it saves, and what it assumes. Suppose you connected a hundred-base sequence to a hundred outputs with an ordinary fully connected layer. That is four hundred inputs times a hundred outputs: forty thousand weights, with every position learned separately. One filter eight bases wide has four times eight, thirty-two weights, plus a bias, and it finds its motif wherever the motif sits. That is the counting rule for convolutional layers that lesson three point two promised: the filter's width, times the number of input rows, times the number of filters, plus one bias per filter. The length of the sequence does not appear at all.
+
+The assumption is that a pattern means the same thing wherever it occurs. For motifs in DNA, that is mostly true, which is why convolution suits sequence so well.
+
+Now build upwards. Use many filters, say a hundred and twenty-eight, and you get a hundred and twenty-eight tracks, called channels: one per learned motif. The next convolutional layer slides its filters over all those tracks at once. Each of its filters looks at a short stretch of positions across every channel, so it detects arrangements of motifs: this motif, followed a few bases later by that one. Stacking layers builds a grammar out of motifs.
+
+Between layers there is often pooling: take each track, and in short windows keep only the largest value. Pooling says the motif was present somewhere around here, and throws away exactly where. That makes the next layer more tolerant of small shifts, and it shortens the tracks.
+
+As you go up, each output sees more of the original sequence. That span is called the receptive field. A first-layer output with an eight-wide filter sees eight bases. A second-layer output that looks at eight first-layer outputs sees fifteen bases. Pooling widens it faster. At the top, the tracks are flattened into one long list and passed through ordinary fully connected layers to the prediction.
+
+[B] So the network finds motifs on its own. Then why did BINND need a clever encoding?
+
+Because BINND's question is not about motifs in one strand. It is about pairing between two strands.
+
+Put the two strands end to end, and base one of the first strand sits at one end of the input, while its would-be partner on the second strand, which pairs antiparallel, sits at the far end. No small filter can see both at once. Only a deep layer with a wide receptive field could, and by then the information has been blurred by pooling.
+
+So the authors wove the strands together. Column one is position one of strand one. Column two is position twenty of strand two, its partner when the strands lie antiparallel. Column three is position two of strand one, and column four is position nineteen of strand two. And so on, until the two twenty-base strands fill a grid four rows by forty columns.
+
+Now a filter just a few columns wide sees a candidate base pair together with its neighbouring pairs. And that is precisely where the stability of a duplex lives. In the nearest-neighbour model you know from thermodynamics, a duplex's free energy is built up from adjacent pairs of base pairs: the stacking between one pair and the next. The encoding puts that physical neighbourhood inside the filter's window before the network has learned anything at all.
+
+That is the general lesson, and it is worth more than the specifics. Encoding is prior knowledge. Choosing how to lay out the input is choosing which interactions are easy to learn.
+
+The authors also tested how much that mattered. They trained a transformer, a model built like the language model RoBERTa, which can relate any position to any other and so has no need for the interleaving trick. Lesson three point nine explains how. It was better by about a tenth of one percent, and it took thirteen and a half times as long to train. With the right encoding, a small convolutional network caught nearly everything the bigger, more flexible model found. A good prior is worth a great deal of computing.
+
+Now the DNA bridge. A convolutional filter is a probe scanned along a sequence, scoring the match at every position. Hybridisation does something with a family likeness: a probe strand can bind wherever along a long strand it finds its complement, and binds more strongly where the match is better. The analogy is loose. A probe does not report a graded score at every position, and its weights are fixed by the rules of base pairing rather than learned. But the likeness is one reason convolutional thinking comes naturally in this field, and it is why BINND's choice of a convolutional network, with an encoding built around base pairs, is such a natural one.
+
+Three sentences. A convolutional filter is a small grid of weights slid along a sequence, and on one-hot DNA it is a learned position weight matrix that detects its motif anywhere with only a few dozen weights. Stacking filters builds arrangements of motifs, pooling forgives small shifts, and the receptive field widens with depth until fully connected layers make the final call. BINND interleaved its two strands into a four-by-forty grid so that a small filter sees a candidate base pair and its neighbours, where stacking energy lives, and that prior did nearly as well as a transformer trained for thirteen and a half times as long.
+
+[B] Questions. One: why does sharing one filter across every position work so well for DNA? Two: how is a filter on one-hot DNA like a position weight matrix? Three: why did BINND interleave its two strands, and what does a small filter see as a result?
+
+---

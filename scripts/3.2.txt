@@ -1,0 +1,53 @@
+# 3.2 A network is a stack of matrix multiplications
+
+BINND has four million, four hundred and sixty-seven thousand, nine hundred and sixty-nine parameters. That is not a round number, and it is not an arbitrary one either. Every one of them can be accounted for with a simple rule, and so can the arithmetic a machine has to do with each of them. By the end of this lesson you will be able to do the count yourself.
+
+Quick recall. What is the difference between a validation set and a test set?
+
+The validation set is held out from training and used to tune the settings and decide when to stop. The test set is held out further still, and used once, at the end, for the honest score.
+
+Start with a single neuron. In a network, a neuron is a modest thing. It takes in several numbers. It multiplies each one by its own weight. It adds them up, together with one more number of its own, called the bias. Then it passes the total through a simple bend, called a nonlinearity, or an activation function. That is all a neuron does.
+
+Here is a picture you can hold. A blending header takes several feeds, each through its own valve. The flow out is a weighted sum of the feeds, and the valve openings are the weights. A constant make-up stream is the bias. Then the combined flow passes through a check valve: positive flow goes through unchanged, and reverse flow is blocked. That check valve is the most popular bend in deep learning. It is called ReLU, short for rectified linear unit: zero for any negative input, and the input unchanged for any positive one.
+
+Now put many neurons side by side, all looking at the same inputs, each with its own weights. That is a layer. Write each neuron's weights as a row, stack the rows, and you have a matrix. The whole layer's weighted sums are then a single operation: the matrix times the input vector, plus a vector of biases. Then apply the bend to every element.
+
+Stack layers, so that the output of one is the input of the next, and you have a network. Feeding an input through from the first layer to the last is called the forward pass.
+
+[B] Why bother with the bend? Wouldn't the sums alone do?
+
+They would not, and you already know why from lesson one point one. A matrix times a matrix is just another matrix. So ten linear layers in a row compute nothing that one linear layer could not. Without a nonlinearity, a stack of layers collapses into a single linear map, however deep you make it. That is the same reason no linear device can be a logic gate. The bend is what lets depth buy you anything.
+
+And ReLU is a good bend for practical reasons. It is cheap to compute. Its slope is either zero or one, which keeps signals in the backward pass from shrinking or swelling as they pass through many layers. And, as you will hear in phase five, it is one of the easier bends to build out of chemistry.
+
+Now the counting. A layer with n inputs and m outputs has n times m weights, one for every pairing of an input with an output, plus m biases, one for each output. Take a layer from a thousand inputs to a hundred outputs. That is a hundred thousand weights, plus a hundred biases: a hundred thousand one hundred parameters. Add up every layer, and you have the size of the model.
+
+Do that for BINND's five convolutional layers and three fully connected ones, using the slightly different rule for convolutional layers that lesson three point seven explains, and you arrive at four million, four hundred and sixty-seven thousand, nine hundred and sixty-nine. Roughly four and a half million.
+
+Now the cost of running it. For a fully connected layer, one example costs exactly one multiply and one add for every weight. A thousand-by-a-hundred layer is a hundred thousand multiply-adds per example. A convolutional layer applies each of its weights at every position along the sequence, so it costs more per weight.
+
+[B] And when you have a million examples?
+
+Then you batch them. Instead of one input vector, stack, say, two hundred and fifty-six examples side by side into a matrix. The layer's work becomes the weight matrix times a matrix of inputs. The arithmetic per example is unchanged. But each weight, fetched from memory once, is now used two hundred and fifty-six times. Remember the von Neumann bottleneck from lesson one point four: fetching costs more than arithmetic. Batching is how hardware pays for the fetch once and uses it many times over.
+
+Now the far end of the network. The last layer's raw outputs are called logits, and they can be any numbers, positive or negative. To turn them into probabilities, there are two standard tools.
+
+For a yes-or-no question, like BINND's, the network has a single logit, and it is squeezed through a sigmoid: an S-shaped curve that runs from zero to one. A large positive logit becomes nearly one. A large negative one becomes nearly zero. A logit of zero becomes a half.
+
+For several classes, there is softmax. Each logit is turned into a positive weight by exponentiating it, and the weights are divided by their total, so that they sum to one. If that looks familiar, it should: it has exactly the form of a Boltzmann distribution, with each logit playing the part of a negative energy. The class with the highest logit gets the largest share, but every class gets some.
+
+Then the loss. The standard choice is called cross-entropy, and you met its idea in lesson one point eight: it is the surprise of the true answer. If the model gave the true answer a probability of nine tenths, the surprise is small. If it gave it one in a hundred, the surprise is large. Training makes the average surprise small. And a model that is confidently wrong is punished hardest of all, because the surprise grows without limit as the probability it gave the truth approaches zero.
+
+One more pair of words: width and depth. Width is how many neurons sit in a layer. Depth is how many layers there are. Width is parallel: every neuron in a layer can be computed at the same moment. Depth is sequential: layer two has to wait for layer one. That is lesson one point five again, and it is why a network is a friendly shape for parallel hardware: very wide, and only modestly deep.
+
+So here is the DNA bridge. What does a piece of hardware have to do to run a trained network? Two things. Multiply and accumulate on an enormous scale, and apply a simple bend. That is the whole list.
+
+In a tube, the multiply-accumulate might look like lesson two point four's version: weights held as concentrations, multiplication by mass action, and addition for free, because identical molecules simply pool. The bend might be a threshold, as in the seesaw gate, or a ReLU. Phase five shows networks built in just that way.
+
+Notice what is missing from the list. No branching. No looking back at past examples. Running a trained network is the easy half of the job. Training it is the hard half, and that is the next lesson.
+
+Three sentences. A neuron is a weighted sum plus a bias, passed through a bend such as ReLU, and a layer of neurons is a matrix times a vector, with the bend applied afterwards. A layer with n inputs and m outputs has n times m weights plus m biases, a fully connected layer costs one multiply-add per weight per example, and batching lets each fetched weight be used many times. The outputs become probabilities through a sigmoid or a softmax, the loss is the surprise of the true answer, and the hardware needs only multiply-accumulate at scale and a simple bend.
+
+[B] Questions. One: a layer has n inputs and m outputs. How many parameters does it have? Two: why must there be a nonlinearity between layers? Three: what does softmax do to a list of logits?
+
+---

@@ -1,0 +1,53 @@
+# 3.5 Making training work
+
+Backpropagation tells you which way is downhill for every weight. It does not tell you how big a step to take, how many examples to look at before you step, where to start, or when to stop. Those choices decide whether a network trains in an hour, in a week, or never. This lesson is the control panel.
+
+Quick recall. Recite the four demands that backpropagation makes of hardware.
+
+The backward path must know the forward weights exactly. Every activation must be stored until the backward pass needs it. The error signals are signed, and they span a wide range. And the updates are tiny, and must add up faithfully over millions of steps.
+
+Start with how much data to look at per step. The true gradient is an average over every training example. With a hundred and forty-four million pairs, as in BINND, one step would mean a pass over all of them. So nobody does that. Instead you take a minibatch, a few hundred examples, compute the gradient on just those, take a step, and move on to the next batch. That is called stochastic gradient descent: stochastic because each step points in a noisy estimate of the downhill direction. One pass through all the training data, batch by batch, is an epoch. With a hundred million examples in batches of a thousand, one epoch is a hundred thousand steps.
+
+The noise is not only tolerated. It seems to help. One common explanation is that the jitter keeps the weights from settling into narrow valleys of the loss that fit the training examples too exactly, and nudges them towards broad valleys, which tend to work better on new data. It is like acting on frequent noisy readings instead of waiting a day for a perfect average: you make progress sooner, and the noise does no lasting harm.
+
+Next, the size of the step. The learning rate is how far you move along the gradient each time, and it is the single most important knob. Too large, and you overshoot the valley floor, oscillate, and diverge: the loss climbs, or turns into numerical garbage. Too small, and training crawls, or stalls. You know this knob already. It is controller gain. Too high, and the loop oscillates. Too low, and it is sluggish.
+
+So people vary it over time. A schedule starts with a larger rate and shrinks it as training goes on, so that the weights first travel and then settle. Warm-up does the reverse at the very beginning: start with a tiny rate for the first stretch of steps and raise it to full strength, because at the start the weights are random and the gradients can be wild.
+
+Then momentum. Instead of stepping along each new gradient, keep a running average of recent gradients and step along that. It is a heavy ball rolling downhill: the jitter is smoothed out, and speed builds up along directions that stay consistent. In your language, it is a first-order filter on the gradient signal.
+
+And Adam, the optimiser you will see in most code Claude writes. For every weight, Adam keeps a running average of its gradient, which is momentum, and a running average of the gradient's square, which tells it how large that weight's gradients usually are. Then it scales each weight's step by that size. Weights with large, noisy gradients take small steps. Weights with tiny gradients take relatively bigger ones. In effect, every weight gets its own learning rate.
+
+[B] Every one of those needs extra numbers stored for every weight.
+
+It does. Adam keeps two extra numbers per weight. That is cheap in a computer, and it is worth remembering when you ask what a chemical version would need.
+
+Now the problem of keeping signals in range, which you met in lesson two point one as scaling. A deep network has to scale every layer, or signals grow or shrink as they pass through, until they saturate or vanish.
+
+The first defence is initialisation. Start the weights small and random, with their size set by how many inputs each neuron has, so that signals neither grow nor shrink from layer to layer.
+
+The second is normalisation. Batch normalisation takes each unit's outputs across a batch and rescales them to a mean of zero and a standard spread, then lets the network learn its own scale and offset on top. Layer normalisation does the same, but across the units of a single example, which suits sequence models. Both keep every layer working in a healthy range, and they make training much less fussy about the learning rate.
+
+The third is the residual connection. Add each block's input back to its output, so the block only has to learn a correction. If a block has nothing useful to add, it can learn to add nothing. And the gradient gets a direct route backwards through all those additions. This is what made very deep networks trainable.
+
+[B] That's a lot of knobs. Which ones stop the network memorising the training set?
+
+Three, mainly. Weight decay: a gentle pull of every weight towards zero on every step, so that only weights the data really supports grow large. Dropout: during training, switch off a random fraction of the units on every step, say one in five, so that the network cannot lean on any single unit and has to spread what it knows. At test time, every unit is switched back on. And early stopping: watch the validation loss, and stop when it stops improving.
+
+That brings you to the most useful habit of all: reading the two curves. Plot the training loss and the validation loss against epochs. Both falling: keep going. Training loss falling while validation loss flattens or rises: the network has started memorising, which is called overfitting, so stop or regularise harder. Both high and flat: the model is too small, or the learning rate is wrong, or there is a bug, and lesson four point three is about finding which.
+
+Now the knobs BINND turned, as its paper reports them. After every convolutional layer: a ReLU, batch normalisation, and dropout. Early stopping with a patience of two epochs: if the validation score failed to improve for two epochs running, training stopped. And the hyperparameters were not chosen by hand. They were searched automatically with a tool called Ray Tune, using a scheduler called ASHA, short for asynchronous successive halving. It starts many trial runs with different settings, checks them early, and stops the unpromising ones, so the computing goes to the few that look good. Think of it as a tournament with early elimination.
+
+So, the DNA bridge. Hold this control panel against a tube, knob by knob.
+
+The learning rate becomes how much each example is allowed to change a concentration: a dose, which a liquid handler can set to a few percent. Momentum and Adam need a running memory for every weight, which in a tube means another concentration per weight, each held steady and read precisely. Normalisation needs a measurement across a batch, and every measurement is a reading, which lesson two point nine priced at minutes to hours. Early stopping needs a validation score every epoch: yet another reading.
+
+Dropout is the one knob with a natural chemical cousin. A tube is full of random failure: strands that never react, gates that misfire. A network trained to survive parts dropping out is a network that tolerates that kind of noise, which is the same idea as the hardware-aware training of lesson two point four.
+
+The broader lesson is this. Much of what makes training work is bookkeeping: extra numbers per weight, statistics across batches, regular measurements. Bookkeeping is what digital hardware is good at and chemistry is not. That is one more reason BINND was trained on graphics processors, and a reason the learning rules of lesson three point seventeen look for something simpler.
+
+Three sentences. Training takes small steps along noisy minibatch gradients, with the learning rate as the main knob, shaped by schedules, warm-up, momentum and Adam. Initialisation, normalisation and residual connections keep signals in range through many layers, and weight decay, dropout and early stopping, guided by the training and validation curves, stop the network memorising. BINND used ReLU, batch normalisation and dropout after each convolution, early stopping with a patience of two epochs, and an automatic search with Ray Tune and ASHA, and almost every one of these knobs is bookkeeping that a tube would find hard.
+
+[B] Questions. One: what happens when the learning rate is too high, and when it is too low? Two: what does dropout do, and why does it help? Three: what did the ASHA scheduler do for BINND's authors?
+
+---
