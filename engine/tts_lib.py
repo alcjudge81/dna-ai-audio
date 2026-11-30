@@ -1,6 +1,5 @@
 """Kokoro text-to-speech for lesson scripts. See PROJECT.md for model downloads."""
 import re, os, json, hashlib, subprocess, time
-import numpy as np, soundfile as sf
 MODEL = os.environ.get("KOKORO_MODEL", "/home/claude/tts/models/kokoro-v1.0.fp16.onnx")
 VOICES = os.environ.get("KOKORO_VOICES", "/home/claude/tts/models/voices-v1.0.bin")
 CACHE = os.environ.get("TTS_CACHE", "/home/claude/course/.ttscache")
@@ -50,9 +49,22 @@ def parse(path):
         if m: voice = m.group(1); text = text[m.end():]
         items.append(("say", voice, text)); items.append(("pause", 0.55))
     return title, items
+def spoken_plan(title, items, rules):
+    """What the renderer says: the title (MP3 tag), then each paragraph's voice and its chunks with lexicon.tsv applied, and the pauses."""
+    plan = [title]
+    for it in items:
+        if it[0] == "pause": plan.append(["pause", it[1]])
+        else: plan.append([it[1], [speakable(c, rules) for c in group(split_sentences(it[2]))]])
+    return plan
+def plan_sha256(plan): return hashlib.sha256(json.dumps(plan, ensure_ascii=False).encode("utf-8")).hexdigest()
+def spoken_sha256(script, rules=None):
+    """SHA-256 of the script after lexicon.tsv is applied. Changes when the audio would change; ignores line wrapping and '#' notes."""
+    title, items = parse(script)
+    return plan_sha256(spoken_plan(title, items, load_lexicon() if rules is None else rules))
 def render(script, out, album="DNA Computing Audio Course", track="", speed=1.0, bitrate="48k"):
-    sha = hashlib.sha256(open(script, "rb").read()).hexdigest()  # hashed before parsing: a mid-render edit leaves the MP3 stale, never falsely fresh
+    import numpy as np, soundfile as sf
     os.makedirs(CACHE, exist_ok=True); rules = load_lexicon(); title, items = parse(script)
+    sha = plan_sha256(spoken_plan(title, items, rules))  # from the same parse and lexicon used below, so a mid-render edit leaves the MP3 stale, never falsely fresh
     audio, words, synth, t0 = [], 0, 0.0, time.time()
     for it in items:
         if it[0] == "pause": audio.append(np.zeros(int(SR * it[1]), dtype=np.float32)); continue
@@ -74,7 +86,7 @@ def render(script, out, album="DNA Computing Audio Course", track="", speed=1.0,
     subprocess.run(cmd + [part], check=True); os.remove(tmpw); os.replace(part, out)
     dur = len(wav) / SR
     info = {"title": title, "seconds": round(dur), "minutes": round(dur / 60, 1), "words": words, "bytes": os.path.getsize(out),
-            "synth_seconds": round(synth), "wall_seconds": round(time.time() - t0), "script_sha256": sha}
+            "synth_seconds": round(synth), "wall_seconds": round(time.time() - t0), "spoken_sha256": sha}
     json.dump(info, open(out[:-4] + ".json", "w")); return info
 if __name__ == "__main__":
     import sys; print(json.dumps(render(sys.argv[1], sys.argv[2])))
