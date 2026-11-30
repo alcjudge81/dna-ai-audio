@@ -1,0 +1,61 @@
+# 4.6 Sequence-to-function models for nucleic acids
+
+BINND is one example of a whole genre: give a model a nucleic acid sequence, and have it predict what that sequence will do. The genre has a handful of recurring decisions, and once you can see them you can read any paper in it quickly, and design your own. This lesson lays out those decisions and the examples that illustrate each.
+
+Quick recall. Recite the five lines of the training loop.
+
+Clear the gradients. Run the batch forward. Compute the loss. Call backward. Step the optimiser.
+
+Start with the questions people ask of sequences, because the question decides everything else. Will these two strands bind? How fast will they bind? What structure will this strand fold into? How much product will this construct make? Will this device switch when it should?
+
+Those are five different questions, and they are not interchangeable. Affinity and rate are the pair most often confused. Two strands can end up firmly bound and take an hour to get there, or bind weakly and quickly. Lesson five point two shows why: the rate of a displacement reaction is set largely by the toehold, and the final stability by the whole duplex. So a model that predicts whether they bind tells you little about how fast.
+
+Now the physics-based baselines, which are the thing any learned model has to beat.
+
+Nearest-neighbour thermodynamics is the foundation: the free energy of a duplex, built up from the contributions of adjacent base pairs, from measured tables. NUPACK takes that further, computing how a set of strands will distribute themselves among all the structures they could form at equilibrium, and designing sequences to pair as you intend. Primer3 is the practical tool for choosing primers, with rules about melting temperature and self-structure.
+
+What are they good at? Equilibrium duplexes in bulk solution, which is what their parameters were measured for. What are they blind to? Kinetics, because they describe where the system ends up, not how it gets there. Surfaces, because a strand tethered to a bead is in a different situation from one in free solution. And artefacts of your particular assay, which they know nothing about.
+
+That last point is the lesson of BINND's ten-point margin. The physics tools answer: at equilibrium, free in solution, how stable is this duplex? The pulldown asks: after binding on a bead and surviving the washes, is the prey still there? Those are different questions, and the gap between them is what the network learned.
+
+[B] So what are the decisions, if I were designing one of these myself?
+
+Four, and they come in order.
+
+Decision one: the encoding, which is where your prior knowledge goes. One-hot, four rows by L columns, is the default. Counting short subsequences, k-mers, turns a sequence into a table of features and lets you use the boosted trees you know, at the cost of throwing away position. For a pair of strands, you can concatenate them, or interleave them as BINND does, so that would-be partners sit side by side. Or you can present the pair as a grid of all possible pairings, position i of one strand against position j of the other, which lets a two-dimensional convolution look for diagonal runs of complementarity. Each of those choices makes some interactions easy to learn and others hard.
+
+Decision two: the architecture, and here the choice that matters most is two towers or one joint model.
+
+In a two-tower model, each strand goes through its own network, separately, and comes out as an embedding: a list of numbers. The prediction is then a simple comparison of the two embeddings, usually a dot product. The advantage is enormous for search. Embed every strand in your library once, and then a new query only has to be embedded once and compared, cheaply, against all of them. The disadvantage is that the two strands never interact until the very last step, so fine detail about their pairing cannot be used.
+
+In a joint model, both strands enter together, as in BINND, and the network can look at them in combination from the first layer. More accurate, and no reusable embeddings: every pair must be run through the whole model.
+
+That is a genuine trade, and the right answer depends on the use. Screening a few thousand pairs: joint. Searching a million-strand library: two towers.
+
+Decision three: the output, which follows from the question. A yes-or-no label, a number, or a distribution. Binary labels are easiest to learn and crudest to use. Regression on a measured quantity is more informative and more sensitive to noise in the measurement.
+
+Decision four: where the labels come from. There are three sources, and they are not equal.
+
+Simulation, which is cheap and abundant. In twenty twenty-one, Buterez trained deep networks on over two and a half million sequence pairs labelled by calculation, aimed at exactly the problem of choosing non-interfering sequences for DNA storage. Measurement, which is expensive and real: BINND's hundred and forty-four point six million measured pairs. And a hybrid, where a model learns the residual: take the physics prediction, and train a network to predict the difference between it and the truth. That way the model starts from everything the physics knows and spends its capacity only on what the physics misses, which is often the best use of a small measured set.
+
+Remember BINND's own experiment on this. The same architecture trained on simulated labels scored sixty-six percent on real data; trained on measurements, eighty-three. A model cannot learn what its labels do not contain.
+
+[B] Which other examples should I know?
+
+Four, each illustrating a different point.
+
+Hybridisation kinetics: Zhang and colleagues, in twenty eighteen, predicted how fast two strands hybridise, not merely whether they do. The point: rate is a separate question, and a modest, carefully measured data set can support a useful model.
+
+Toehold switches: in twenty twenty, two companion papers trained deep networks on a large measured library of these RNA devices. The point: the genre is not limited to binding. You can learn device function.
+
+Learned encodings for search: in twenty twenty-one, Bee and colleagues trained a network to turn images into DNA sequences so that similar images would bind, and searched one point six million of them by chemistry. The point: a model can be used to design sequences with a chosen pattern of cross-binding, not only to predict it.
+
+And BINND itself, in twenty twenty-six, which did both: predicted binding from measurement, and then used the predictions to design a deliberately hyperconnected network of strands, verified by pulldown.
+
+That last pair is the most useful idea in this lesson. These models are usually introduced as screening tools: check a candidate before you order it. But the same model, run backwards, becomes a design tool, and the designs can go two opposite ways. Ask for a set of strands that do not interact, and you have an orthogonal set, which is what every large circuit and every storage library needs: it is the design-rule checker that lesson one point seven said was missing. Ask instead for strands that do interact, in a chosen pattern, and you have built a network of designed cross-binding, which is a computational structure in its own right.
+
+Three sentences. Sequences are asked several distinct questions, and affinity, rate, structure and device function are not interchangeable; physics baselines answer the equilibrium question well and know nothing of kinetics, surfaces or assay artefacts. The four decisions are the encoding, which carries your prior knowledge; two towers for search or a joint model for accuracy; the form of the output; and where the labels come from, with simulation cheap, measurement real, and residual learning often the best use of a small measured set. The same model screens and designs, and designed cross-binding, whether avoided or sought, is the use that matters most for this field.
+
+[B] Questions. One: what are physics-based tools good at, and what are they blind to? Two: when would you choose a two-tower model over a joint model? Three: what does residual learning mean here, and when is it the right choice?
+
+---

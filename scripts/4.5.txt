@@ -1,0 +1,73 @@
+# 4.5 PyTorch by ear: the anatomy of a training script
+
+Claude will write your training code. You still have to read it, because the mistakes that matter are not syntax errors, they are decisions. This lesson is a tour of a training script, by ear, so that when you open a file you recognise every part and can see what was chosen.
+
+Quick recall. Why overfit one batch on purpose, and what does it rule out?
+
+Because any reasonable network can memorise sixteen examples, so if the loss will not go to nearly zero, something is broken. It rules out bugs in the data pipeline, the loss and the optimiser, before you waste a day on tuning.
+
+Start with the one object everything is made of. A tensor is an array of numbers with a shape, and the shape is the thing to read. A batch of two hundred and fifty-six of BINND's inputs has shape two hundred and fifty-six by four by forty: two hundred and fifty-six examples, each a grid of four rows by forty columns. Most bugs you will meet announce themselves as a shape that is not what you expected, which is why the first check on any new code is to print the shapes.
+
+A tensor also carries two other things. Its device, which says whether it lives in the computer's main memory or on the graphics processor. And whether it is tracking gradients, which is how the automatic differentiation of lesson three point four knows what to replay backwards.
+
+Next, getting data in. There are two pieces, and they divide the job cleanly.
+
+A Dataset knows two things only: how many examples there are, and how to fetch the one numbered i. That is the whole contract. For BINND-like data, fetching example i means encoding two strands into the four-by-forty grid and returning it with its label.
+
+A DataLoader wraps a Dataset and does the organising: gather examples into batches of a chosen size, shuffle the order each epoch, and fetch the next batch in the background while the current one is being computed on. The batch size and the shuffling are the two settings here that matter, and a quiet bug worth knowing is shuffling the evaluation data when you intended to keep its order.
+
+Then the model. A model is written as a class with two parts. In the first part, you create the layers: five convolutional layers, three fully connected ones, the normalisation and the dropout. In the second part, called forward, you say in what order the data flows through them. Nothing else. There is no backward method to write, because the software records the operations in forward as they happen and replays them in reverse.
+
+[B] So where do the weights live?
+
+Inside the layers you created, and the model can hand you a list of them, which is what you pass to the optimiser.
+
+Which is the next piece. An optimiser is created with two arguments: the list of parameters it is allowed to change, and the learning rate. Usually it is Adam, from lesson three point five. It holds the running averages, and it is the thing that turns gradients into new weights.
+
+And the loss. For a yes-or-no question like BINND's, the right choice is binary cross-entropy on logits. The phrase on logits is the part to notice. It means: hand me the network's raw output, before any squeeze, and I will apply the sigmoid myself, more accurately than doing it in two steps. That is failure number four from the last lesson: if the model already applied a sigmoid and you use this loss, the squeeze happens twice, and training barely moves.
+
+Now the loop, which is the heart of it. Five lines, and I will read them in plain English.
+
+Line one: clear the gradients. The software adds new gradients to whatever is already stored, so if you forget this, you are stepping on a sum of this batch and every batch before it.
+
+Line two: run the batch forward through the model, and get the predictions.
+
+Line three: compute the loss from the predictions and the true labels.
+
+Line four: call backward on the loss. That single call replays the recorded operations in reverse and leaves a gradient on every parameter.
+
+Line five: tell the optimiser to step, which updates every weight using those gradients.
+
+Clear, forward, loss, backward, step. Wrap that in a loop over the batches of a DataLoader, and wrap that in a loop over epochs, and you have trained a network.
+
+[B] And evaluation?
+
+Two differences, both easy to get wrong.
+
+First, switch the model to evaluation mode. One line. It tells dropout to stop switching units off and batch normalisation to use its stored statistics instead of this batch's. Forget it, and your validation score is quietly wrong and noisy: failure number three.
+
+Second, run under no-grad. Another line, which tells the software not to record operations for a backward pass. You are not going to call backward, so recording would waste memory for nothing. On a large validation set, that line is the difference between fitting in memory and not.
+
+Then, around all of that, four pieces of housekeeping that separate code you can trust from code you cannot.
+
+Checkpoints: save the model's weights, and the optimiser's state, every so often, and keep the version with the best validation score. Early stopping, from lesson three point five, is really a rule about which checkpoint you keep.
+
+Seeds: set the random seed for everything that draws random numbers, so that a run can be repeated. And remember failure number nine: one seed is not a result. Run five, and report the spread.
+
+Configuration: keep the settings, the learning rate, the batch size, the layer sizes, in one place, and save a copy with each run's results. A number you cannot reproduce next month is not a finding.
+
+And a results log, as the desk labs require: date, what changed, the numbers, the seed.
+
+Finally, the shape of a project on disk, because this is what Claude should hand you. A file for the data: the Dataset and the DataLoaders. A file for the model: the class and nothing else. A file for training: the loop, the optimiser, the checkpoints. A file for evaluation: load a checkpoint, score it, draw the curves. A configuration file. And a place for results. Five files and a log. When code arrives as one enormous script, with the split buried in the middle of the training loop, that is worth pushing back on, because the decisions become impossible to see.
+
+Now the DNA bridge, which is a bridge of vocabulary rather than of mechanism.
+
+Notice that this script separates three things that chemistry fuses. The model holds the weights. The optimiser holds the update rule and its own memory. And the loop holds the order of operations: the clock. In a tube, all three are the same molecules in the same pot. There is no line of code that says step, and no place to keep the optimiser's two extra numbers per weight. That is a concrete way to feel the gap between the two phases of this course.
+
+And one thing does carry over directly. The five-line loop is the sequence every learning system must somehow perform: evaluate, compare with truth, work out a correction, apply it. When you read about a molecular system that claims to learn, in phase five, find those four steps or establish that they are missing. For the twenty twenty-five learning network, the third step, working out a correction from an error, is the one that is not there.
+
+Three sentences. A training script is tensors with shapes, a Dataset that fetches one example and a DataLoader that batches and shuffles, a model whose forward method says how data flows, a loss that usually wants raw logits, and an optimiser holding the parameters and the learning rate. The loop is five lines: clear the gradients, forward, loss, backward, step; evaluation adds evaluation mode and no-grad. Checkpoints, seeds, one configuration file and a results log are what make a run mean something, and the script keeps the weights, the update rule and the clock in three separate places, which a tube cannot.
+
+[B] Questions. One: recite the five lines of the training loop. Two: what two things must change when you switch from training to evaluation, and what goes wrong if you forget each? Three: what does on logits mean in the name of a loss function, and what breaks if you ignore it?
+
+---

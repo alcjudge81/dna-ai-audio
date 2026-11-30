@@ -1,0 +1,65 @@
+# 4.8 Directing Claude to build a model
+
+You are going to build models with Claude as your hands. That changes which skills matter. Writing the code stops being the bottleneck, and specifying the problem, insisting on the right tests, and reading the evidence become the whole job. This lesson is about how to do that well, and about the particular ways in which a capable assistant fails quietly.
+
+Quick recall. When would you choose a two-tower model over a joint model?
+
+For search. Each strand is embedded once, so a new query can be compared cheaply against a whole library. A joint model is more accurate, but every pair must go through the entire network.
+
+Start with what works well. Claude is good at the parts of this work that are standard: a training loop, a Dataset, a plotting routine, the shape of a project on disk. It is good at explaining unfamiliar code line by line, which is the fastest way to learn a library. It is good at writing the test you describe, and at refactoring. And it is tireless about the boring, valuable things, like adding shape checks everywhere.
+
+Now the failures, and the word to hold is quietly. An assistant that wrote broken code and said so would be no danger. The risk is plausible work with a flaw inside it.
+
+The first failure is evaluation code that leaks. Ask for a train and test split, and you may get a random one, which for sequence data means near-duplicates on both sides, and failure number one from lesson four point three. The model is not being deceptive. A random split is the common default, and only you know that your test has to hold out whole baits or whole sequence families.
+
+The second is preprocessing that changes without being mentioned. A normalisation added, a filter applied to drop awkward rows, a threshold moved. Each is a reasonable small decision, and each changes what your number means.
+
+The third is invented interfaces. A function call with exactly the right name for what you asked, which does not exist in that library, or exists with different arguments. This is loudest, because it usually errors. The quieter version is a call that runs and does something subtly different from what you wanted.
+
+The fourth is over-engineering. Ask for a small model and get a configuration system, three abstraction layers and a plugin architecture. The code may be fine. It is now too large to read, and reading it is the point.
+
+[B] So how do I stop all that?
+
+With a practice that has five parts. It is not complicated, and it is the difference between a model you can defend and a number you cannot explain.
+
+Part one: write a one-page specification before anything else. Six items. The decision the model serves. The data, with its schema: what each column is, how many rows, where it came from. The metric, and the number that would count as success. The baseline you will compare against, both the trivial one and the physical one. The split rule, stated explicitly, with what you want to generalise to. And the compute budget. That page is the artefact that makes everything downstream checkable, and it is lesson four point three's first five steps in written form.
+
+Part two: ask for a plan, not for code. Have Claude restate the specification, list the files it intends to write, and name the risks. Read the plan. Disagreements at this stage cost a minute; the same disagreements after the code is written cost an afternoon.
+
+Part three: insist on the smallest end-to-end version first. Load a little data, tiny model, one batch, a loss, a prediction, a score. Then grow it. The first version's job is to make the pipeline exist.
+
+Part four: insist on four tests, every time, before you believe any result.
+
+Shapes: print the shape of every tensor at every stage, once, and check each against what you expect.
+
+Overfit one batch: sixteen examples, train to nearly zero loss. If it will not, stop and find out why.
+
+Shuffled labels fall to chance: take the training labels, shuffle them, and retrain. The model should now be unable to do better than guessing. If it still scores well, something in your inputs is carrying the answer, and you have found leakage before it found you. This is the most powerful test on the list, and the one most often skipped.
+
+Baseline comparison: the trivial and physical baselines, scored on exactly the same split, in the same table as your model.
+
+Part five: get an adversarial review, in a fresh session. Hand the code and the results to Claude with no history and ask it to find the three reasons this result might be wrong. A fresh session has not spent an hour becoming invested in the approach. This works for the same reason a colleague who was not in the planning meeting asks the best questions.
+
+Two habits to add around that. Read every diff that touches data: loading, splitting, filtering, encoding. Skim the model code if you like, but read the data code line by line, because that is where the silent failures live. And keep a results log, as the desk labs do: date, what changed, the numbers, the seed.
+
+One more exercise, which is the cheapest way to tell whether you understand your own project. Ask Claude to explain the training loop back to you, in plain words, and then do it the other way round: explain it yourself and have Claude correct you. Lesson four point five gave you the five lines for exactly this purpose.
+
+[B] And what stays mine?
+
+Three things, and they do not delegate.
+
+The split: what counts as a fair test of the thing you actually want to know. That is a scientific judgment about your domain, not a software decision.
+
+What counts as generalisation: new sequences, new baits, new conditions, a new assay. BINND's authors scored zero point eight eight on a random split and far less when holding out baits, and both numbers are honest answers to different questions. Which question you are asking is yours to decide, and to state.
+
+And when to stop: whether the result is good enough to act on, whether to order the strands, whether to go back to the bench. No assistant can hold your priorities.
+
+Two sentences on environments, because it comes up. Work in a virtual environment per project, with the package versions written down, so that a run can be repeated. And a cluster is a queue: you submit a script that asks for a graphics processor and some hours, and it runs when its turn comes, which means your code must save checkpoints and be able to resume. BINND was trained on a cluster of graphics processors.
+
+Now the DNA bridge, and it is a close one. This workflow is a wet-lab workflow. A specification is a protocol. The four tests are controls: a positive control that proves the system can respond, a negative control that proves it does not respond to nothing, a blank, and a comparison with the standard method. Shuffled labels falling to chance is the no-template control of modelling. You already know not to trust an assay without its controls. This lesson is the same standard, applied to code that will choose which strands you order.
+
+Three sentences. Claude writes the standard parts well and fails quietly at splits, preprocessing changed without mention, invented interfaces and over-engineering. The practice is a one-page specification, a plan before code, the smallest end-to-end version, four non-negotiable tests, shapes, overfit one batch, shuffled labels falling to chance and a baseline comparison, and an adversarial review in a fresh session. The split, what counts as generalisation and when to stop stay yours, and the four tests are the controls you would never run an assay without.
+
+[B] Questions. One: name the six items on the one-page specification. Two: what does the shuffled-labels test detect, and why is it so valuable? Three: which three judgments do not delegate, and why is the split one of them?
+
+---
