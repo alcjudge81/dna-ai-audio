@@ -58,7 +58,7 @@
 <item>
 <title>1.5 What can be computed, and at what cost</title>
 <description>Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2982499" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2982643" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:07:00 +0000</pubDate>
 <itunes:duration>497</itunes:duration>
@@ -91,7 +91,7 @@
 <item>
 <title>1.9 Reliable computing from unreliable parts</title>
 <description>Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3059253" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3061125" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:11:00 +0000</pubDate>
 <itunes:duration>510</itunes:duration>
@@ -102,7 +102,7 @@
 <item>
 <title>1.11 Search, hashing and nearest neighbours</title>
 <description>How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814741" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814453" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:13:00 +0000</pubDate>
 <itunes:duration>469</itunes:duration>
@@ -113,7 +113,7 @@
 <item>
 <title>2.1 Computing by analogy</title>
 <description>What an analog computer is, how one was programmed, and why a reaction network is one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3223825" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3224257" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:16:00 +0000</pubDate>
 <itunes:duration>537</itunes:duration>
@@ -135,7 +135,7 @@
 <item>
 <title>2.4 The analog comeback: why AI reopened the question</title>
 <description>How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.4.mp3" length="2686446" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.4.mp3" length="2686878" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:19:00 +0000</pubDate>
 <itunes:duration>448</itunes:duration>
@@ -146,7 +146,7 @@
 <item>
 <title>2.5 Mortal computation: machines that learn in their own physics</title>
 <description>Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2727353" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2727209" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:20:00 +0000</pubDate>
 <itunes:duration>454</itunes:duration>
@@ -157,10 +157,10 @@
 <item>
 <title>2.7 What a bit costs: the thermodynamics of computation</title>
 <description>Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3195776" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3197072" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:22:00 +0000</pubDate>
-<itunes:duration>532</itunes:duration>
+<itunes:duration>533</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -245,7 +245,7 @@
 <item>
 <title>3.9 Sequences: from recurrence to attention</title>
 <description>Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3007124" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3006836" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:42:00 +0000</pubDate>
 <itunes:duration>501</itunes:duration>
@@ -322,7 +322,7 @@
 <item>
 <title>4.2 BINND dissected: a design review</title>
 <description>The paper taken apart decision by decision: framing, data, encoding, architecture, training, evaluation and limits, with the questions to ask of any model like it.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.2.mp3" length="3436093" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.2.mp3" length="3436381" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.2</guid>
 <pubDate>Mon, 16 Nov 2026 13:03:00 +0000</pubDate>
 <itunes:duration>573</itunes:duration>
@@ -377,7 +377,7 @@
 <item>
 <title>4.14 From model to design: optimisation, active learning and the wet-lab loop</title>
 <description>Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3099031" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3098023" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.14</guid>
 <pubDate>Mon, 16 Nov 2026 13:15:00 +0000</pubDate>
 <itunes:duration>516</itunes:duration>
@@ -388,7 +388,7 @@
 <item>
 <title>5.1 The field in one sitting</title>
 <description>Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3239813" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3240101" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.1</guid>
 <pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
 <itunes:duration>540</itunes:duration>
@@ -443,7 +443,7 @@
 <item>
 <title>5.10 DNA neural networks II: analog accuracy, reuse and learning in the tube</title>
 <description>The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106662" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106950" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.10</guid>
 <pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
 <itunes:duration>518</itunes:duration>
@@ -454,7 +454,7 @@
 <item>
 <title>5.15 Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
 <description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533828" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533684" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.15</guid>
 <pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
 <itunes:duration>422</itunes:duration>
@@ -498,7 +498,7 @@
 <item>
 <title>5.56 Who's who: labs, meetings and how to read the field</title>
 <description>The groups, the conferences and a way of reading a new paper in ten minutes.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.56.mp3" length="3065458" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.56.mp3" length="3065602" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.56</guid>
 <pubDate>Mon, 16 Nov 2026 14:17:00 +0000</pubDate>
 <itunes:duration>511</itunes:duration>
@@ -509,7 +509,7 @@
 <item>
 <title>6.1 Sizing the problem</title>
 <description>What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.1.mp3" length="3546383" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.1.mp3" length="3545375" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.1</guid>
 <pubDate>Mon, 16 Nov 2026 14:19:00 +0000</pubDate>
 <itunes:duration>591</itunes:duration>
@@ -520,7 +520,7 @@
 <item>
 <title>6.2 The design space: seven routes to molecular AI</title>
 <description>Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663339" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.2</guid>
 <pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
 <itunes:duration>610</itunes:duration>
