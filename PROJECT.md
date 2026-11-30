@@ -82,6 +82,12 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    the hash covers the lexicon, so only the lessons whose spoken text changed re-render. 30 Nov 2026: first round of notes done
    (Caltech, read-out, CALCUL, reuse noun versus verb, logic gate names); 1.1, 2.7, 3.17, 5.6, 5.8, 5.10, 5.15, 6.2, 6.4 and 6.5
    re-rendered. Kokoro is deterministic, so unchanged sentences come out identical.
+   30 Nov 2026, second round (audit of all 50 scripts, about 120 names and terms checked against Kokoro's phonemes): fixed
+   Tianqi, Xianjin Xiao (Pinyin), Vasić, Vannevar, arXiv, bioRxiv, Arrhenius, Kirchhoff, Elowitz, exonuclease, ribosome,
+   Bayesian, biotin and polymerase, each from the source named in lexicon.tsv; 18 lessons re-rendered. Still unconfirmed, left
+   as Kokoro says them: Adleman (the old respelling 'Aydelman' comes out 'EYE-dl-man'), Nuskell, Hartmanis, Juris, Jehoshua,
+   Rothemund, Yurke, Genot, Rondelez, Ninio, Thubagere, Scalise, Majikes, Matange, Buterez, Srinivas, Zibo, Erlich, McMahon.
+   A spoken sample of the fixes is in project files, pronunciation/fixed-names-sample-2026-11-30.mp3.
 
 ## Rules
 

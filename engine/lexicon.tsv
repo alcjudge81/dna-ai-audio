@@ -20,6 +20,23 @@
 \bOkumura\b	Ohkoomoora
 \bMurugan\b	Mooroogun
 \bOuldridge\b	Oldridge
+# 30 Nov 2026 audit. Chinese names from Pinyin (ian = 'yen', q = 'ch', x = 'sh'); Serbian c-acute = 'ch'.
+\bTianqi\b	Tiën-chee
+\bXianjin\b	Shiën-jin
+\bXiao\b	Shiyow
+\bVasić\b	Vahsitch
+# Sources: Wikipedia (Vannevar, arXiv, bioRxiv), Merriam-Webster (Arrhenius, exonuclease, ribosome, Bayesian, biotin, polymerase), Dictionary.com (Kirchhoff), pronouncenames.com (Elowitz).
+\bVannevar\b	Vuh-neevar
+\barXiv\b	archive
+\bbioRxiv\b	bio-archive
+\bArrhenius\b	Areenius
+\bKirchhoff\b	Keerkhoff
+\bElowitz\b	Ello-witz
+\b([Ee])xonuclease(s?)\b	\1kso-nuclease\2
+\b([Rr])ibosome(s?)\b	\1ybosome\2
+\bBayesian\b	Bayzian
+\bbiotin\b	byotin
+\b([Pp])olymerase(s?)\b	\1olimmerase\2
 # Rules apply in order, case-sensitively. Check a candidate with Kokoro(...).tokenizer.phonemize(text, 'en-us'), then render_queue.py --dry-run.
 \bCal ?[Tt]ech\b	Kal-tech
 \b([Rr])ead-?out(s?)\b	\1eed-out\2
