@@ -1,0 +1,7 @@
+# 4.4 A Recipe for Training Neural Networks
+
+Item four point four is a blog post by Andrej Karpathy, from April twenty nineteen: A Recipe for Training Neural Networks.
+
+It is the practitioner's checklist that lesson four point three builds on. Its two premises are that training is a leaky abstraction and that it fails silently.
+
+Make it a NotebookLM Deep Dive at the default length. For the focus prompt, ask it to walk through the recipe step by step, giving the reason for each step and the bug it catches. The link to the post is in this episode's notes and in the course hub.

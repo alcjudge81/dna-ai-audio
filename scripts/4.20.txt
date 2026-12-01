@@ -1,0 +1,7 @@
+# 4.20 MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter
+
+Item four point twenty is a depth item, to go with lesson four point five. It is three short episodes from the applied series of the Machine Learning Guide podcast: NumPy and pandas, tensors, and Jupyter. Eighteen, twenty-seven and seventeen minutes.
+
+They cover the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

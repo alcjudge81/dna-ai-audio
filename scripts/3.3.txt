@@ -1,0 +1,7 @@
+# 3.3 MLG 009 Deep Learning
+
+Item three point three is episode nine of the Machine Learning Guide podcast: Deep Learning. About fifty-one minutes.
+
+It is a second voice on the material in lesson three point two, at a gentler pace: neurons, layers, activation functions and the families of architectures. It was recorded in twenty seventeen, so ignore anything it says about which software is popular.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

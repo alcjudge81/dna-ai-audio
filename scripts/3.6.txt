@@ -1,0 +1,7 @@
+# 3.6 MLG 027 and 028 Hyperparameters 1 and 2
+
+Item three point six is two episodes of the Machine Learning Guide podcast, numbers twenty-seven and twenty-eight: Hyperparameters, parts one and two. Forty-seven and fifty-one minutes.
+
+They walk through every knob on a training run and how people search over them. BINND's authors tuned theirs with an automated search, so this is the vocabulary of that part of the paper.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

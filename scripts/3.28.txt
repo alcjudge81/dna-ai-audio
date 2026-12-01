@@ -1,0 +1,7 @@
+# 3.28 Neural networks series
+
+Item three point twenty-eight is a depth item, to go with lesson three point four. It is the neural networks series from Three Blue One Brown on YouTube, about two hours in all.
+
+It has the best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons three point two to three point nine are fresh.
+
+Without YouTube Premium, keep the screen on, or add the YouTube link to NotebookLM as a source and listen to a Deep Dive instead. Links to the playlist and to the same lessons on the Three Blue One Brown website are in this episode's notes and in the course hub.

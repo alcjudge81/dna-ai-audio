@@ -1,0 +1,7 @@
+# 4.1 Deep learning predicts dissimilar DNA-DNA binding and engineers hyperconnected networks (BINND)
+
+Item four point one is the BINND paper, by Matange, Brihadiswaran, Tuck and Keung in Nature Communications, twenty twenty-six: Deep learning predicts dissimilar DNA-DNA binding and engineers hyperconnected networks.
+
+Listen once before the dissection in lesson four point two. BINND is a compact convolutional classifier that predicts whether two twenty-base strands bind, trained on about a hundred and forty-five million measured pairs. Listen for three decisions: how the two sequences are laid out for the network, how the data were generated, and what the model was compared against.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

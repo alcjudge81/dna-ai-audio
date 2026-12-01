@@ -1,0 +1,7 @@
+# 4.7 Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning
+
+Item four point seven is a paper by Buterez in Scientific Reports, twenty twenty-one: Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning.
+
+It is the closest earlier work to BINND: deep networks trained on more than two and a half million sequence pairs, labelled by simulation instead of experiment. Compare the two papers on one question: where did the labels come from, and what does that do to what the model can learn?
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

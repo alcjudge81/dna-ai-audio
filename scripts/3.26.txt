@@ -1,0 +1,7 @@
+# 3.26 Binarized Neural Networks
+
+Item three point twenty-six is a depth item, to go with lesson three point fifteen. It is a paper by Courbariaux and colleagues, posted on arXiv in twenty sixteen: Binarized Neural Networks.
+
+It describes networks whose weights and activations are plus or minus one. It is the software result behind the molecular networks in item five point fourteen.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button. The prompt asks NotebookLM to keep it brief.

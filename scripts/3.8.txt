@@ -1,0 +1,7 @@
+# 3.8 MLG 025 Convolutional Neural Networks
+
+Item three point eight is episode twenty-five of the Machine Learning Guide podcast: Convolutional Neural Networks. About forty-five minutes.
+
+It reinforces lesson three point seven with image examples. Translate as you listen: where he says pixels and edges, think bases and motifs.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

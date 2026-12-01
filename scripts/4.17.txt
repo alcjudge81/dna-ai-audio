@@ -1,0 +1,7 @@
+# 4.17 Predicting DNA hybridization kinetics from sequence
+
+Item four point seventeen is a depth item, to go with lesson four point six. It is a paper by Zhang and colleagues in Nature Chemistry, twenty eighteen: Predicting DNA hybridization kinetics from sequence.
+
+It predicts how fast two strands hybridise, not only whether they do. It is a reminder that rate is a separate question from affinity, and that a modest, carefully measured dataset can support a useful model.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

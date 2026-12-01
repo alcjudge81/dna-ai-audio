@@ -1,0 +1,7 @@
+# 3.19 Deep Dive into LLMs like ChatGPT
+
+Item three point nineteen is one of the depth picks, to go with lesson three point eleven. It is a video by Andrej Karpathy on YouTube: Deep Dive into LLMs like ChatGPT. About three and a half hours.
+
+It is the best single explanation of how large language models are built, trained and used, end to end. It is mostly talk over slides, so it works with the screen in a dashboard mount.
+
+Without YouTube Premium, keep the screen on, or add the YouTube link to NotebookLM as a source and listen to a Deep Dive instead. Links are in this episode's notes and in the course hub.

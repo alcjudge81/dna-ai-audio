@@ -1,0 +1,7 @@
+# 3.12 MLG 034 and 035 Large Language Models 1 and 2
+
+Item three point twelve is two episodes of the Machine Learning Guide podcast, numbers thirty-four and thirty-five: Large Language Models, parts one and two, from May twenty twenty-five. Fifty-one and forty-five minutes.
+
+They tell how transformers became today's large models: scaling, pretraining, fine-tuning, in-context learning and retrieval. You have already worked through a transformer layer's arithmetic; this fills in the training and usage story around it.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

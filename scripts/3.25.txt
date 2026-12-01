@@ -1,0 +1,7 @@
+# 3.25 Random synaptic feedback weights support error backpropagation for deep learning
+
+Item three point twenty-five is a depth item, to go with lesson three point seventeen. It is a paper by Lillicrap and colleagues in Nature Communications, twenty sixteen: Random synaptic feedback weights support error backpropagation for deep learning.
+
+It shows that the backward pass does not need a perfect copy of the forward weights: fixed random feedback still trains a network. It is one of the results that makes learning in physical hardware look less hopeless.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

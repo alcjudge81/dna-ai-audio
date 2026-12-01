@@ -1,0 +1,7 @@
+# 3.16 The Hardware Lottery
+
+Item three point sixteen is an essay by Hooker, posted on arXiv in twenty twenty: The Hardware Lottery.
+
+It argues that which AI ideas win has depended on which hardware happened to exist. Hear it as a licence: if the hardware were molecular, different architectures might win. Hear it also as a warning about how hard an incumbent is to dislodge.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

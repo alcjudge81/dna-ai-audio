@@ -1,0 +1,7 @@
+# 3.20 MLG 005, 007, 008 and 015: the statistical ground floor
+
+Item three point twenty is a depth item, to go with lesson three point one. It is four episodes of the Machine Learning Guide podcast, numbers five, seven, eight and fifteen: linear regression, logistic regression, maths, and performance. About two hours and twenty minutes in all.
+
+They cover cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

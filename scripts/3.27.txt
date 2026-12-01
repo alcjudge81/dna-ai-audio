@@ -1,0 +1,7 @@
+# 3.27 Learning without neurons in physical systems
+
+Item three point twenty-seven is one of the depth picks, to go with lesson three point seventeen. It is a review by Stern and Murugan in the Annual Review of Condensed Matter Physics, twenty twenty-three: Learning without neurons in physical systems.
+
+It is a physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. It is the most relevant conceptual frame for chemistry that trains itself.
+
+There is a free preprint on arXiv. Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

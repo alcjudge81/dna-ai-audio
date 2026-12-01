@@ -1,0 +1,7 @@
+# 4.16 Megan Engel: Harnessing Machine Learning to Build Better Molecular Models
+
+Item four point sixteen is a depth item, to go with lesson four point six. It is an episode of the molpigs podcast from January twenty twenty-six: Megan Engel, Harnessing Machine Learning to Build Better Molecular Models. About fifty-two minutes.
+
+It is a conversation about using machine learning to build better molecular models, and a useful counterpoint to BINND's purely data-driven route.
+
+The link to the episode in Apple Podcasts is in this episode's notes and in the course hub.

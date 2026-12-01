@@ -1,0 +1,7 @@
+# 3.10 MLG 033 Transformers
+
+Item three point ten is episode thirty-three of the Machine Learning Guide podcast: Transformers, from February twenty twenty-five. About forty-three minutes.
+
+It explains attention and the transformer block without pictures. Listen for the idea that attention is a lookup by content, which lesson five point twenty connects to search by hybridisation.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

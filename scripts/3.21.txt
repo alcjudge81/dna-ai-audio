@@ -1,0 +1,7 @@
+# 3.21 MLG 029 Reinforcement Learning and MLG 036 Autoencoders
+
+Item three point twenty-one is a depth item, to go with lesson three point seventeen. It is two episodes of the Machine Learning Guide podcast: twenty-nine, Reinforcement Learning, and thirty-six, Autoencoders. Forty-three and sixty-six minutes.
+
+They cover two further families of learning: by reward, and by compression. Reinforcement learning is the closest software cousin of learning by selection, which matters in phase six.
+
+Find it in Apple Podcasts under Machine Learning Guide. Links are in this episode's notes and in the course hub.

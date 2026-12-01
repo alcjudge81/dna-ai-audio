@@ -1,0 +1,7 @@
+# 3.24 Attention Is All You Need
+
+Item three point twenty-four is one of the depth picks, to go with lesson three point nine. It is the transformer paper: Attention Is All You Need, by Vaswani and colleagues, presented at the NeurIPS conference in twenty seventeen.
+
+It is short and readable once lesson three point nine has given you the vocabulary.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button. The prompt skips the translation benchmarks.

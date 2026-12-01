@@ -1,0 +1,7 @@
+# 3.13 Deep learning
+
+Item three point thirteen is a review by LeCun, Bengio and Hinton in Nature, twenty fifteen, titled simply Deep learning.
+
+It is the field's own summary by three of its founders, written just before transformers. It is dense and authoritative, and good consolidation once lessons three point one to three point nine are behind you.
+
+It is not open access, so get the PDF through the NC State library. Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button. The prompt also asks what the twenty fifteen view missed.

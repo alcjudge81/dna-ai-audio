@@ -1,0 +1,7 @@
+# 4.18 A deep learning approach to programmable RNA switches, with its companion paper on riboregulators
+
+Item four point eighteen is a depth item, to go with lesson four point six. It is a matched pair of papers in Nature Communications, twenty twenty, by Angenent-Mari and colleagues and by Valeri and colleagues, on deep learning for programmable RNA switches.
+
+Both trained deep networks on a large measured library of toehold switches. Together they are the best worked example of sequence-to-function learning for an engineered nucleic-acid device.
+
+Links to both papers are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

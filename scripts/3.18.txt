@@ -1,0 +1,7 @@
+# 3.18 Why Machines Learn: The Elegant Math Behind Modern AI
+
+Item three point eighteen is one of the depth picks, to go with lesson three point four. It is an audiobook: Why Machines Learn, The Elegant Math Behind Modern AI, by Anil Ananthaswamy, read by Rene Ruiz. Thirteen and a half hours.
+
+It tells this whole phase's mathematics as history: perceptrons, gradient descent, Bayes, kernels, Hopfield networks, backpropagation and deep networks. It suits your maths background, and is the best single depth item in the course. It comes with a PDF of equations, but you will follow most of it without.
+
+Try Libby first, through Wake County Public Libraries, then the audiobook hours in Spotify Premium, then Audible. Links are in this episode's notes and in the course hub.

@@ -1,0 +1,7 @@
+# 4.19 A primer on deep learning in genomics
+
+Item four point nineteen is a depth item, to go with lesson three point seven. It is a paper by Zou and colleagues in Nature Genetics, twenty nineteen: A primer on deep learning in genomics.
+
+It is a tutorial written for biologists, with a worked example of a convolutional network finding a motif. It makes useful revision of phase three in genomic vocabulary.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.
