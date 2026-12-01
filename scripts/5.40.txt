@@ -1,0 +1,7 @@
+# 5.40 Interpretable molecular decision-making with DNA-based scalable and memory-efficient tree computation
+
+Item five point forty is a depth item, to go with lesson five point ten. It is a paper by Liu and colleagues in Nature Communications, November twenty twenty-five: Interpretable molecular decision-making with DNA-based scalable and memory-efficient tree computation.
+
+It builds decision trees in DNA: your tree-based background meets strand displacement. Listen for how strand counts scale with the tree, and how it compares with DNA neural networks.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

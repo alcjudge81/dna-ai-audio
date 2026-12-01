@@ -1,0 +1,7 @@
+# 5.35 Diverse and robust molecular algorithms using reprogrammable DNA self-assembly
+
+Item five point thirty-five is a depth item, to go with lesson five point seventeen. It is a paper by Woods and colleagues in Nature, twenty nineteen: Diverse and robust molecular algorithms using reprogrammable DNA self-assembly.
+
+One set of tiles runs many six-bit algorithms: self-assembly as a reprogrammable computer. Listen for how tiles implement a circuit layer by layer, how reprogramming works, and the error rates.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

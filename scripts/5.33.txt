@@ -1,0 +1,7 @@
+# 5.33 Analog computation by DNA strand displacement circuits
+
+Item five point thirty-three is a depth item, to go with lesson two point two. It is a paper by Song and colleagues in ACS Synthetic Biology, twenty sixteen: Analog computation by DNA strand displacement circuits.
+
+It does addition, subtraction and multiplication on concentrations: the analog alternative to seesaw logic. Listen for the accuracy achieved, and how errors grow when gates are chained.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

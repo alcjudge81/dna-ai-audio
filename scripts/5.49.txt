@@ -1,0 +1,7 @@
+# 5.49 Parallel molecular data storage by printing epigenetic bits on DNA
+
+Item five point forty-nine is a depth item, to go with lesson five point twenty. It is a paper by Zhang and colleagues in Nature, twenty twenty-four: Parallel molecular data storage by printing epigenetic bits on DNA.
+
+It writes data by methylating premade DNA instead of synthesising new strands: three hundred and fifty bits per reaction. It is a different answer to the cost of writing.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

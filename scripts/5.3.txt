@@ -1,0 +1,7 @@
+# 5.3 Dynamic DNA nanotechnology using strand-displacement reactions
+
+Item five point three is a review by Zhang and Seelig in Nature Chemistry, twenty eleven: Dynamic DNA nanotechnology using strand-displacement reactions.
+
+It is the standard review of the mechanism under almost every circuit in this phase. If you have already listened to it, go straight to lesson five point four.
+
+It is not open access, so get the PDF through the NC State library. Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button. The prompt asks for rate constants and concentrations wherever the paper gives them.

@@ -1,0 +1,7 @@
+# 5.48 Three NC State storage papers: dynamic access, file operations and stability
+
+Item five point forty-eight is a depth item, to go with lesson five point twenty. It is three NC State storage papers in Nature Communications: Lin and colleagues in twenty twenty, Tomek and colleagues in twenty twenty-one, and Matange and colleagues in twenty twenty-one.
+
+They are the NC State line before the twenty twenty-four engine: reading files without destroying them, primers that select groups of files, and why chemical stability belongs in the design from the start.
+
+Links to all three are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button. Use one notebook per paper.

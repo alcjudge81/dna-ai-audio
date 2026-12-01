@@ -1,0 +1,7 @@
+# 5.19 A thermodynamically favoured molecular computer
+
+Item five point nineteen is a paper by Stérin, Eshra, Evans, Adio and Woods in Nature, published September twenty twenty-six: A thermodynamically favoured molecular computer.
+
+It describes a scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two twenty-five-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It answers the question lesson two point seven raises, and challenges the idea that molecular computing must be slow and single-use.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

@@ -1,0 +1,7 @@
+# 5.36 Programming and training rate-independent chemical reaction networks
+
+Item five point thirty-six is a depth item, to go with item five point fourteen. It is a paper by Vasić and colleagues in PNAS, twenty twenty-two: Programming and training rate-independent chemical reaction networks.
+
+It is the follow-up to item five point fourteen: training reaction networks directly. Listen for what can be computed without depending on reaction rates, and how such networks are trained.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

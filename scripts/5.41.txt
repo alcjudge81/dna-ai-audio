@@ -1,0 +1,7 @@
+# 5.41 Chemical implementation of neural networks and Turing machines
+
+Item five point forty-one is a depth item, to go with lesson five point four. It is a paper by Hjelmfelt, Weinberger and Ross in PNAS, nineteen ninety-one: Chemical implementation of neural networks and Turing machines.
+
+It is the origin of chemical neural networks, written in the language of reaction kinetics you already speak. Listen for how a neuron is built from coupled reactions, and what it assumes about the kinetics.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

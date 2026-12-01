@@ -1,0 +1,7 @@
+# 5.51 Jacob Majikes: The boring, basic details of molecular programming
+
+Item five point fifty-one is a depth item, to go with lesson five point two. It is an episode of the molpigs podcast: Jacob Majikes, The boring, basic details of molecular programming. About fifty-five minutes.
+
+It covers the unglamorous practical details that decide whether an experiment works. It is useful before you start building.
+
+The link to the episode in Apple Podcasts is in this episode's notes and in the course hub.

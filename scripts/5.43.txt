@@ -1,0 +1,7 @@
+# 5.43 Synthetic neuromorphic computing in living cells
+
+Item five point forty-three is a depth item, to go with lesson five point fifteen. It is a paper by Rizik and colleagues in Nature Communications, twenty twenty-two: Synthetic neuromorphic computing in living cells.
+
+It describes perceptron-like gene circuits in bacteria. Listen for how weights and thresholds are set genetically, which functions were computed, and what limits the scale.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

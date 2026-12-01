@@ -1,0 +1,7 @@
+# 5.44 Synthetic analog computation in living cells
+
+Item five point forty-four is a depth item, to go with lesson two point two. It is a paper by Daniel and colleagues in Nature, twenty thirteen: Synthetic analog computation in living cells.
+
+It does analog arithmetic with three genes instead of digital logic with dozens: Sarpeshkar's argument, demonstrated. Listen for the logarithmic-domain circuits, the dynamic range, and the parts saved.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

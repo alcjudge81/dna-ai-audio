@@ -1,0 +1,7 @@
+# 5.29 Programmable chemical controllers made from DNA
+
+Item five point twenty-nine is a depth item, to go with lesson five point four. It is a paper by Chen and colleagues in Nature Nanotechnology, twenty thirteen: Programmable chemical controllers made from DNA.
+
+Here reaction networks are compiled to DNA and run: the experimental follow-through on item five point five, including a consensus algorithm. Listen for how well model and experiment agree, and where the errors come from.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

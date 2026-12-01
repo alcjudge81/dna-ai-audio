@@ -1,0 +1,7 @@
+# 5.16 Nonlinear decision-making with enzymatic neural networks
+
+Item five point sixteen is a paper by Okumura and colleagues in Nature, twenty twenty-two: Nonlinear decision-making with enzymatic neural networks.
+
+These are neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

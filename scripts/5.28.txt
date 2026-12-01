@@ -1,0 +1,7 @@
+# 5.28 Enzyme-free nucleic acid logic circuits
+
+Item five point twenty-eight is a depth item, to go with lesson five point two. It is a paper by Seelig, Soloveichik, Zhang and Winfree in Science, twenty oh six: Enzyme-free nucleic acid logic circuits.
+
+It describes the first strand-displacement logic circuits with signal restoration, the start of the line that leads to seesaw gates. Listen for the gate design, how restoration and amplification were achieved, circuit size and speed.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

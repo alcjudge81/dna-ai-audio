@@ -1,0 +1,7 @@
+# 5.21 Ideas: The journey to DNA data storage
+
+Item five point twenty-one is an episode of the Microsoft Research Podcast from November twenty twenty-four: Ideas, The journey to DNA data storage. About forty-three minutes.
+
+Microsoft's DNA storage team talk through the engineering that has to work before any computing can happen: writing, random access, reading, error correction and cost. Listen for where they place the bottleneck. It is not where most computing papers put it.
+
+Links are in this episode's notes and in the course hub.

@@ -1,0 +1,7 @@
+# 5.31 Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components
+
+Item five point thirty-one is a depth item, to go with lesson one point seven. It is a paper by Thubagere and colleagues in Nature Communications, twenty seventeen: Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components.
+
+It is the engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands. Listen for what the compiler automates and what calibration was still needed.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

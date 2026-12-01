@@ -1,0 +1,7 @@
+# 5.24 Parallel molecular computation on digital data stored in DNA
+
+Item five point twenty-four is a paper by Wang and colleagues in PNAS, twenty twenty-three: Parallel molecular computation on digital data stored in DNA.
+
+It computes on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule one hundred and ten. It is the clearest statement of what parallelism inside storage does and does not give you.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

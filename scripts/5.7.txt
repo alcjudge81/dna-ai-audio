@@ -1,0 +1,7 @@
+# 5.7 Dominic Scalise on building a stored-program chemical computer
+
+Item five point seven is an episode of the molpigs podcast: Dominic Scalise on building a stored-program chemical computer. About sixty-nine minutes.
+
+Scalise, then in Lulu Qian's lab, talks through what it would take to build a chemical computer that stores and runs programs. It joins lesson one point four to lesson five point six: architecture questions asked of molecules.
+
+In Apple Podcasts, open the show and scroll to this episode, from late twenty twenty. Links are in this episode's notes and in the course hub.

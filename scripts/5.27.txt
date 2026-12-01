@@ -1,0 +1,7 @@
+# 5.27 Molecular computation of solutions to combinatorial problems
+
+Item five point twenty-seven is a depth item, to go with lesson five point one. It is Adleman's paper in Science, nineteen ninety-four: Molecular computation of solutions to combinatorial problems.
+
+It is the origin story, four pages long, and worth hearing once for how simple the idea was. Listen for how the graph was encoded in DNA, the generate-and-filter steps, how long the experiment took, and the scaling argument.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

@@ -1,0 +1,7 @@
+# 5.12 Heat-rechargeable computation in DNA logic circuits and neural networks
+
+Item five point twelve is a paper by Song and Qian in Nature, twenty twenty-five: Heat-rechargeable computation in DNA logic circuits and neural networks.
+
+Most DNA circuits run once and die. Here a temperature ramp resets circuits of more than two hundred species within minutes, for at least sixteen rounds of computation with new inputs each time. Reuse is the precondition for anything iterative, training included.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

@@ -1,0 +1,7 @@
+# 6.3 Training of physical neural networks
+
+Item six point three is a review by Momeni and colleagues in Nature, twenty twenty-five: Training of physical neural networks.
+
+It covers how people train neural networks that live in physical hardware: training in simulation, physics-aware training, equilibrium propagation, local rules and perturbation. Every method in it is a candidate for training chemistry, and none was written with chemistry in mind. That gap is an opportunity.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

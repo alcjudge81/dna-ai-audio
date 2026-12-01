@@ -1,0 +1,7 @@
+# 5.9 Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks
+
+Item five point nine is a paper by Cherry and Qian in Nature, twenty eighteen: Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks.
+
+You have this one. Listen again after lesson five point eight and phase three, with the course's focus prompt, and it becomes a paper about architecture choice: why winner-take-all, and what that bought in scale. The prompt asks, among other things, why this design reached nine classes of hundred-bit patterns when earlier designs handled four.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

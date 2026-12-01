@@ -1,0 +1,7 @@
+# 5.13 Deep convolutional and fully-connected DNA neural networks
+
+Item five point thirteen is a paper by Liu and colleagues in Nature Communications, November twenty twenty-five: Deep convolutional and fully-connected DNA neural networks.
+
+It aims at the weak point of earlier DNA networks: analog accuracy. It reports weighted sums accurate to a few percent, small convolutional and fully connected networks, and a reset step. Compare its claims with the Caltech papers on precision, depth and reuse, and note how slow the nonlinear step is.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

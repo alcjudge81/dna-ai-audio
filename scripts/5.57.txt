@@ -1,0 +1,7 @@
+# 5.57 Molecular convolutional neural networks with DNA regulatory circuits
+
+Item five point fifty-seven is a depth item, to go with lesson five point ten. It is a paper by Xiong and colleagues in Nature Machine Intelligence, twenty twenty-two: Molecular convolutional neural networks with DNA regulatory circuits.
+
+It is an earlier convolutional DNA network. Compare it with item five point thirteen, listening for how convolution was implemented, the number of classes, and the time per classification.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

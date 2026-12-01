@@ -1,0 +1,7 @@
+# 5.22 A primordial DNA store and compute engine
+
+Item five point twenty-two is your lab's flagship paper, by Lin and colleagues in Nature Nanotechnology, twenty twenty-four: A primordial DNA store and compute engine.
+
+Listen as if you had to defend it to a computer architect. What is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

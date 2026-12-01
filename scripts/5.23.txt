@@ -1,0 +1,7 @@
+# 5.23 Molecular-level similarity search brings computing to DNA data storage
+
+Item five point twenty-three is a paper by Bee and colleagues in Nature Communications, twenty twenty-one: Molecular-level similarity search brings computing to DNA data storage.
+
+It is the most convincing AI-shaped workload yet run in DNA. A neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over one point six million images happens by chemistry. With BINND, it is a second case of machine learning used to design the molecules.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

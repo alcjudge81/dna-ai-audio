@@ -1,0 +1,7 @@
+# 5.42 A synthetic protein-level neural network in mammalian cells
+
+Item five point forty-two is a depth item, to go with lesson five point fifteen. It is a paper by Chen and colleagues in Science, twenty twenty-four: A synthetic protein-level neural network in mammalian cells.
+
+It builds winner-take-all computation from designed proteins inside cells: the same architecture as item five point nine, in a different chemistry. Listen for how proteins implement the weights, and why proteins were used.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

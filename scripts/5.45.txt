@@ -1,0 +1,7 @@
+# 5.45 A molecular multi-gene classifier for disease diagnostics
+
+Item five point forty-five is a depth item, to go with lesson five point eight. It is a paper by Lopez, Wang and Seelig in Nature Chemistry, twenty eighteen: A molecular multi-gene classifier for disease diagnostics.
+
+A classifier is trained in software and run in DNA on expression signatures. It is the diagnostic use case, where a molecular computer goes where electronics cannot.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

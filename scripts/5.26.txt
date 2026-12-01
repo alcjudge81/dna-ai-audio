@@ -1,0 +1,7 @@
+# 5.26 Neural network computation with DNA strand displacement cascades
+
+Item five point twenty-six is a depth item, to go with lesson five point eight. It is a paper by Qian, Winfree and Bruck in Nature, twenty eleven: Neural network computation with DNA strand displacement cascades.
+
+It is the four-neuron associative memory. Compare it with the twenty eighteen winner-take-all design to see why the architecture changed, and listen for what made it hard to enlarge.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

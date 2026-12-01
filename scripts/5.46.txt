@@ -1,0 +1,7 @@
+# 5.46 Molecular digital data storage using DNA
+
+Item five point forty-six is one of the depth picks, to go with lesson five point twenty. It is a review by Ceze, Nivala and Strauss in Nature Reviews Genetics, twenty nineteen: Molecular digital data storage using DNA.
+
+It is the standard review of DNA storage: encoding, synthesis, random access, sequencing and cost.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

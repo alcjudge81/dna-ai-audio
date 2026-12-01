@@ -1,0 +1,7 @@
+# 5.39 Neural networks consisting of DNA
+
+Item five point thirty-nine is a depth item, to go with lesson five point eight. It is a short tutorial chapter posted on arXiv in twenty twenty-five: Neural networks consisting of DNA.
+
+It walks through the winner-take-all network step by step, then DNA reservoir computing, and ends with open problems. It is a good second hearing of lesson five point eight.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

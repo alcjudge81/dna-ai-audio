@@ -1,0 +1,7 @@
+# 5.5 DNA as a universal substrate for chemical kinetics
+
+Item five point five is a paper by Soloveichik, Seelig and Winfree in PNAS, twenty ten: DNA as a universal substrate for chemical kinetics.
+
+It is the result that makes reaction networks a real programming language: any set of mass-action equations you can write down can, in principle, be built from strand displacement. For a chemical engineer this is the most natural doorway into the field.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

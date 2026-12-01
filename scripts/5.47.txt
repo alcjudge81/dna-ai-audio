@@ -1,0 +1,7 @@
+# 5.47 Random access in large-scale DNA data storage
+
+Item five point forty-seven is a depth item, to go with lesson five point twenty. It is a paper by Organick and colleagues in Nature Biotechnology, twenty eighteen: Random access in large-scale DNA data storage.
+
+It is the two-hundred-megabyte demonstration with primer-based random access. Listen for how the primers were designed, how much coverage decoding needed, and what limited the scale.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

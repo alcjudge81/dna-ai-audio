@@ -1,0 +1,7 @@
+# 5.30 Enzyme-free nucleic acid dynamical systems
+
+Item five point thirty is a depth item, to go with lesson one point two. It is a paper by Srinivas and colleagues in Science, twenty seventeen: Enzyme-free nucleic acid dynamical systems.
+
+It describes a chemical oscillator built from strand displacement alone, the closest thing the field has to a clock. Listen for what limited the number of oscillations, and what the authors learned about leak.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

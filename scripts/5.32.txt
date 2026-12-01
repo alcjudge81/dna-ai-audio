@@ -1,0 +1,7 @@
+# 5.32 Effective design principles for leakless strand displacement systems
+
+Item five point thirty-two is a depth item, to go with lesson one point nine. It is a paper by Wang, Thachuk, Ellington, Winfree and Soloveichik in PNAS, twenty eighteen: Effective design principles for leakless strand displacement systems.
+
+It shows how to design gates so that a spurious output needs several unlikely events at once: von Neumann's redundancy, in base pairs. Listen for the measured leak reduction, and its cost in speed and strand count.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

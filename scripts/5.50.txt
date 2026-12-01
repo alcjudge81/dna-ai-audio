@@ -1,0 +1,7 @@
+# 5.50 DNA Fountain enables a robust and efficient storage architecture
+
+Item five point fifty is a depth item, to go with lesson one point eight. It is a paper by Erlich and Zielinski in Science, twenty seventeen: DNA Fountain enables a robust and efficient storage architecture.
+
+It applies fountain codes to DNA, approaching the capacity of the channel: the coding side of lesson one point eight. Listen for what a fountain code is, and how it handles dropout and constraints on sequences.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

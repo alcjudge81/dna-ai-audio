@@ -1,0 +1,7 @@
+# 5.14 Deep Molecular Programming: a natural implementation of binary-weight ReLU neural networks
+
+Item five point fourteen is a paper by Vasić, Chalk, Khurshid and Soloveichik, presented at the ICML machine-learning conference in twenty twenty: Deep Molecular Programming, a natural implementation of binary-weight ReLU neural networks.
+
+It is the cleanest theoretical bridge between phase three and this phase: a binary-weight network trained normally in software compiles directly into a reaction network whose answer does not depend on reaction rates. Train in silico, deploy in chemistry.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

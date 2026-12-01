@@ -1,0 +1,7 @@
+# 5.18 Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly
+
+Item five point eighteen is a paper by Evans, O'Brien, Winfree and Murugan in Nature, twenty twenty-four: Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly.
+
+It is pattern recognition with no circuit at all: nine hundred and seventeen DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, a hundred and fifty hours, and it is the best example of computation falling out of a physical process.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

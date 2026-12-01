@@ -1,0 +1,7 @@
+# 5.11 Supervised learning in DNA neural networks
+
+Item five point eleven is a paper by Cherry and Qian in Nature, twenty twenty-five: Supervised learning in DNA neural networks.
+
+It is the first enzyme-free DNA network that learns from examples in the tube, instead of having its weights computed on a laptop. Training examples arrive as molecules and are written into concentrations that later classify hundred-bit patterns. Listen closely for what kind of learning this is, and what kind it is not.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

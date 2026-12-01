@@ -1,0 +1,7 @@
+# 5.37 Chemical Boltzmann Machines
+
+Item five point thirty-seven is a depth item, to go with lesson three point seventeen. It is a paper by Poole and colleagues at the DNA twenty-three conference, twenty seventeen: Chemical Boltzmann Machines.
+
+You have this one. It describes stochastic reaction networks that sample from learned probability distributions. Listen for inference by clamping, the proposed learning rules, and how many molecules they need.
+
+Links are in this episode's notes and in the course hub. There is also a copy in the Caltech repository. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

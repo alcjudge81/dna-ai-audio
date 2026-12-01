@@ -1,0 +1,7 @@
+# 5.34 A spatially localized architecture for fast and modular DNA computing
+
+Item five point thirty-four is a depth item, to go with lesson five point fifteen. It is a paper by Chatterjee and colleagues in Nature Nanotechnology, twenty seventeen: A spatially localized architecture for fast and modular DNA computing.
+
+Gates are tethered to DNA origami so that signals pass between neighbours. It is faster, and the same sequences can be reused in different places. Listen for how localisation changes the kinetics.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

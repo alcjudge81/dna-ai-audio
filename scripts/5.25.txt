@@ -1,0 +1,7 @@
+# 5.25 Scaling up digital circuit computation with DNA strand displacement cascades
+
+Item five point twenty-five is a depth item, to go with lesson five point six. It is a paper by Qian and Winfree in Science, twenty eleven: Scaling up digital circuit computation with DNA strand displacement cascades.
+
+You have read this. Listen again after lesson five point six and hear it as a paper about signal restoration: the seesaw gate, thresholding and catalysis, dual-rail logic, and the square-root circuit.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.
