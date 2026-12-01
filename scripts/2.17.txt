@@ -1,0 +1,7 @@
+# 2.17 Analog synthetic biology
+
+Item two point seventeen is a depth item, to go with lesson two point two. It is a paper by Sarpeshkar in the Philosophical Transactions of the Royal Society, twenty fourteen: Analog synthetic biology.
+
+Sarpeshkar carries his analog-versus-digital argument into living cells, and claims cells compute mostly in analog because it saves parts and energy. It is a bridge between this phase and the cell-based circuits of phase five.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

@@ -1,0 +1,7 @@
+# 2.12 Two Paths to Intelligence
+
+Item two point twelve is one of the depth picks, to go with lesson two point five. It is a public lecture by Geoffrey Hinton in Cambridge, May twenty twenty-three: Two Paths to Intelligence. About seventy minutes.
+
+It is the source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you. The rest is about AI risk.
+
+Without YouTube Premium, keep the screen on, or add the YouTube link to NotebookLM as a source and listen to a Deep Dive instead. Links are in this episode's notes and in the course hub.

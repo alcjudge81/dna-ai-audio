@@ -1,0 +1,7 @@
+# 2.16 Hardware implementation of memristor-based artificial neural networks
+
+Item two point sixteen is a depth item, to go with lesson two point four. It is a review by Aguirre and colleagues in Nature Communications, twenty twenty-four: Hardware implementation of memristor-based artificial neural networks.
+
+It is a long, practical review of how analog neural-network chips are built, from devices to converters. Dip in for the sections on what goes wrong in practice: variability, drift and the cost of conversion.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

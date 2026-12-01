@@ -1,0 +1,7 @@
+# 1.13 Crash Course Computer Science, episodes 1 to 9
+
+Item one point thirteen is a depth item, to go with lesson one point four. It is a video series: Crash Course Computer Science, episodes one to nine, from Crash Course on YouTube. About a hundred minutes in all.
+
+It is an animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.
+
+Without YouTube Premium, keep the screen on, or add the YouTube link to NotebookLM as a source and listen to a Deep Dive instead. The playlist link is in this episode's notes and in the course hub; episodes one to nine come first.

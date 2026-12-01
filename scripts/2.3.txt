@@ -1,0 +1,7 @@
+# 2.3 Analog versus digital: extrapolating from electronics to neurobiology
+
+Item two point three is a paper by Sarpeshkar in Neural Computation, nineteen ninety-eight: Analog versus digital, extrapolating from electronics to neurobiology.
+
+It is the classic quantitative comparison. Sarpeshkar derives why analog is cheaper at low precision and digital at high precision, and argues that the best machines, brains included, are hybrids that alternate analog computing with digital restoration. That hybrid picture is the template for most serious DNA architectures.
+
+It is not open access, so get the PDF through the NC State library. Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

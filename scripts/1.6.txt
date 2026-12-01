@@ -1,0 +1,7 @@
+# 1.6 The Pattern on the Stone, chapters 5 to 9
+
+Item one point six is the rest of The Pattern on the Stone, by Daniel Hillis, read by Lewis Arlt. This part is chapters five to nine, about two and a half hours.
+
+These chapters cover algorithms and heuristics, memory and codes, parallel computers, machines that learn, and evolution as an engineering method. Hillis built one of the first massively parallel machines, so his chapter on parallelism is the one to hear twice. It is the honest version of the argument you will make for molecules.
+
+Try Libby first, through Wake County Public Libraries, then the audiobook hours in Spotify Premium, then Audible. The link to the listing is in this episode's notes and in the course hub.

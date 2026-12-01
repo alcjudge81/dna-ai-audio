@@ -1,0 +1,7 @@
+# 2.15 The thermodynamic efficiency of computations made in cells across the range of life
+
+Item two point fifteen is a depth item, to go with lesson two point seven. It is a paper by Kempes, Wolpert, Cohen and Pérez-Mercader in the Philosophical Transactions of the Royal Society, twenty seventeen: The thermodynamic efficiency of computations made in cells across the range of life.
+
+It estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. That makes it a reference point for what molecular machinery can achieve.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

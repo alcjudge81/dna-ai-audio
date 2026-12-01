@@ -1,0 +1,7 @@
+# 2.18 Equilibrium Propagation: bridging the gap between energy-based models and backpropagation
+
+Item two point eighteen is a depth item, to go with lesson two point five. It is a paper by Scellier and Bengio in Frontiers in Computational Neuroscience, twenty seventeen: Equilibrium Propagation, bridging the gap between energy-based models and backpropagation.
+
+It describes a learning rule for systems that settle to an energy minimum: compare two settled states and you have the gradient. It is one of the few rules that a physical system at equilibrium could run on itself.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

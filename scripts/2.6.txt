@@ -1,0 +1,7 @@
+# 2.6 Deep physical neural networks trained with backpropagation
+
+Item two point six is a paper by Wright and colleagues in Nature, twenty twenty-two: Deep physical neural networks trained with backpropagation.
+
+It is the cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

@@ -1,0 +1,7 @@
+# 2.14 Analog computing, parts 1 and 2
+
+Item two point fourteen is a depth item, to go with lesson two point four. It is a pair of Veritasium videos on YouTube about analog computing, forty-three minutes in all. Part one is The Most Powerful Computers You've Never Heard Of; part two is Future Computers Will Be Radically Different.
+
+Part one shows mechanical and electronic analog computers at work; part two covers analog chips for neural networks. They give good pictures for lessons two point one and two point four.
+
+Without YouTube Premium, keep the screen on, or add the YouTube link to NotebookLM as a source and listen to a Deep Dive instead. Links are in this episode's notes and in the course hub.

@@ -1,0 +1,7 @@
+# 1.3 The Pattern on the Stone, chapters 1 to 4
+
+Item one point three is the audiobook of The Pattern on the Stone, by Daniel Hillis, read by Lewis Arlt. This part is chapters one to four, about two hours.
+
+Hillis builds logic from sticks, string and water valves before he mentions electronics: exactly the habit of mind you need. These chapters cover Boolean logic, universal building blocks, programming and Turing machines. Listen for his argument that the physical parts stop mattering once they are reliable switches, then ask which of his assumptions a test tube breaks.
+
+Try Libby first, through Wake County Public Libraries, then the audiobook hours in Spotify Premium, then Audible. The listing link is in this episode's notes and in the course hub.

@@ -1,0 +1,7 @@
+# 2.11 Toward a formal theory for computing machines made out of whatever physics offers
+
+Item two point eleven is a paper by Jaeger, Noheda and van der Wiel in Nature Communications, twenty twenty-three: Toward a formal theory for computing machines made out of whatever physics offers.
+
+It is a theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.
+
+Links are in this episode's notes and in the course hub. The full text is free. For NotebookLM: a Deep Dive at the longer length, with the focus prompt from the hub's Copy prompt button.

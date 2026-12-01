@@ -1,0 +1,7 @@
+# 2.13 The Forward-Forward Algorithm: Some Preliminary Investigations
+
+Item two point thirteen is a depth item, to go with lesson two point five. It is a paper by Geoffrey Hinton, posted on arXiv in twenty twenty-two: The Forward-Forward Algorithm, Some Preliminary Investigations.
+
+It is the paper behind lesson two point five. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.
+
+Links are in this episode's notes and in the course hub. For NotebookLM: a Deep Dive at the default length, with the focus prompt from the hub's Copy prompt button.

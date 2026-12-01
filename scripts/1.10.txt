@@ -1,0 +1,7 @@
+# 1.10 In Our Time: P v NP
+
+Item one point ten is a depth item, to go with lesson one point five. It is an episode of In Our Time, from BBC Radio Four, on P versus NP, first broadcast in November twenty fifteen. About forty-six minutes.
+
+Three mathematicians explain polynomial and exponential time to a non-specialist host, slowly and well. It is worth it if lesson one point five left the difference between finding an answer and checking one feeling abstract.
+
+It is also in Apple Podcasts, under In Our Time: Science. The link to the episode page, which has a player, is in this episode's notes and in the course hub.

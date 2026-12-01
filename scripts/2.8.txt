@@ -1,0 +1,7 @@
+# 2.8 Tom Ouldridge: Molecular Programming and the Physics of Computation
+
+Item two point eight is an episode of the molpigs podcast: Tom Ouldridge on molecular programming and the physics of computation. About eighty-five minutes.
+
+Ouldridge works on exactly the question in lesson two point seven: what thermodynamics permits a molecular computer to do, and what copying and measuring information must cost. Listen for his distinction between systems that sit at equilibrium and systems that must be driven, and for why Maxwell's demon keeps coming up.
+
+In Apple Podcasts, open the show and scroll to this episode, from early twenty twenty-one. Links are in this episode's notes and in the course hub.
