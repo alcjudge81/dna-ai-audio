@@ -65,7 +65,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made
    it, then the item's `why` text, then where the link is ('in this episode's notes and in the course hub'). For papers add the
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.
-   DONE 1 December 2026: all 93 lead-ins written, including the four depth items added under item 6 (not yet rendered). Each is voice A only and uses only the
+   DONE 1 December 2026: all 93 lead-ins written, including the four depth items added under item 6 and all 93 rendered on 1 December 2026 (feed: 143 episodes). Each is voice A only and uses only the
    facts in the item's syllabus entry; papers end with the NotebookLM length and point to the hub's Copy prompt button.
 4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
    5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
