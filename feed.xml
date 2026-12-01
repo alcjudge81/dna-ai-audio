@@ -962,14 +962,86 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
+<title>4.9 Desk lab 1: a first training loop</title>
+<description>Train a tiny network on synthetic data in PyTorch, watch the loss, overfit one batch on purpose, then break it three ways and see what each failure looks like.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.9</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.9.mp3" length="263198" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.9</guid>
+<pubDate>Mon, 16 Nov 2026 13:16:00 +0000</pubDate>
+<itunes:duration>44</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.10 Desk lab 2: a mini-BINND on simulated labels</title>
+<description>Generate random 20-mer pairs, label them with a thermodynamic calculation, encode them the way BINND does, train a small convolutional network and compare it with a Hamming-distance baseline.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.10</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.10.mp3" length="265659" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.10</guid>
+<pubDate>Mon, 16 Nov 2026 13:17:00 +0000</pubDate>
+<itunes:duration>44</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.11 Desk lab 3: evaluate like a reviewer</title>
+<description>Re-split the data so test sequences are unlike training ones, check for leakage, draw the curves, and test whether the interleaved encoding really helps.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.11</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.11.mp3" length="236707" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.11</guid>
+<pubDate>Mon, 16 Nov 2026 13:18:00 +0000</pubDate>
+<itunes:duration>39</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.12 Desk lab 4: tune and shrink</title>
+<description>Run an automated hyperparameter search with early stopping, then build a smaller model and plot accuracy against size and speed.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.12</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.12.mp3" length="217114" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.12</guid>
+<pubDate>Mon, 16 Nov 2026 13:19:00 +0000</pubDate>
+<itunes:duration>36</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>16</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.13 Desk lab 5: the real thing</title>
+<description>Clone the BINND repository, run the released model on a bait-by-prey matrix, and reproduce one evaluation figure on a subset of the public data.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.13</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.13.mp3" length="231801" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.13</guid>
+<pubDate>Mon, 16 Nov 2026 13:20:00 +0000</pubDate>
+<itunes:duration>38</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>4.14 From model to design: optimisation, active learning and the wet-lab loop</title>
 <description>Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3098023" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.14</guid>
-<pubDate>Mon, 16 Nov 2026 13:16:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:21:00 +0000</pubDate>
 <itunes:duration>516</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>13</itunes:episode>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.15 Desk lab 6: a neural network made of reactions</title>
+<description>Simulate a small winner-take-all DNA network as mass-action equations, then train its concentrations by gradient descent through the simulation.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.15</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.15.mp3" length="253853" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.15</guid>
+<pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
+<itunes:duration>42</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>19</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -982,10 +1054,10 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how sequences are encoded; how convolutional filters act as motif detectors; training and evaluation practice; and common pitfalls in genomic data.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.19.mp3" length="221588" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.19</guid>
-<pubDate>Mon, 16 Nov 2026 13:17:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:23:00 +0000</pubDate>
 <itunes:duration>37</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>14</itunes:episode>
+<itunes:episode>20</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -993,7 +1065,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3239237" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.1</guid>
-<pubDate>Mon, 16 Nov 2026 13:18:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:24:00 +0000</pubDate>
 <itunes:duration>540</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>1</itunes:episode>
@@ -1008,7 +1080,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the graph was encoded in DNA; the generate-and-filter steps; how long the experiment took; and the scaling argument.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.27.mp3" length="243931" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.27</guid>
-<pubDate>Mon, 16 Nov 2026 13:19:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:25:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>2</itunes:episode>
@@ -1021,7 +1093,7 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/372-erik-winfre
 Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/26/372-erik-winfree-on-dna-robots-and-computers/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.58.mp3" length="288263" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.58</guid>
-<pubDate>Mon, 16 Nov 2026 13:20:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:26:00 +0000</pubDate>
 <itunes:duration>48</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>3</itunes:episode>
@@ -1032,7 +1104,7 @@ Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/2
 <description>Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.2.mp3" length="3114273" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.2</guid>
-<pubDate>Mon, 16 Nov 2026 13:21:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
 <itunes:duration>519</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>4</itunes:episode>
@@ -1047,7 +1119,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: toehold-mediated strand displacement and what sets its rate; toehold exchange and reversibility; catalysis and amplification; and sources of leak. Give rate constants and concentrations wherever the paper does.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.3.mp3" length="254011" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.3</guid>
-<pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:28:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>5</itunes:episode>
@@ -1062,7 +1134,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the gate design; how restoration and amplification were achieved; circuit size; and speed.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.28.mp3" length="246214" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.28</guid>
-<pubDate>Mon, 16 Nov 2026 13:23:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:29:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>6</itunes:episode>
@@ -1074,7 +1146,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-the-boring-basic-details-of/id1555947480?i=1000648058303</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.51.mp3" length="177696" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.51</guid>
-<pubDate>Mon, 16 Nov 2026 13:24:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:30:00 +0000</pubDate>
 <itunes:duration>29</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>7</itunes:episode>
@@ -1085,7 +1157,7 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-t
 <description>Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.4.mp3" length="3167968" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.4</guid>
-<pubDate>Mon, 16 Nov 2026 13:25:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
 <itunes:duration>528</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>8</itunes:episode>
@@ -1101,7 +1173,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how an arbitrary unimolecular or bimolecular reaction is emulated by strand displacement; the role of fuel species and rate constants; the worked examples; and what approximations limit accuracy.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.5.mp3" length="241471" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.5</guid>
-<pubDate>Mon, 16 Nov 2026 13:26:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:32:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>9</itunes:episode>
@@ -1117,7 +1189,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how formal reactions were implemented; the consensus network; agreement between model and experiment; and sources of error.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.29.mp3" length="257310" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.29</guid>
-<pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:33:00 +0000</pubDate>
 <itunes:duration>43</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>10</itunes:episode>
@@ -1133,7 +1205,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how a neuron is built from coupled reactions; how networks and a Turing machine follow; and the assumptions about kinetics.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.41.mp3" length="253149" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.41</guid>
-<pubDate>Mon, 16 Nov 2026 13:28:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:34:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>11</itunes:episode>
@@ -1144,7 +1216,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.6.mp3" length="2673058" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.6</guid>
-<pubDate>Mon, 16 Nov 2026 13:29:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:35:00 +0000</pubDate>
 <itunes:duration>445</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>12</itunes:episode>
@@ -1157,7 +1229,7 @@ Episode page with player: https://player.fm/1BEjfLy
 The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.7.mp3" length="216283" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.7</guid>
-<pubDate>Mon, 16 Nov 2026 13:30:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
 <itunes:duration>36</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>13</itunes:episode>
@@ -1172,7 +1244,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the seesaw gate; how thresholding and catalysis restore signals; dual-rail logic; the square-root circuit; and how long the circuits took. End with the limits the authors foresaw.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.25.mp3" length="243227" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.25</guid>
-<pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:37:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>14</itunes:episode>
@@ -1184,7 +1256,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.59.mp3" length="287964" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.59</guid>
-<pubDate>Mon, 16 Nov 2026 13:32:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:38:00 +0000</pubDate>
 <itunes:duration>48</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>15</itunes:episode>
@@ -1195,7 +1267,7 @@ Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <description>Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931254" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.8</guid>
-<pubDate>Mon, 16 Nov 2026 13:33:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:39:00 +0000</pubDate>
 <itunes:duration>488</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>16</itunes:episode>
@@ -1211,7 +1283,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how memories are stored as molecules; how weighted sums, pairwise annihilation and signal restoration implement winner-take-all; why this design reached nine classes of 100-bit patterns when earlier designs handled four; and how long each classification takes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.9.mp3" length="270740" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.9</guid>
-<pubDate>Mon, 16 Nov 2026 13:34:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:40:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>17</itunes:episode>
@@ -1226,7 +1298,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how linear threshold gates were built from seesaw gates; how the associative memory was trained in silico; the scale; and what made it hard to enlarge.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.26.mp3" length="232271" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.26</guid>
-<pubDate>Mon, 16 Nov 2026 13:35:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:41:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>18</itunes:episode>
@@ -1241,7 +1313,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the winner-take-all network step by step; the reservoir-computing proposal; and open problems.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.39.mp3" length="217264" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.39</guid>
-<pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:42:00 +0000</pubDate>
 <itunes:duration>36</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>19</itunes:episode>
@@ -1256,7 +1328,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the classifier was trained and translated to DNA; accuracy on samples; and practical limits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.45.mp3" length="232696" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.45</guid>
-<pubDate>Mon, 16 Nov 2026 13:37:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:43:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>20</itunes:episode>
@@ -1267,7 +1339,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106950" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.10</guid>
-<pubDate>Mon, 16 Nov 2026 13:38:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:44:00 +0000</pubDate>
 <itunes:duration>518</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>21</itunes:episode>
@@ -1283,7 +1355,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what molecular events constitute learning here; how training and testing phases are separated; the scale (classes, pattern size, time); and how this differs from gradient-based learning. End with the authors' stated limits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.11.mp3" length="260329" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.11</guid>
-<pubDate>Mon, 16 Nov 2026 13:39:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:45:00 +0000</pubDate>
 <itunes:duration>43</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>22</itunes:episode>
@@ -1299,7 +1371,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: why ordinary strand-displacement circuits are single-use; how heating and cooling returns the molecules to kinetically trapped, re-armed states; the scale and number of rounds shown; and what a universal power supply enables.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.12.mp3" length="249126" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.12</guid>
-<pubDate>Mon, 16 Nov 2026 13:40:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:46:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>23</itunes:episode>
@@ -1314,7 +1386,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the CALCUL unit computes accurate analog weighted sums and represents weights; how negative weights and the ReLU step are done; the size of the networks shown; time per operation; and how reset works. End with the limits the authors state.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.13.mp3" length="264233" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.13</guid>
-<pubDate>Mon, 16 Nov 2026 13:41:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:47:00 +0000</pubDate>
 <itunes:duration>44</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>24</itunes:episode>
@@ -1330,7 +1402,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what rate-independent computation means and why it is robust; how ReLU and binary weights map onto reactions; the compile-from-a-trained-network workflow; and the examples. End with the gap between this theory and a wet-lab implementation.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.14.mp3" length="271033" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.14</guid>
-<pubDate>Mon, 16 Nov 2026 13:42:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:48:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>25</itunes:episode>
@@ -1346,7 +1418,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what can be computed rate-independently; how such networks are trained; and the examples.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.36.mp3" length="240627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.36</guid>
-<pubDate>Mon, 16 Nov 2026 13:43:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:49:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>26</itunes:episode>
@@ -1361,7 +1433,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.38.mp3" length="242366" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.38</guid>
-<pubDate>Mon, 16 Nov 2026 13:44:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:50:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>27</itunes:episode>
@@ -1376,7 +1448,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how a decision tree is implemented molecularly; memory and strand-count scaling; tasks shown; and how it compares with DNA neural networks.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.40.mp3" length="252756" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.40</guid>
-<pubDate>Mon, 16 Nov 2026 13:45:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:51:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>28</itunes:episode>
@@ -1391,7 +1463,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how convolution was implemented; the number of classes; and time per classification.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.57.mp3" length="244947" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.57</guid>
-<pubDate>Mon, 16 Nov 2026 13:46:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:52:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>29</itunes:episode>
@@ -1402,7 +1474,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533684" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.15</guid>
-<pubDate>Mon, 16 Nov 2026 13:47:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:53:00 +0000</pubDate>
 <itunes:duration>422</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>30</itunes:episode>
@@ -1418,7 +1490,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the enzymatic neurons implement weights, biases and a sharp threshold; the tasks solved, including majority voting on ten bits and a two-layer network; the role of droplets; and the costs relative to enzyme-free circuits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.16.mp3" length="234855" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.16</guid>
-<pubDate>Mon, 16 Nov 2026 13:48:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:54:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>31</itunes:episode>
@@ -1433,7 +1505,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how localisation changes kinetics; reuse of sequences; circuit sizes shown; and remaining limits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.34.mp3" length="252292" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.34</guid>
-<pubDate>Mon, 16 Nov 2026 13:49:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:55:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>32</itunes:episode>
@@ -1449,7 +1521,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how proteins implement weights and winner-take-all; what was classified; and why proteins were used.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.42.mp3" length="245658" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.42</guid>
-<pubDate>Mon, 16 Nov 2026 13:50:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:56:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>33</itunes:episode>
@@ -1465,7 +1537,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how weights and thresholds are set genetically; the functions computed; and limits on scale.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.43.mp3" length="230959" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.43</guid>
-<pubDate>Mon, 16 Nov 2026 13:51:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:57:00 +0000</pubDate>
 <itunes:duration>38</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>34</itunes:episode>
@@ -1477,7 +1549,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats-really-cool-is-when-its-functional/id1555947480?i=1000619254212</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.52.mp3" length="177988" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.52</guid>
-<pubDate>Mon, 16 Nov 2026 13:52:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:58:00 +0000</pubDate>
 <itunes:duration>30</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>35</itunes:episode>
@@ -1488,7 +1560,7 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats
 <description>Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.17.mp3" length="3052078" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.17</guid>
-<pubDate>Mon, 16 Nov 2026 13:53:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:59:00 +0000</pubDate>
 <itunes:duration>509</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>36</itunes:episode>
@@ -1504,7 +1576,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how images are encoded as tile concentrations; why nucleation acts like a high-dimensional decision function; the 18-image experiment; and the link to associative memory. End with speed, reuse and scaling limits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.18.mp3" length="291182" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.18</guid>
-<pubDate>Mon, 16 Nov 2026 13:54:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
 <itunes:duration>48</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>37</itunes:episode>
@@ -1520,7 +1592,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what thermodynamically favoured computation means compared with kinetically controlled computation; how the scaffolded design encodes a program; why it needs no error correction; and the speed and reuse figures. End with limits on scale and what kinds of computation fit this style.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.19.mp3" length="300078" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.19</guid>
-<pubDate>Mon, 16 Nov 2026 13:55:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:01:00 +0000</pubDate>
 <itunes:duration>50</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>38</itunes:episode>
@@ -1535,7 +1607,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how tiles implement a circuit layer by layer; how reprogramming works; error rates; and speed.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.35.mp3" length="248557" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.35</guid>
-<pubDate>Mon, 16 Nov 2026 13:56:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:02:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>39</itunes:episode>
@@ -1546,7 +1618,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.20.mp3" length="3280865" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.20</guid>
-<pubDate>Mon, 16 Nov 2026 13:57:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:03:00 +0000</pubDate>
 <itunes:duration>547</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>40</itunes:episode>
@@ -1559,7 +1631,7 @@ Episode page: https://www.microsoft.com/en-us/research/?p=1103874
 Episode player: https://microsoftresearch.podcast.show/episode/138524698</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.21.mp3" length="201285" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.21</guid>
-<pubDate>Mon, 16 Nov 2026 13:58:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:04:00 +0000</pubDate>
 <itunes:duration>33</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>41</itunes:episode>
@@ -1575,7 +1647,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the dendricolloid material holds DNA files; the operations demonstrated (write, read, erase, reload, compute); how files are read without being consumed; the computations shown and their scale; the lifetime figures; and what is still done outside the material.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.22.mp3" length="207912" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.22</guid>
-<pubDate>Mon, 16 Nov 2026 13:59:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:05:00 +0000</pubDate>
 <itunes:duration>35</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>42</itunes:episode>
@@ -1591,7 +1663,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how the image-to-sequence encoding was learned so that hybridisation tracks image similarity; how queries work as probes; the 1.6-million-image experiment; and retrieval quality against software methods. End with what limits scale.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.23.mp3" length="281669" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.23</guid>
-<pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:06:00 +0000</pubDate>
 <itunes:duration>47</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>43</itunes:episode>
@@ -1607,7 +1679,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how data are stored in nicks on double-stranded DNA; how one instruction is applied to all registers at once; the programs demonstrated; the number of rounds and strand exchanges; and how errors accumulate.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.24.mp3" length="257323" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.24</guid>
-<pubDate>Mon, 16 Nov 2026 14:01:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:07:00 +0000</pubDate>
 <itunes:duration>43</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>44</itunes:episode>
@@ -1622,7 +1694,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the write and read pipeline; density and durability; random access methods; error correction; and cost trends.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.46.mp3" length="207047" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.46</guid>
-<pubDate>Mon, 16 Nov 2026 14:02:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:08:00 +0000</pubDate>
 <itunes:duration>34</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>45</itunes:episode>
@@ -1637,7 +1709,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: primer design for random access; coverage needed for decoding; and what limited scale.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.47.mp3" length="232396" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.47</guid>
-<pubDate>Mon, 16 Nov 2026 14:03:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:09:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>46</itunes:episode>
@@ -1654,7 +1726,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the access mechanism and what operations it allows; how it differs from PCR-based access; and limits. Use one notebook per paper.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.48.mp3" length="273467" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.48</guid>
-<pubDate>Mon, 16 Nov 2026 14:04:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:10:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>47</itunes:episode>
@@ -1670,7 +1742,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how bits are written as methylation; the movable-type idea; read-out by nanopore; throughput; and what this changes about write cost.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.49.mp3" length="237169" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.49</guid>
-<pubDate>Mon, 16 Nov 2026 14:05:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:11:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>48</itunes:episode>
@@ -1682,7 +1754,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-the-first-ever-dna-computer-engine-and-storage-device</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.53.mp3" length="185748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.53</guid>
-<pubDate>Mon, 16 Nov 2026 14:06:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:12:00 +0000</pubDate>
 <itunes:duration>31</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>49</itunes:episode>
@@ -1694,7 +1766,7 @@ Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-
 Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-introduction</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.54.mp3" length="172462" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.54</guid>
-<pubDate>Mon, 16 Nov 2026 14:07:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:13:00 +0000</pubDate>
 <itunes:duration>29</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>50</itunes:episode>
@@ -1709,7 +1781,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the formal reaction network; how it was compiled to DNA; what limited the number of oscillations; and what the authors learned about leak.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.30.mp3" length="226633" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.30</guid>
-<pubDate>Mon, 16 Nov 2026 14:08:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:14:00 +0000</pubDate>
 <itunes:duration>38</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>51</itunes:episode>
@@ -1725,7 +1797,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what the compiler automates; how unpurified strands were made to work; and the calibration needed.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.31.mp3" length="276385" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.31</guid>
-<pubDate>Mon, 16 Nov 2026 14:09:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:15:00 +0000</pubDate>
 <itunes:duration>46</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>52</itunes:episode>
@@ -1741,7 +1813,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: where leak comes from; the redundancy principle; measured leak reduction; and the cost in speed and strand count.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.32.mp3" length="265971" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.32</guid>
-<pubDate>Mon, 16 Nov 2026 14:10:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:16:00 +0000</pubDate>
 <itunes:duration>44</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>53</itunes:episode>
@@ -1756,7 +1828,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how arithmetic on concentrations was implemented; accuracy achieved; and how errors grow when gates are chained.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.33.mp3" length="239317" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.33</guid>
-<pubDate>Mon, 16 Nov 2026 14:11:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:17:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>54</itunes:episode>
@@ -1772,7 +1844,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.37.mp3" length="251386" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.37</guid>
-<pubDate>Mon, 16 Nov 2026 14:12:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:18:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>55</itunes:episode>
@@ -1787,7 +1859,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the logarithmic-domain circuits; dynamic range; and the parts saved relative to digital designs.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.44.mp3" length="231531" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.44</guid>
-<pubDate>Mon, 16 Nov 2026 14:13:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:19:00 +0000</pubDate>
 <itunes:duration>38</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>56</itunes:episode>
@@ -1802,7 +1874,7 @@ NotebookLM: Deep Dive, Default length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: what a fountain code is; how it handles dropout and constraints on sequences; and the density achieved.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.50.mp3" length="242063" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.50</guid>
-<pubDate>Mon, 16 Nov 2026 14:14:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>57</itunes:episode>
@@ -1813,7 +1885,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.55.mp3" length="3027884" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.55</guid>
-<pubDate>Mon, 16 Nov 2026 14:15:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
 <itunes:duration>505</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>58</itunes:episode>
@@ -1824,7 +1896,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>The groups, the conferences and a way of reading a new paper in ten minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.56.mp3" length="3065602" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.56</guid>
-<pubDate>Mon, 16 Nov 2026 14:16:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
 <itunes:duration>511</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>59</itunes:episode>
@@ -1835,7 +1907,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.1.mp3" length="3545375" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.1</guid>
-<pubDate>Mon, 16 Nov 2026 14:17:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
 <itunes:duration>591</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>1</itunes:episode>
@@ -1846,7 +1918,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.2</guid>
-<pubDate>Mon, 16 Nov 2026 14:18:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:24:00 +0000</pubDate>
 <itunes:duration>610</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>2</itunes:episode>
@@ -1862,7 +1934,7 @@ NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
 Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears. Focus on: the families of training methods for physical neural networks; what each requires of the hardware; the scales reached so far; and open problems. End with which methods could suit a slow, noisy substrate that is hard to reset.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.3.mp3" length="237857" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.3</guid>
-<pubDate>Mon, 16 Nov 2026 14:19:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:25:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>3</itunes:episode>
@@ -1873,7 +1945,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.4.mp3" length="2665832" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.4</guid>
-<pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:26:00 +0000</pubDate>
 <itunes:duration>444</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>4</itunes:episode>
@@ -1884,10 +1956,22 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.5.mp3" length="2993299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.5</guid>
-<pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:27:00 +0000</pubDate>
 <itunes:duration>499</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>6.6 Capstone at the desk: a two-page architecture memo</title>
+<description>Write the case for one architecture, with a resource estimate and kill criteria, and have Claude review it as a sceptical computer architect.
+Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/6.6</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.6.mp3" length="248527" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-6.6</guid>
+<pubDate>Mon, 16 Nov 2026 14:28:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>6</itunes:season>
+<itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1897,10 +1981,10 @@ Part 1 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-progra
 Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717567584</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.7.mp3" length="204492" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.7</guid>
-<pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:29:00 +0000</pubDate>
 <itunes:duration>34</itunes:duration>
 <itunes:season>6</itunes:season>
-<itunes:episode>6</itunes:episode>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1908,10 +1992,10 @@ Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-progra
 <description>How to set numbers in advance that would tell you a direction is working or dead.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.8.mp3" length="3347268" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.8</guid>
-<pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:30:00 +0000</pubDate>
 <itunes:duration>558</itunes:duration>
 <itunes:season>6</itunes:season>
-<itunes:episode>7</itunes:episode>
+<itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 </channel>
