@@ -84,9 +84,11 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    re-rendered. Kokoro is deterministic, so unchanged sentences come out identical.
    30 Nov 2026, second round (audit of all 50 scripts, about 120 names and terms checked against Kokoro's phonemes): fixed
    Tianqi, Xianjin Xiao (Pinyin), Vasić, Vannevar, arXiv, bioRxiv, Arrhenius, Kirchhoff, Elowitz, exonuclease, ribosome,
-   Bayesian, biotin and polymerase, each from the source named in lexicon.tsv; 18 lessons re-rendered. Still unconfirmed, left
-   as Kokoro says them: Adleman (the old respelling 'Aydelman' comes out 'EYE-dl-man'), Nuskell, Hartmanis, Juris, Jehoshua,
-   Rothemund, Yurke, Genot, Rondelez, Ninio, Thubagere, Scalise, Majikes, Matange, Buterez, Srinivas, Zibo, Erlich, McMahon.
+   Bayesian, biotin and polymerase, each from the source named in lexicon.tsv; 18 lessons re-rendered.
+   1 Dec 2026: Alex gave Adleman, Juris Hartmanis, Jehoshua, Srinivas, McMahon and Karishma Matange; 8 lessons re-rendered.
+   Alex chose to leave the rest as Kokoro says them: Nuskell, Rothemund, Yurke, Genot, Rondelez, Ninio, Thubagere, Scalise,
+   Majikes, Buterez, Zibo, Erlich. Karishma Matange (first author of BINND) is a woman; checked 1 Dec 2026 that no script,
+   brief or syllabus entry gives her a wrong first name or pronoun.
    A spoken sample of the fixes is in project files, pronunciation/fixed-names-sample-2026-11-30.mp3.
 
 ## Rules

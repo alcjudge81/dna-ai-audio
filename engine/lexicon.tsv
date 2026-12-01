@@ -4,7 +4,7 @@
 \bReLU\b	rell-you
 \bPyTorch\b	pie torch
 \bNUPACK\b	new pack
-\bAdleman\b	Aydelman
+\bAdleman\b	Addleman
 \bLandauer\b	Lan-dower
 \bSoloveichik\b	Solo-vay-chick
 \bSeelig\b	See-lig
@@ -37,6 +37,15 @@
 \bBayesian\b	Bayzian
 \bbiotin\b	byotin
 \b([Pp])olymerase(s?)\b	\1olimmerase\2
+# 1 Dec 2026, from Alex: Adleman AD-ul-man (above), Juris Hartmanis YOO-ris HAR-tmah-niss, Jehoshua yeh-HO-shoo-ah,
+# Srinivas shree-nee-VAHS, McMahon mick-MAN, Karishma Matange kuh-RISH-muh muh-TAHN-gay.
+\bJuris\b	Yuris
+\bHartmanis\b	Hartmahniss
+\bJehoshua\b	Ye-hoe-shooa
+\bSrinivas\b	Shreeni-vahss
+\bMcMahon\b	McMann
+\bKarishma\b	Kuh-rishma
+\bMatange\b	Muh-tahngay
 # Rules apply in order, case-sensitively. Check a candidate with Kokoro(...).tokenizer.phonemize(text, 'en-us'), then render_queue.py --dry-run.
 \bCal ?[Tt]ech\b	Kal-tech
 \b([Rr])ead-?out(s?)\b	\1eed-out\2
