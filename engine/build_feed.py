@@ -3,7 +3,7 @@ import json, os, sys, datetime
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-from syllabus_data import PHASES
+from syllabus_data import PHASES, NLM_PREAMBLE
 BASE = "https://alcjudge81.github.io/dna-ai-audio"
 T0 = datetime.datetime(2026, 11, 16, 12, 0, tzinfo=datetime.timezone.utc)
 def listening_order(items, phase_n):
@@ -42,6 +42,8 @@ for ph in PHASES:
         s = json.load(open(side))
         desc = it.get("sum") or it.get("why") or ""
         for l in it.get("links") or []: desc += f"\n{l['label']}: {l['url']}"
+        if it.get("nlm"):                       # same prompt as the hub's Copy prompt button
+            n = it["nlm"]; desc += f"\n\nNotebookLM: {n['format']}, {n['length']} length. Focus prompt to paste:\n{NLM_PREAMBLE} {n['focus']}"
         eps.append({"id": it["id"], "title": f"{it['id']} {it['title']}", "desc": desc, "season": season, "ep": season_n[season], "secs": s["seconds"],
                     "bytes": os.path.getsize(mp3), "date": format_datetime(T0 + datetime.timedelta(minutes=gi)), "depth": it["track"] == "depth"})
 x = ['<?xml version="1.0" encoding="UTF-8"?>',
