@@ -14,7 +14,7 @@
 <item>
 <title>0.1 The map</title>
 <description>What the course builds and in what order, and the three questions to ask of any computer: what carries the signal, how it is kept clean, and what limits its size.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.1.mp3" length="2055108" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.1.mp3" length="2054964" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-0.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:01:00 +0000</pubDate>
 <itunes:duration>342</itunes:duration>
@@ -36,7 +36,7 @@
 <item>
 <title>1.2 State, memory and time</title>
 <description>How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3785715" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3787299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:04:00 +0000</pubDate>
 <itunes:duration>631</itunes:duration>
@@ -58,7 +58,7 @@
 <item>
 <title>1.5 What can be computed, and at what cost</title>
 <description>Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2982643" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2981779" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:07:00 +0000</pubDate>
 <itunes:duration>497</itunes:duration>
@@ -146,7 +146,7 @@
 <item>
 <title>2.5 Mortal computation: machines that learn in their own physics</title>
 <description>Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2727209" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2726777" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:20:00 +0000</pubDate>
 <itunes:duration>454</itunes:duration>
@@ -388,7 +388,7 @@
 <item>
 <title>5.1 The field in one sitting</title>
 <description>Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3240101" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3239237" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.1</guid>
 <pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
 <itunes:duration>540</itunes:duration>
@@ -410,7 +410,7 @@
 <item>
 <title>5.4 Chemistry as a programming language</title>
 <description>Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.4.mp3" length="3166960" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.4.mp3" length="3167968" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.4</guid>
 <pubDate>Mon, 16 Nov 2026 13:25:00 +0000</pubDate>
 <itunes:duration>528</itunes:duration>
@@ -432,7 +432,7 @@
 <item>
 <title>5.8 DNA neural networks I: how a tube computes a weighted sum</title>
 <description>Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931110" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931254" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.8</guid>
 <pubDate>Mon, 16 Nov 2026 13:29:00 +0000</pubDate>
 <itunes:duration>488</itunes:duration>
