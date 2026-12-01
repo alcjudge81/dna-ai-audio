@@ -1,0 +1,7 @@
+# 6.6 Capstone at the desk: a two-page architecture memo
+
+Item six point six is the capstone, about three hours at a desk. You write two pages making the case for one route to molecular AI: the workload it targets, a resource estimate using the scorecard from lesson two point ten, the first experiment, and three kill criteria, each a number, a method and a date. Claude is told to be a hard reader here, not a helper.
+
+Then a fresh Claude session reviews it as a sceptical computer architect, because a reviewer that helped write the memo is no reviewer.
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.

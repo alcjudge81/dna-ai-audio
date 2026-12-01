@@ -67,6 +67,11 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.
    DONE 1 December 2026: all 93 lead-ins written, including the four depth items added under item 6 and all 93 rendered on 1 December 2026 (feed: 143 episodes). Each is voice A only and uses only the
    facts in the item's syllabus entry; papers end with the NotebookLM length and point to the hub's Copy prompt button.
+   1 Dec 2026, at Alex's request so the feed alone covers the course: each paper's NotebookLM prompt (the same preamble plus
+   focus as the hub's Copy prompt button) is now in its episode notes, and the seven desk labs (4.9 to 4.13, 4.15, 6.6) have
+   spoken lead-ins of 100 to 120 words from their syllabus entry and `PROMPT.md`: what you build, how long, the question to
+   answer at the end, and to paste the prompt file into Claude Code (4.9 also gives the one-time setup). WRITTEN, NOT YET
+   RENDERED: render them in a render thread; the feed picks them up in syllabus order, after the lesson block they belong to.
 4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
    5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
    New links must still be verified by opening the page; never add a link from memory.

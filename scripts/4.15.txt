@@ -1,0 +1,7 @@
+# 4.15 Desk lab 6: a neural network made of reactions
+
+Item four point fifteen is desk lab six, a depth lab: about two and a half hours, and the one closest to your home ground. You write the mass-action equations for a small winner-take-all DNA network and simulate it, then set its weights from averaged patterns. Then you rewrite the simulation in PyTorch and train the concentrations themselves by gradient descent, straight through the simulation.
+
+It leans on lesson five point eight, so if you have not reached Phase five yet, it is fine to come back to this one later.
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.

@@ -1,0 +1,7 @@
+# 4.10 Desk lab 2: a mini-BINND on simulated labels
+
+Item four point ten is desk lab two: about two hours. You build a small version of BINND. Generate random twenty-base pairs, label each one bound or unbound from a free-energy calculation, encode the two strands interleaved the way BINND does, and train a small convolutional network. Then compare it with two simple baselines, the count of mismatches and the raw free energy.
+
+Keep one question in mind while you work: a network trained on a simulator's labels can at best learn the simulator. Be ready to say why by the end.
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.

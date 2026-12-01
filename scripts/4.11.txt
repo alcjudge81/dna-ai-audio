@@ -1,0 +1,7 @@
+# 4.11 Desk lab 3: evaluate like a reviewer
+
+Item four point eleven is desk lab three: about two hours on the questions a sceptical reviewer would ask. Re-split the data so that whole baits are held out, and measure how much a random split leaks. Then build a table of errors across thresholds, check whether the model's confidence can be trusted, and test over five seeds whether the interleaved encoding really helps.
+
+By the end you should be able to say, in two sentences, why a random split flatters a binding model.
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.

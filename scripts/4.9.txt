@@ -1,0 +1,5 @@
+# 4.9 Desk lab 1: a first training loop
+
+Item four point nine is the first desk lab: about seventy-five minutes at a laptop, with Claude Code as your coach. You train a tiny network in PyTorch, overfit one batch of sixteen on purpose, then break it three ways: a learning rate that is too high, shuffled labels, and evaluation left in training mode. Predict each failure before you run it, and write one line on what it looked like.
+
+Before this first lab, set up once, following the steps on the labs folder's page on GitHub: clone the course repository, install the requirements, and start Claude Code there. Then paste this lab's prompt file as your first message. The link is in this episode's notes and in the course hub.

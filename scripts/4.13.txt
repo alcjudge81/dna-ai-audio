@@ -1,0 +1,7 @@
+# 4.13 Desk lab 5: the real thing
+
+Item four point thirteen is desk lab five: about two hours with the real BINND. You copy the published BINND code to your laptop, run the released model on a grid of twenty-six baits by ninety-six preys, and reproduce one evaluation figure on part of the public data. Along the way, list where the paper, the code and your own numbers disagree, and how you checked each one.
+
+By the end you should be able to say what your reproduced result does show, and what it does not.
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.

@@ -1,0 +1,7 @@
+# 4.12 Desk lab 4: tune and shrink
+
+Item four point twelve is desk lab four: about ninety minutes. You run an automated hyperparameter search, with weak trials stopped early, the same idea BINND used. Then you build a model a quarter of the size and compare the two: accuracy against the number of parameters, and against the time each takes on an ordinary processor.
+
+The question to answer at the end: what would you give up for a model four times smaller?
+
+The link to the lab's folder is in this episode's notes and in the course hub. Paste its prompt file into Claude Code as your first message.
