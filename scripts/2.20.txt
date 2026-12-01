@@ -1,0 +1,7 @@
+# 2.20 Bringing AI to the edge with analog computing
+
+Item two point twenty is a depth item, to go with lesson two point four. It is an episode of the Industrial IoT Spotlight podcast from August twenty twenty-three, with Dave Fick, co-founder and chief executive of Mythic. About forty-five minutes.
+
+It is a chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices, and claims they are about ten times more power-efficient and cheaper than digital ones. Audit that pitch with lessons two point two and two point nine: what precision does the work need, and what do the converters cost?
+
+The link to the episode in Apple Podcasts is in this episode's notes and in the course hub.

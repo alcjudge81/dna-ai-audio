@@ -1,0 +1,7 @@
+# 5.58 Erik Winfree on DNA Computers and Robots
+
+Item five point fifty-eight is one of the depth picks, to go with lesson five point one. It is episode three hundred and seventy-two of Sean Carroll's Mindscape podcast, from October twenty twenty-six: Erik Winfree on DNA Computers and Robots. About an hour and twenty minutes.
+
+Winfree explains the field to a physicist: entering it after Adleman's nineteen ninety-four paper, algorithmic self-assembly and why it runs close to the melting temperature, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once. It is the best single listen for how the people who built this phase think about it.
+
+Links, including a transcript, are in this episode's notes and in the course hub.

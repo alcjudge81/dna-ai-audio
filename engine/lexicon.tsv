@@ -68,3 +68,8 @@
 \bToffoli\b	toe-fo-lee
 \bCCNOT\b	see-see-not
 \bCSWAP\b	see-swap
+# 1 Dec 2026, lead-ins for new depth items: IoT is read as letters (internet of things); Petrovici is Romanian, where "ci" is said "chee" (Romanian spelling rules).
+\bIoT\b	I-O-T
+\bPetrovici\b	Petrovichee
+# Xiong from Pinyin (x = sh, iong = yoong).
+\bXiong\b	Shee-oong

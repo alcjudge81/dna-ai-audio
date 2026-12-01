@@ -1,0 +1,7 @@
+# 2.19 On neuromorphic computing, with Mihai Petrovici
+
+Item two point nineteen is a depth item, to go with lesson two point five. It is an episode of the Theoretical Neuroscience Podcast from September twenty twenty-six, in which Gaute Einevoll talks with Mihai Petrovici about neuromorphic computing. About an hour and forty minutes.
+
+Petrovici was a key contributor to BrainScaleS two, an analog neuromorphic chip whose circuits run a thousand to ten thousand times faster than biological real time. He explains how such chips are designed, why imprecise analog circuits can still compute, and why the goal is learning on the chip itself with local rules: the silicon version of training chemistry.
+
+Links, including a transcript, are in this episode's notes and in the course hub.

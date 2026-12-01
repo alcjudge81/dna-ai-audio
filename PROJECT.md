@@ -65,7 +65,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made
    it, then the item's `why` text, then where the link is ('in this episode's notes and in the course hub'). For papers add the
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.
-   DONE 1 December 2026: all 89 lead-ins written (not yet rendered). Each is voice A only and uses only the
+   DONE 1 December 2026: all 93 lead-ins written, including the four depth items added under item 6 (not yet rendered). Each is voice A only and uses only the
    facts in the item's syllabus entry; papers end with the NotebookLM length and point to the hub's Copy prompt button.
 4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
    5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
@@ -80,6 +80,15 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    scikit-learn, matplotlib, jupyter); everything runs on a laptop CPU.
 6. **Depth to consider adding** (verify first): one or two audio-native episodes on analog in-memory or neuromorphic chips for
    Phase 2; recorded talks by Lulu Qian, Erik Winfree and David Soloveichik for Phase 5.
+   DONE 1 December 2026: added 2.19 (Mihai Petrovici on neuromorphic computing, Theoretical Neuroscience Podcast, Sept 2026),
+   2.20 (Dave Fick of Mythic on analog AI chips, Industrial IoT Spotlight, Aug 2023), 5.58 (Erik Winfree on Sean Carroll's
+   Mindscape, Oct 2026, a depth pick) and 5.59 (Lulu Qian's Imperial College seminar, Dec 2020). Every link opened in a browser
+   on 1 Dec. Dropped: a re-upload of the Qian seminar (Axial), Qian's 2023 teaching seminar and her 2025 tribute talk for
+   Shuki Bruck (no description to check), Winfree's other recorded talks (Mindscape covers more, by ear), Kwabena Boahen on
+   The Future of Everything (2020, shorter and more general than Petrovici), a Sagence AI interview (overlaps Mythic), and
+   two machine-made or news-digest episodes. No usable Soloveichik recording was found: the Foresight 2013 video and the UNM
+   2013 colloquium files are gone (404), the Berkeley 2014 colloquium page has no recording, the ICML 2020 talk was given by
+   Marko Vasić and repeats item 5.14, and UBC and BIRS recordings sit behind bot checks and were not opened.
 7. **Listen-check**: Alex reports mispronounced names; fix in `engine/lexicon.tsv`, check `render_queue.py --dry-run`, and render:
    the hash covers the lexicon, so only the lessons whose spoken text changed re-render. 30 Nov 2026: first round of notes done
    (Caltech, read-out, CALCUL, reuse noun versus verb, logic gate names); 1.1, 2.7, 3.17, 5.6, 5.8, 5.10, 5.15, 6.2, 6.4 and 6.5

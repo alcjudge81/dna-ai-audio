@@ -130,6 +130,14 @@ PHASES = [
        "A learning rule for systems that settle to an energy minimum: compare two settled states and you have the gradient. One of the few rules that a physical system at equilibrium could run on itself.",
        "Focus on: how a network that settles to an energy minimum can compute gradients by comparing two settled states; why that needs only local information; and what physical systems could run it. Keep the equations verbal.",
        [pmc("PMC5415673"), doi("10.3389/fncom.2017.00024")], track="depth", pairs="2.5"),
+   # Added 1 Dec 2026 (PROJECT.md item 6): audio-native episodes on analog and neuromorphic chips.
+   ext("2.19", "podcast", "On neuromorphic computing, with Mihai Petrovici", "Theoretical Neuroscience Podcast from The Transmitter, episode 45, September 2026, hosted by Gaute Einevoll", 102,
+       "Petrovici was a key contributor to BrainScaleS-2, an analog neuromorphic chip whose circuits run a thousand to ten thousand times faster than biological real time. He explains how such chips are designed, why an analog substrate that cannot be perfectly controlled can still compute, and why the goal is learning on the chip itself with local rules instead of backpropagation run on a separate computer. Listen for that last part: it is the silicon version of the problem of training chemistry.",
+       [web("Episode in Apple Podcasts", "https://podcasts.apple.com/us/podcast/on-neuromorphic-computing-with-mihai-petrovici-45/id1712874871?i=1000791232457", "opened", "1 Dec"),
+        web("Episode page with player and transcript", "https://www.thetransmitter.org/theoretical-neuroscience-podcast/how-neuromorphic-computing-could-improve-ai/", "opened", "1 Dec")], track="depth", pairs="2.5"),
+   ext("2.20", "podcast", "Bringing AI to the edge with analog computing", "Industrial IoT Spotlight, episode 185, August 2023, with Dave Fick, co-founder and CEO of Mythic", 45,
+       "A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.",
+       [web("Episode in Apple Podcasts", "https://podcasts.apple.com/us/podcast/ep-185-bringing-ai-to-the-edge-with-analog-computing/id1779886546?i=1000677060431", "opened", "1 Dec")], track="depth", pairs="2.4"),
   ]},
 
  {"n": 3, "title": "How AI models are built, trained and run",
@@ -440,6 +448,14 @@ PHASES = [
        "An earlier convolutional DNA network. Compare with item 5.13.",
        "Focus on: how convolution was implemented; the number of classes; and time per classification.",
        [web("Publisher page (DOI)", "https://doi.org/10.1038/s42256-022-00502-7", "opened", "25 Nov")], track="depth", pairs="5.10"),
+   # Added 1 Dec 2026 (PROJECT.md item 6): recorded talks and conversations with the field's leaders.
+   ext("5.58", "podcast", "Erik Winfree on DNA Computers and Robots", "Sean Carroll's Mindscape, episode 372, October 2026", 78,
+       "Winfree, one of the field's leading figures, explains it to a physicist: entering the field after Adleman's 1994 paper, algorithmic self-assembly and why it runs close to the melting temperature for the lowest error rates, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once, which Qian's recharging work addresses. The best single listen for how the people who built this phase think about it.",
+       [web("Episode in Apple Podcasts", "https://podcasts.apple.com/us/podcast/372-erik-winfree-on-dna-computers-and-robots/id1406534739?i=1000798166647", "opened", "1 Dec"),
+        web("Episode page with transcript", "https://preposterousuniverse.com/podcast/2026/10/26/372-erik-winfree-on-dna-robots-and-computers/", "opened", "1 Dec")], track="depth", pairs="5.1", pick=True),
+   ext("5.59", "video", "Department seminar: Lulu Qian", "Imperial College London Bioengineering seminar, December 2020, on YouTube", 64,
+       "Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.",
+       [web("Video on YouTube", "https://www.youtube.com/watch?v=phAhRHppvHE", "opened", "1 Dec")], track="depth", pairs="5.6", note=YT_NOTE),
   ]},
 
  {"n": 6, "title": "Toward AI in DNA",
