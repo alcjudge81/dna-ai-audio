@@ -104,6 +104,13 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 
 ## Rules
 
+- Feed order (`engine/build_feed.py`, `listening_order`), set 1 December 2026 at Alex's request so lead-ins sit beside their
+  lessons: within each phase, lessons, labs and core items keep syllabus order. Each depth item that is not a lesson moves up to
+  just after the block of the item named in its `pairs` (that lesson plus the core items after it, before the next core lesson).
+  A depth item paired with a lesson in another phase stays at the end of its own phase, and depth lessons stay where the syllabus
+  puts them, because their quick recall answers the lesson before them in syllabus order. Season = phase (phases 0 and 1 share
+  season 1); episode number = listening position in the season; pubDates follow the same order. Titles keep the syllabus id, so
+  "Episode 12" can be "5.39". GUIDs never change, so a reorder never re-downloads anything.
 - Every external link must be verified before it goes in the syllabus; record how in the link's `check` field, and pass the
   check date as `on` (for example `"25 Nov"`) when it is not 16 November. `doi()` means the DOI came from PubMed; for a DOI
   opened directly, use `web("Publisher page (DOI)", url, "opened", date)`.

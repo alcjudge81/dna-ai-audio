@@ -4,7 +4,7 @@
 <title>DNA Computing Audio Course</title>
 <link>https://alcjudge81.github.io/dna-ai-audio/</link>
 <language>en-us</language>
-<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Lessons are numbered in listening order.</description>
+<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Episodes are numbered in listening order; the number at the start of each title is its place in the syllabus.</description>
 <itunes:author>DNA Computing Audio Course</itunes:author>
 <itunes:type>serial</itunes:type>
 <itunes:explicit>false</itunes:explicit>
@@ -80,14 +80,26 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
+<title>1.13 Crash Course Computer Science, episodes 1 to 9</title>
+<description>An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.
+Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.13.mp3" length="246365" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-1.13</guid>
+<pubDate>Mon, 16 Nov 2026 12:07:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>1.5 What can be computed, and at what cost</title>
 <description>Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2981779" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.5</guid>
-<pubDate>Mon, 16 Nov 2026 12:07:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:08:00 +0000</pubDate>
 <itunes:duration>497</itunes:duration>
 <itunes:season>1</itunes:season>
-<itunes:episode>7</itunes:episode>
+<itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -96,43 +108,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-stone/2709094/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.6.mp3" length="273430" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.6</guid>
-<pubDate>Mon, 16 Nov 2026 12:08:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:09:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>1</itunes:season>
-<itunes:episode>8</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>1.7 Abstraction: building with billions of parts</title>
-<description>How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.7.mp3" length="2941177" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-1.7</guid>
-<pubDate>Mon, 16 Nov 2026 12:09:00 +0000</pubDate>
-<itunes:duration>490</itunes:duration>
-<itunes:season>1</itunes:season>
 <itunes:episode>9</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>1.8 Information, noise and error correction</title>
-<description>Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3067316" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-1.8</guid>
-<pubDate>Mon, 16 Nov 2026 12:10:00 +0000</pubDate>
-<itunes:duration>511</itunes:duration>
-<itunes:season>1</itunes:season>
-<itunes:episode>10</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>1.9 Reliable computing from unreliable parts</title>
-<description>Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3061125" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-1.9</guid>
-<pubDate>Mon, 16 Nov 2026 12:11:00 +0000</pubDate>
-<itunes:duration>510</itunes:duration>
-<itunes:season>1</itunes:season>
-<itunes:episode>11</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -141,21 +120,32 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.10.mp3" length="254978" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.10</guid>
-<pubDate>Mon, 16 Nov 2026 12:12:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:10:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>1</itunes:season>
-<itunes:episode>12</itunes:episode>
+<itunes:episode>10</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.11 Search, hashing and nearest neighbours</title>
-<description>How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814453" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-1.11</guid>
-<pubDate>Mon, 16 Nov 2026 12:13:00 +0000</pubDate>
-<itunes:duration>469</itunes:duration>
+<title>1.7 Abstraction: building with billions of parts</title>
+<description>How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.7.mp3" length="2941177" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-1.7</guid>
+<pubDate>Mon, 16 Nov 2026 12:11:00 +0000</pubDate>
+<itunes:duration>490</itunes:duration>
 <itunes:season>1</itunes:season>
-<itunes:episode>13</itunes:episode>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>1.8 Information, noise and error correction</title>
+<description>Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3067316" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-1.8</guid>
+<pubDate>Mon, 16 Nov 2026 12:12:00 +0000</pubDate>
+<itunes:duration>511</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -164,20 +154,30 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/318248/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.12.mp3" length="246046" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.12</guid>
-<pubDate>Mon, 16 Nov 2026 12:14:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:13:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>1.9 Reliable computing from unreliable parts</title>
+<description>Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3061125" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-1.9</guid>
+<pubDate>Mon, 16 Nov 2026 12:14:00 +0000</pubDate>
+<itunes:duration>510</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.13 Crash Course Computer Science, episodes 1 to 9</title>
-<description>An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.
-Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.13.mp3" length="246365" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-1.13</guid>
+<title>1.11 Search, hashing and nearest neighbours</title>
+<description>How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814453" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-1.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:15:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
+<itunes:duration>469</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>15</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -217,122 +217,27 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/9744889/</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.4 The analog comeback: why AI reopened the question</title>
-<description>How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.4.mp3" length="2686878" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.4</guid>
+<title>2.17 Analog synthetic biology</title>
+<description>Sarpeshkar carries his analog-versus-digital argument into living cells and claims cells compute mostly in analog because it saves parts and energy. A bridge between this phase and the cell-based circuits of Phase 5.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC3928905/
+Publisher page (DOI): https://doi.org/10.1098/rsta.2013.0110</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.17.mp3" length="247351" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.17</guid>
 <pubDate>Mon, 16 Nov 2026 12:19:00 +0000</pubDate>
-<itunes:duration>448</itunes:duration>
+<itunes:duration>41</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.5 Mortal computation: machines that learn in their own physics</title>
-<description>Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2726777" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.5</guid>
+<title>2.4 The analog comeback: why AI reopened the question</title>
+<description>How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.4.mp3" length="2686878" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:20:00 +0000</pubDate>
-<itunes:duration>454</itunes:duration>
+<itunes:duration>448</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>5</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.6 Deep physical neural networks trained with backpropagation</title>
-<description>The cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8791835/
-Publisher page (DOI): https://doi.org/10.1038/s41586-021-04223-6</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.6.mp3" length="253863" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.6</guid>
-<pubDate>Mon, 16 Nov 2026 12:21:00 +0000</pubDate>
-<itunes:duration>42</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>6</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.7 What a bit costs: the thermodynamics of computation</title>
-<description>Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3197072" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.7</guid>
-<pubDate>Mon, 16 Nov 2026 12:22:00 +0000</pubDate>
-<itunes:duration>533</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>7</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.8 Tom Ouldridge: Molecular Programming and the Physics of Computation</title>
-<description>Ouldridge works on exactly the question in lesson 2.7: what thermodynamics permits a molecular computer to do, and what copying and measuring information must cost. Listen for his distinction between systems that sit at equilibrium and systems that must be driven, and for why Maxwell's demon keeps coming up.
-Episode page with player: https://player.fm/1BFGUdg
-The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.8.mp3" length="248544" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.8</guid>
-<pubDate>Mon, 16 Nov 2026 12:23:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>8</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.9 Where analog meets digital: converters and hybrid machines</title>
-<description>Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.9.mp3" length="2684727" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.9</guid>
-<pubDate>Mon, 16 Nov 2026 12:24:00 +0000</pubDate>
-<itunes:duration>447</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>9</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.10 A scorecard for any computing substrate</title>
-<description>Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.10.mp3" length="3491542" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.10</guid>
-<pubDate>Mon, 16 Nov 2026 12:25:00 +0000</pubDate>
-<itunes:duration>582</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>10</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.11 Toward a formal theory for computing machines made out of whatever physics offers</title>
-<description>A theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10432384/
-Publisher page (DOI): https://doi.org/10.1038/s41467-023-40533-1</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.11.mp3" length="251152" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.11</guid>
-<pubDate>Mon, 16 Nov 2026 12:26:00 +0000</pubDate>
-<itunes:duration>42</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>11</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.12 Two Paths to Intelligence</title>
-<description>The source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you; the rest is about AI risk.
-Lecture page: https://cser.ac.uk/news/geoff-hinton-public-lecture
-Video on YouTube: https://www.youtube.com/watch?v=rGgGOccMEiY</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.12.mp3" length="264776" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.12</guid>
-<pubDate>Mon, 16 Nov 2026 12:27:00 +0000</pubDate>
-<itunes:duration>44</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>12</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.13 The Forward-Forward Algorithm: Some Preliminary Investigations</title>
-<description>The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.
-Paper on arXiv: https://arxiv.org/abs/2212.13345</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.13.mp3" length="217293" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.13</guid>
-<pubDate>Mon, 16 Nov 2026 12:28:00 +0000</pubDate>
-<itunes:duration>36</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>13</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -342,23 +247,10 @@ Part 1 on YouTube: The Most Powerful Computers You've Never Heard Of: https://ww
 Part 2 on YouTube: Future Computers Will Be Radically Different: https://www.youtube.com/watch?v=GVsUOuSjvcg</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.14.mp3" length="270110" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.14</guid>
-<pubDate>Mon, 16 Nov 2026 12:29:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:21:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>2</itunes:season>
-<itunes:episode>14</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>2.15 The thermodynamic efficiency of computations made in cells across the range of life</title>
-<description>Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5686401/
-Publisher page (DOI): https://doi.org/10.1098/rsta.2016.0343</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.15.mp3" length="271602" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.15</guid>
-<pubDate>Mon, 16 Nov 2026 12:30:00 +0000</pubDate>
-<itunes:duration>45</itunes:duration>
-<itunes:season>2</itunes:season>
-<itunes:episode>15</itunes:episode>
+<itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -368,23 +260,71 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10912231/
 Publisher page (DOI): https://doi.org/10.1038/s41467-024-45670-9</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.16.mp3" length="247828" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.16</guid>
-<pubDate>Mon, 16 Nov 2026 12:31:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:22:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>2</itunes:season>
-<itunes:episode>16</itunes:episode>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.17 Analog synthetic biology</title>
-<description>Sarpeshkar carries his analog-versus-digital argument into living cells and claims cells compute mostly in analog because it saves parts and energy. A bridge between this phase and the cell-based circuits of Phase 5.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC3928905/
-Publisher page (DOI): https://doi.org/10.1098/rsta.2013.0110</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.17.mp3" length="247351" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.17</guid>
-<pubDate>Mon, 16 Nov 2026 12:32:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
+<title>2.20 Bringing AI to the edge with analog computing</title>
+<description>A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.
+Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing-ai-to-the-edge-with-analog-computing/id1779886546?i=1000677060431</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.20.mp3" length="270988" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.20</guid>
+<pubDate>Mon, 16 Nov 2026 12:23:00 +0000</pubDate>
+<itunes:duration>45</itunes:duration>
 <itunes:season>2</itunes:season>
-<itunes:episode>17</itunes:episode>
+<itunes:episode>8</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.5 Mortal computation: machines that learn in their own physics</title>
+<description>Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2726777" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.5</guid>
+<pubDate>Mon, 16 Nov 2026 12:24:00 +0000</pubDate>
+<itunes:duration>454</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>9</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.6 Deep physical neural networks trained with backpropagation</title>
+<description>The cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8791835/
+Publisher page (DOI): https://doi.org/10.1038/s41586-021-04223-6</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.6.mp3" length="253863" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.6</guid>
+<pubDate>Mon, 16 Nov 2026 12:25:00 +0000</pubDate>
+<itunes:duration>42</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>10</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.12 Two Paths to Intelligence</title>
+<description>The source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you; the rest is about AI risk.
+Lecture page: https://cser.ac.uk/news/geoff-hinton-public-lecture
+Video on YouTube: https://www.youtube.com/watch?v=rGgGOccMEiY</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.12.mp3" length="264776" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.12</guid>
+<pubDate>Mon, 16 Nov 2026 12:26:00 +0000</pubDate>
+<itunes:duration>44</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.13 The Forward-Forward Algorithm: Some Preliminary Investigations</title>
+<description>The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.
+Paper on arXiv: https://arxiv.org/abs/2212.13345</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.13.mp3" length="217293" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.13</guid>
+<pubDate>Mon, 16 Nov 2026 12:27:00 +0000</pubDate>
+<itunes:duration>36</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -394,10 +334,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5415673/
 Publisher page (DOI): https://doi.org/10.3389/fncom.2017.00024</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.18.mp3" length="258360" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.18</guid>
-<pubDate>Mon, 16 Nov 2026 12:33:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:28:00 +0000</pubDate>
 <itunes:duration>43</itunes:duration>
 <itunes:season>2</itunes:season>
-<itunes:episode>18</itunes:episode>
+<itunes:episode>13</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -407,20 +347,80 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/on-neuromorphic
 Episode page with player and transcript: https://www.thetransmitter.org/theoretical-neuroscience-podcast/how-neuromorphic-computing-could-improve-ai/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.19.mp3" length="293454" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.19</guid>
-<pubDate>Mon, 16 Nov 2026 12:34:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:29:00 +0000</pubDate>
 <itunes:duration>49</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.7 What a bit costs: the thermodynamics of computation</title>
+<description>Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3197072" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.7</guid>
+<pubDate>Mon, 16 Nov 2026 12:30:00 +0000</pubDate>
+<itunes:duration>533</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.8 Tom Ouldridge: Molecular Programming and the Physics of Computation</title>
+<description>Ouldridge works on exactly the question in lesson 2.7: what thermodynamics permits a molecular computer to do, and what copying and measuring information must cost. Listen for his distinction between systems that sit at equilibrium and systems that must be driven, and for why Maxwell's demon keeps coming up.
+Episode page with player: https://player.fm/1BFGUdg
+The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.8.mp3" length="248544" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.8</guid>
+<pubDate>Mon, 16 Nov 2026 12:31:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>16</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.15 The thermodynamic efficiency of computations made in cells across the range of life</title>
+<description>Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5686401/
+Publisher page (DOI): https://doi.org/10.1098/rsta.2016.0343</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.15.mp3" length="271602" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.15</guid>
+<pubDate>Mon, 16 Nov 2026 12:32:00 +0000</pubDate>
+<itunes:duration>45</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.9 Where analog meets digital: converters and hybrid machines</title>
+<description>Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.9.mp3" length="2684727" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.9</guid>
+<pubDate>Mon, 16 Nov 2026 12:33:00 +0000</pubDate>
+<itunes:duration>447</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>2.10 A scorecard for any computing substrate</title>
+<description>Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.10.mp3" length="3491542" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.10</guid>
+<pubDate>Mon, 16 Nov 2026 12:34:00 +0000</pubDate>
+<itunes:duration>582</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>19</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.20 Bringing AI to the edge with analog computing</title>
-<description>A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.
-Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing-ai-to-the-edge-with-analog-computing/id1779886546?i=1000677060431</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.20.mp3" length="270988" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-2.20</guid>
+<title>2.11 Toward a formal theory for computing machines made out of whatever physics offers</title>
+<description>A theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10432384/
+Publisher page (DOI): https://doi.org/10.1038/s41467-023-40533-1</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.11.mp3" length="251152" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-2.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:35:00 +0000</pubDate>
-<itunes:duration>45</itunes:duration>
+<itunes:duration>42</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>20</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -437,14 +437,27 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
+<title>3.20 MLG 005, 007, 008 and 015: the statistical ground floor</title>
+<description>Cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.
+Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
+Episode page with player: https://ocdevel.com/mlg/5</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.20.mp3" length="238742" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.20</guid>
+<pubDate>Mon, 16 Nov 2026 12:37:00 +0000</pubDate>
+<itunes:duration>40</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>3.2 A network is a stack of matrix multiplications</title>
 <description>Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.2.mp3" length="2977467" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.2</guid>
-<pubDate>Mon, 16 Nov 2026 12:37:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:38:00 +0000</pubDate>
 <itunes:duration>496</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>2</itunes:episode>
+<itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -454,10 +467,10 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 Episode page with player: https://ocdevel.com/mlg/9</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.3.mp3" length="194210" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.3</guid>
-<pubDate>Mon, 16 Nov 2026 12:38:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:39:00 +0000</pubDate>
 <itunes:duration>32</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>3</itunes:episode>
+<itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -465,10 +478,35 @@ Episode page with player: https://ocdevel.com/mlg/9</description>
 <description>How a network assigns blame to millions of weights in one backward sweep, and the four things that sweep demands of the hardware.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.4.mp3" length="2891477" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.4</guid>
-<pubDate>Mon, 16 Nov 2026 12:39:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:40:00 +0000</pubDate>
 <itunes:duration>482</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>4</itunes:episode>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.18 Why Machines Learn: The Elegant Math Behind Modern AI</title>
+<description>The mathematics behind this whole phase, told as history: perceptrons, gradient descent, Bayes, kernels, Hopfield networks, backpropagation and deep networks. It suits your maths background and is the best single depth item in the course. It comes with a PDF of the equations; you will follow most of it without.
+Audiobook listing: https://libro.fm/audiobooks/9780593786949-why-machines-learn</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.18.mp3" length="290724" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.18</guid>
+<pubDate>Mon, 16 Nov 2026 12:41:00 +0000</pubDate>
+<itunes:duration>48</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.28 Neural networks series</title>
+<description>The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.
+Playlist on YouTube: https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.28.mp3" length="255989" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.28</guid>
+<pubDate>Mon, 16 Nov 2026 12:42:00 +0000</pubDate>
+<itunes:duration>43</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -476,10 +514,10 @@ Episode page with player: https://ocdevel.com/mlg/9</description>
 <description>Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.5.mp3" length="3228289" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.5</guid>
-<pubDate>Mon, 16 Nov 2026 12:40:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:43:00 +0000</pubDate>
 <itunes:duration>538</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>5</itunes:episode>
+<itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -490,10 +528,10 @@ Episode page with player: https://ocdevel.com/mlg/27
 Episode page for part 2: https://ocdevel.com/mlg/28</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.6.mp3" length="187316" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.6</guid>
-<pubDate>Mon, 16 Nov 2026 12:41:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:44:00 +0000</pubDate>
 <itunes:duration>31</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>6</itunes:episode>
+<itunes:episode>9</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -501,10 +539,10 @@ Episode page for part 2: https://ocdevel.com/mlg/28</description>
 <description>Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.7.mp3" length="2999927" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.7</guid>
-<pubDate>Mon, 16 Nov 2026 12:42:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:45:00 +0000</pubDate>
 <itunes:duration>500</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>7</itunes:episode>
+<itunes:episode>10</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -514,10 +552,10 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 Episode page with player: https://ocdevel.com/mlg/25</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.8.mp3" length="164562" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.8</guid>
-<pubDate>Mon, 16 Nov 2026 12:43:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:46:00 +0000</pubDate>
 <itunes:duration>27</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>8</itunes:episode>
+<itunes:episode>11</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -525,10 +563,10 @@ Episode page with player: https://ocdevel.com/mlg/25</description>
 <description>Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3006836" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.9</guid>
-<pubDate>Mon, 16 Nov 2026 12:44:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:47:00 +0000</pubDate>
 <itunes:duration>501</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>9</itunes:episode>
+<itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -538,10 +576,23 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 Episode page with player: https://ocdevel.com/mlg/33</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.10.mp3" length="187299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.10</guid>
-<pubDate>Mon, 16 Nov 2026 12:45:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:48:00 +0000</pubDate>
 <itunes:duration>31</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>10</itunes:episode>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.24 Attention Is All You Need</title>
+<description>The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.
+Paper in the NeurIPS proceedings: https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+Paper on arXiv: https://arxiv.org/abs/1706.03762</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.24.mp3" length="214088" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.24</guid>
+<pubDate>Mon, 16 Nov 2026 12:49:00 +0000</pubDate>
+<itunes:duration>36</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -549,10 +600,10 @@ Episode page with player: https://ocdevel.com/mlg/33</description>
 <description>Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.11.mp3" length="2723748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.11</guid>
-<pubDate>Mon, 16 Nov 2026 12:46:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:50:00 +0000</pubDate>
 <itunes:duration>454</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>11</itunes:episode>
+<itunes:episode>15</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -563,10 +614,10 @@ Episode page for part 1: https://ocdevel.com/mlg/34
 Episode page for part 2: https://ocdevel.com/mlg/35</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.12.mp3" length="226924" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.12</guid>
-<pubDate>Mon, 16 Nov 2026 12:47:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:51:00 +0000</pubDate>
 <itunes:duration>38</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>12</itunes:episode>
+<itunes:episode>16</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -575,67 +626,10 @@ Episode page for part 2: https://ocdevel.com/mlg/35</description>
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/26017442/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.13.mp3" length="250796" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.13</guid>
-<pubDate>Mon, 16 Nov 2026 12:48:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:52:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>3</itunes:season>
-<itunes:episode>13</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.14 The compute behind AI</title>
-<description>Counting the arithmetic in a training run, what a GPU provides, why memory traffic is the bottleneck, and the workload profile any new hardware has to meet.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.14.mp3" length="2849140" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.14</guid>
-<pubDate>Mon, 16 Nov 2026 12:49:00 +0000</pubDate>
-<itunes:duration>475</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>14</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.15 How much precision does learning need?</title>
-<description>Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.15.mp3" length="2741301" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.15</guid>
-<pubDate>Mon, 16 Nov 2026 12:50:00 +0000</pubDate>
-<itunes:duration>457</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>15</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.16 The Hardware Lottery</title>
-<description>A short essay arguing that which AI ideas win has depended on which hardware happened to exist. Read it as a licence: if the hardware were molecular, different architectures might win. Read it also as a warning about how hard an incumbent is to dislodge.
-Paper on arXiv: https://arxiv.org/abs/2009.06489</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.16.mp3" length="204147" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.16</guid>
-<pubDate>Mon, 16 Nov 2026 12:51:00 +0000</pubDate>
-<itunes:duration>34</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>16</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.17 Learning without backpropagation</title>
-<description>The menu of learning rules a physical system could run on itself, from Hebbian rules to evolution, and which have been tried in chemistry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.17.mp3" length="3098271" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.17</guid>
-<pubDate>Mon, 16 Nov 2026 12:52:00 +0000</pubDate>
-<itunes:duration>516</itunes:duration>
-<itunes:season>3</itunes:season>
 <itunes:episode>17</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.18 Why Machines Learn: The Elegant Math Behind Modern AI</title>
-<description>The mathematics behind this whole phase, told as history: perceptrons, gradient descent, Bayes, kernels, Hopfield networks, backpropagation and deep networks. It suits your maths background and is the best single depth item in the course. It comes with a PDF of the equations; you will follow most of it without.
-Audiobook listing: https://libro.fm/audiobooks/9780593786949-why-machines-learn</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.18.mp3" length="290724" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.18</guid>
-<pubDate>Mon, 16 Nov 2026 12:53:00 +0000</pubDate>
-<itunes:duration>48</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>18</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -644,23 +638,67 @@ Audiobook listing: https://libro.fm/audiobooks/9780593786949-why-machines-learn<
 Video on YouTube: https://www.youtube.com/watch?v=7xTGNNLPyMI</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.19.mp3" length="236271" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.19</guid>
-<pubDate>Mon, 16 Nov 2026 12:54:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 12:53:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.14 The compute behind AI</title>
+<description>Counting the arithmetic in a training run, what a GPU provides, why memory traffic is the bottleneck, and the workload profile any new hardware has to meet.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.14.mp3" length="2849140" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.14</guid>
+<pubDate>Mon, 16 Nov 2026 12:54:00 +0000</pubDate>
+<itunes:duration>475</itunes:duration>
 <itunes:season>3</itunes:season>
 <itunes:episode>19</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.20 MLG 005, 007, 008 and 015: the statistical ground floor</title>
-<description>Cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.
-Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
-Episode page with player: https://ocdevel.com/mlg/5</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.20.mp3" length="238742" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.20</guid>
+<title>3.15 How much precision does learning need?</title>
+<description>Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.15.mp3" length="2741301" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.15</guid>
 <pubDate>Mon, 16 Nov 2026 12:55:00 +0000</pubDate>
-<itunes:duration>40</itunes:duration>
+<itunes:duration>457</itunes:duration>
 <itunes:season>3</itunes:season>
 <itunes:episode>20</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.16 The Hardware Lottery</title>
+<description>A short essay arguing that which AI ideas win has depended on which hardware happened to exist. Read it as a licence: if the hardware were molecular, different architectures might win. Read it also as a warning about how hard an incumbent is to dislodge.
+Paper on arXiv: https://arxiv.org/abs/2009.06489</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.16.mp3" length="204147" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.16</guid>
+<pubDate>Mon, 16 Nov 2026 12:56:00 +0000</pubDate>
+<itunes:duration>34</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>21</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.26 Binarized Neural Networks</title>
+<description>Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.
+Paper on arXiv: https://arxiv.org/abs/1602.02830</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.26.mp3" length="233384" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.26</guid>
+<pubDate>Mon, 16 Nov 2026 12:57:00 +0000</pubDate>
+<itunes:duration>39</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.17 Learning without backpropagation</title>
+<description>The menu of learning rules a physical system could run on itself, from Hebbian rules to evolution, and which have been tried in chemistry.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.17.mp3" length="3098271" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.17</guid>
+<pubDate>Mon, 16 Nov 2026 12:58:00 +0000</pubDate>
+<itunes:duration>516</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>23</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -671,41 +709,6 @@ Episode page with player: https://ocdevel.com/mlg/29
 Episode page for Autoencoders: https://ocdevel.com/mlg/36</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.21.mp3" length="218150" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.21</guid>
-<pubDate>Mon, 16 Nov 2026 12:56:00 +0000</pubDate>
-<itunes:duration>36</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>21</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.22 Generative models in brief: autoencoders and diffusion</title>
-<description>How models learn to generate, in enough detail to follow sequence-design papers.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.22.mp3" length="3143509" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.22</guid>
-<pubDate>Mon, 16 Nov 2026 12:57:00 +0000</pubDate>
-<itunes:duration>524</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>22</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.23 Reinforcement learning and evolution as optimisers</title>
-<description>Learning from reward and from selection, and why population methods suit hardware that can only run forwards.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.23.mp3" length="3016065" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.23</guid>
-<pubDate>Mon, 16 Nov 2026 12:58:00 +0000</pubDate>
-<itunes:duration>503</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>23</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>3.24 Attention Is All You Need</title>
-<description>The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.
-Paper in the NeurIPS proceedings: https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
-Paper on arXiv: https://arxiv.org/abs/1706.03762</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.24.mp3" length="214088" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.24</guid>
 <pubDate>Mon, 16 Nov 2026 12:59:00 +0000</pubDate>
 <itunes:duration>36</itunes:duration>
 <itunes:season>3</itunes:season>
@@ -726,39 +729,36 @@ Publisher page (DOI): https://doi.org/10.1038/ncomms13276</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.26 Binarized Neural Networks</title>
-<description>Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.
-Paper on arXiv: https://arxiv.org/abs/1602.02830</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.26.mp3" length="233384" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.26</guid>
-<pubDate>Mon, 16 Nov 2026 13:01:00 +0000</pubDate>
-<itunes:duration>39</itunes:duration>
-<itunes:season>3</itunes:season>
-<itunes:episode>26</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
 <title>3.27 Learning without neurons in physical systems</title>
 <description>A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.
 Publisher page (DOI): https://doi.org/10.1146/annurev-conmatphys-040821-113439
 Free preprint on arXiv: https://arxiv.org/abs/2206.05831</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.27.mp3" length="263787" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.27</guid>
-<pubDate>Mon, 16 Nov 2026 13:02:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:01:00 +0000</pubDate>
 <itunes:duration>44</itunes:duration>
+<itunes:season>3</itunes:season>
+<itunes:episode>26</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>3.22 Generative models in brief: autoencoders and diffusion</title>
+<description>How models learn to generate, in enough detail to follow sequence-design papers.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.22.mp3" length="3143509" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.22</guid>
+<pubDate>Mon, 16 Nov 2026 13:02:00 +0000</pubDate>
+<itunes:duration>524</itunes:duration>
 <itunes:season>3</itunes:season>
 <itunes:episode>27</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.28 Neural networks series</title>
-<description>The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.
-Playlist on YouTube: https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
-Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.28.mp3" length="255989" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-3.28</guid>
+<title>3.23 Reinforcement learning and evolution as optimisers</title>
+<description>Learning from reward and from selection, and why population methods suit hardware that can only run forwards.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.23.mp3" length="3016065" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-3.23</guid>
 <pubDate>Mon, 16 Nov 2026 13:03:00 +0000</pubDate>
-<itunes:duration>43</itunes:duration>
+<itunes:duration>503</itunes:duration>
 <itunes:season>3</itunes:season>
 <itunes:episode>28</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -822,14 +822,26 @@ Blog post: https://karpathy.github.io/2019/04/25/recipe/</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
+<title>4.20 MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter</title>
+<description>Short episodes on the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.
+Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.20.mp3" length="197271" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.20</guid>
+<pubDate>Mon, 16 Nov 2026 13:09:00 +0000</pubDate>
+<itunes:duration>33</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>4.6 Sequence-to-function models for nucleic acids</title>
 <description>Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.6.mp3" length="3209882" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.6</guid>
-<pubDate>Mon, 16 Nov 2026 13:09:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:10:00 +0000</pubDate>
 <itunes:duration>535</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>6</itunes:episode>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -839,32 +851,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8519920/
 Publisher page (DOI): https://doi.org/10.1038/s41598-021-97238-y</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.7.mp3" length="268016" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.7</guid>
-<pubDate>Mon, 16 Nov 2026 13:10:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:11:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>7</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>4.8 Directing Claude to build a model</title>
-<description>What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.8.mp3" length="3012446" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-4.8</guid>
-<pubDate>Mon, 16 Nov 2026 13:11:00 +0000</pubDate>
-<itunes:duration>502</itunes:duration>
-<itunes:season>4</itunes:season>
 <itunes:episode>8</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>4.14 From model to design: optimisation, active learning and the wet-lab loop</title>
-<description>Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3098023" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-4.14</guid>
-<pubDate>Mon, 16 Nov 2026 13:17:00 +0000</pubDate>
-<itunes:duration>516</itunes:duration>
-<itunes:season>4</itunes:season>
-<itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -873,10 +863,10 @@ Publisher page (DOI): https://doi.org/10.1038/s41598-021-97238-y</description>
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/megan-engel-harnessing-machine-learning-to-build-better/id1555947480?i=1000745654742</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.16.mp3" length="197576" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.16</guid>
-<pubDate>Mon, 16 Nov 2026 13:19:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:12:00 +0000</pubDate>
 <itunes:duration>33</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>16</itunes:episode>
+<itunes:episode>9</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -886,10 +876,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5739081/
 Publisher page (DOI): https://doi.org/10.1038/nchem.2877</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.17.mp3" length="232690" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.17</guid>
-<pubDate>Mon, 16 Nov 2026 13:20:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:13:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>17</itunes:episode>
+<itunes:episode>10</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -900,10 +890,32 @@ Publisher page (DOI): https://doi.org/10.1038/s41467-020-18677-1
 Companion paper (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7541510/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.18.mp3" length="255200" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.18</guid>
-<pubDate>Mon, 16 Nov 2026 13:21:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:14:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>18</itunes:episode>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.8 Directing Claude to build a model</title>
+<description>What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.8.mp3" length="3012446" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.8</guid>
+<pubDate>Mon, 16 Nov 2026 13:15:00 +0000</pubDate>
+<itunes:duration>502</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>12</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>4.14 From model to design: optimisation, active learning and the wet-lab loop</title>
+<description>Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3098023" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-4.14</guid>
+<pubDate>Mon, 16 Nov 2026 13:16:00 +0000</pubDate>
+<itunes:duration>516</itunes:duration>
+<itunes:season>4</itunes:season>
+<itunes:episode>13</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -913,22 +925,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11180539/
 Publisher page (DOI): https://doi.org/10.1038/s41588-018-0295-5</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.19.mp3" length="221588" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.19</guid>
-<pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:17:00 +0000</pubDate>
 <itunes:duration>37</itunes:duration>
 <itunes:season>4</itunes:season>
-<itunes:episode>19</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>4.20 MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter</title>
-<description>Short episodes on the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.
-Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.20.mp3" length="197271" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-4.20</guid>
-<pubDate>Mon, 16 Nov 2026 13:23:00 +0000</pubDate>
-<itunes:duration>33</itunes:duration>
-<itunes:season>4</itunes:season>
-<itunes:episode>20</itunes:episode>
+<itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -936,10 +936,35 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 <description>Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3239237" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.1</guid>
-<pubDate>Mon, 16 Nov 2026 13:24:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:18:00 +0000</pubDate>
 <itunes:duration>540</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.27 Molecular computation of solutions to combinatorial problems</title>
+<description>The origin story, four pages long. Worth hearing once for how simple the idea was.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/7973651/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.27.mp3" length="243931" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.27</guid>
+<pubDate>Mon, 16 Nov 2026 13:19:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.58 Erik Winfree on DNA Computers and Robots</title>
+<description>Winfree, one of the field's leading figures, explains it to a physicist: entering the field after Adleman's 1994 paper, algorithmic self-assembly and why it runs close to the melting temperature for the lowest error rates, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once, which Qian's recharging work addresses. The best single listen for how the people who built this phase think about it.
+Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/372-erik-winfree-on-dna-computers-and-robots/id1406534739?i=1000798166647
+Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/26/372-erik-winfree-on-dna-robots-and-computers/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.58.mp3" length="288263" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.58</guid>
+<pubDate>Mon, 16 Nov 2026 13:20:00 +0000</pubDate>
+<itunes:duration>48</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -947,10 +972,10 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 <description>Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.2.mp3" length="3114273" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.2</guid>
-<pubDate>Mon, 16 Nov 2026 13:25:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:21:00 +0000</pubDate>
 <itunes:duration>519</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>2</itunes:episode>
+<itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -959,10 +984,34 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/21258382/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.3.mp3" length="254011" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.3</guid>
-<pubDate>Mon, 16 Nov 2026 13:26:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:22:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>3</itunes:episode>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.28 Enzyme-free nucleic acid logic circuits</title>
+<description>The first strand-displacement logic circuits with signal restoration. The start of the line that leads to seesaw gates.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/17158324/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.28.mp3" length="246214" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.28</guid>
+<pubDate>Mon, 16 Nov 2026 13:23:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.51 Jacob Majikes: The boring, basic details of molecular programming</title>
+<description>The unglamorous practical details that decide whether an experiment works. Useful before you start building.
+Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-the-boring-basic-details-of/id1555947480?i=1000648058303</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.51.mp3" length="177696" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.51</guid>
+<pubDate>Mon, 16 Nov 2026 13:24:00 +0000</pubDate>
+<itunes:duration>29</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -970,10 +1019,10 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/21258382/</description>
 <description>Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.4.mp3" length="3167968" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.4</guid>
-<pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:25:00 +0000</pubDate>
 <itunes:duration>528</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>4</itunes:episode>
+<itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -983,10 +1032,36 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC2851759/
 Publisher page (DOI): https://doi.org/10.1073/pnas.0909380107</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.5.mp3" length="241471" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.5</guid>
-<pubDate>Mon, 16 Nov 2026 13:28:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:26:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>5</itunes:episode>
+<itunes:episode>9</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.29 Programmable chemical controllers made from DNA</title>
+<description>Reaction networks compiled to DNA and run: the experimental follow-through on item 5.5, including a consensus algorithm.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4150546/
+Publisher page (DOI): https://doi.org/10.1038/nnano.2013.189</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.29.mp3" length="257310" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.29</guid>
+<pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
+<itunes:duration>43</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>10</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.41 Chemical implementation of neural networks and Turing machines</title>
+<description>The 1991 origin of chemical neural networks, written in the language of reaction kinetics you already speak.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC53057/
+Publisher page (DOI): https://doi.org/10.1073/pnas.88.24.10983</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.41.mp3" length="253149" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.41</guid>
+<pubDate>Mon, 16 Nov 2026 13:28:00 +0000</pubDate>
+<itunes:duration>42</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>11</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -997,7 +1072,7 @@ Publisher page (DOI): https://doi.org/10.1073/pnas.0909380107</description>
 <pubDate>Mon, 16 Nov 2026 13:29:00 +0000</pubDate>
 <itunes:duration>445</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>6</itunes:episode>
+<itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1010,7 +1085,31 @@ The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the
 <pubDate>Mon, 16 Nov 2026 13:30:00 +0000</pubDate>
 <itunes:duration>36</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>7</itunes:episode>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.25 Scaling up digital circuit computation with DNA strand displacement cascades</title>
+<description>You have read this. Re-listen after lesson 5.6 and hear it as a paper about signal restoration.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/21636773/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.25.mp3" length="243227" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.25</guid>
+<pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
+<itunes:duration>40</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.59 Department seminar: Lulu Qian</title>
+<description>Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.
+Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.59.mp3" length="287964" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.59</guid>
+<pubDate>Mon, 16 Nov 2026 13:32:00 +0000</pubDate>
+<itunes:duration>48</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>15</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1018,10 +1117,10 @@ The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the
 <description>Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931254" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.8</guid>
-<pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:33:00 +0000</pubDate>
 <itunes:duration>488</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>8</itunes:episode>
+<itunes:episode>16</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1031,10 +1130,46 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/29973727/
 Publisher page (DOI): https://doi.org/10.1038/s41586-018-0289-6</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.9.mp3" length="270740" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.9</guid>
-<pubDate>Mon, 16 Nov 2026 13:32:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:34:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>9</itunes:episode>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.26 Neural network computation with DNA strand displacement cascades</title>
+<description>The four-neuron associative memory. Compare it with the 2018 winner-take-all design to see why the architecture changed.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/21776082/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.26.mp3" length="232271" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.26</guid>
+<pubDate>Mon, 16 Nov 2026 13:35:00 +0000</pubDate>
+<itunes:duration>39</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.39 Neural networks consisting of DNA</title>
+<description>A short tutorial chapter that walks through the winner-take-all network and DNA reservoir computing.
+Paper on arXiv (PDF): https://arxiv.org/pdf/2501.03235</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.39.mp3" length="217264" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.39</guid>
+<pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
+<itunes:duration>36</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>19</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.45 A molecular multi-gene classifier for disease diagnostics</title>
+<description>A classifier trained in software and run in DNA on expression signatures. The diagnostic use case, where a molecular computer goes where electronics cannot.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/29713032/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.45.mp3" length="232696" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.45</guid>
+<pubDate>Mon, 16 Nov 2026 13:37:00 +0000</pubDate>
+<itunes:duration>39</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>20</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1042,10 +1177,10 @@ Publisher page (DOI): https://doi.org/10.1038/s41586-018-0289-6</description>
 <description>The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106950" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.10</guid>
-<pubDate>Mon, 16 Nov 2026 13:33:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:38:00 +0000</pubDate>
 <itunes:duration>518</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>10</itunes:episode>
+<itunes:episode>21</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1055,10 +1190,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12443606/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09479-w</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.11.mp3" length="260329" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.11</guid>
-<pubDate>Mon, 16 Nov 2026 13:34:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:39:00 +0000</pubDate>
 <itunes:duration>43</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>11</itunes:episode>
+<itunes:episode>22</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1068,10 +1203,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12507696/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09570-2</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.12.mp3" length="249126" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.12</guid>
-<pubDate>Mon, 16 Nov 2026 13:35:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:40:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>12</itunes:episode>
+<itunes:episode>23</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1080,10 +1215,10 @@ Publisher page (DOI): https://doi.org/10.1038/s41586-025-09570-2</description>
 Paper at Nature Communications: https://www.nature.com/articles/s41467-025-65618-x</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.13.mp3" length="264233" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.13</guid>
-<pubDate>Mon, 16 Nov 2026 13:36:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:41:00 +0000</pubDate>
 <itunes:duration>44</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>13</itunes:episode>
+<itunes:episode>24</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1093,269 +1228,10 @@ Paper on arXiv: https://arxiv.org/abs/2003.13720v3
 Conference page: https://proceedings.mlr.press/v119/vasic20a.html</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.14.mp3" length="271033" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.14</guid>
-<pubDate>Mon, 16 Nov 2026 13:37:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:42:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>14</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.15 Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
-<description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533684" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.15</guid>
-<pubDate>Mon, 16 Nov 2026 13:38:00 +0000</pubDate>
-<itunes:duration>422</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>15</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.16 Nonlinear decision-making with enzymatic neural networks</title>
-<description>Neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/36261553/
-Publisher page (DOI): https://doi.org/10.1038/s41586-022-05218-7</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.16.mp3" length="234855" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.16</guid>
-<pubDate>Mon, 16 Nov 2026 13:39:00 +0000</pubDate>
-<itunes:duration>39</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>16</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.17 Self-assembly as computation: tiles, nucleation and equilibrium</title>
-<description>Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.17.mp3" length="3052078" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.17</guid>
-<pubDate>Mon, 16 Nov 2026 13:40:00 +0000</pubDate>
-<itunes:duration>509</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>17</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.18 Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly</title>
-<description>Pattern recognition with no circuit at all: 917 DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, 150 hours, and it is the best example of computation falling out of a physical process.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10794147/
-Publisher page (DOI): https://doi.org/10.1038/s41586-023-06890-z</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.18.mp3" length="291182" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.18</guid>
-<pubDate>Mon, 16 Nov 2026 13:41:00 +0000</pubDate>
-<itunes:duration>48</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>18</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.19 A thermodynamically favoured molecular computer</title>
-<description>Published September 2026. A scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two 25-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It is the experimental answer to the question lesson 2.7 raises, and it challenges the assumption that molecular computing must be slow and single-use.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC13581610/
-Publisher page (DOI): https://doi.org/10.1038/s41586-026-10996-5</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.19.mp3" length="300078" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.19</guid>
-<pubDate>Mon, 16 Nov 2026 13:42:00 +0000</pubDate>
-<itunes:duration>50</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>19</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.20 DNA storage as a computer's memory</title>
-<description>Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.20.mp3" length="3280865" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.20</guid>
-<pubDate>Mon, 16 Nov 2026 13:43:00 +0000</pubDate>
-<itunes:duration>547</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>20</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.21 Ideas: The journey to DNA data storage</title>
-<description>Microsoft's DNA storage team on the engineering that has to work before any computing can happen: writing, random access, reading, error correction and cost. Listen for where they place the bottleneck; it is not where most computing papers put it.
-Episode page: https://www.microsoft.com/en-us/research/?p=1103874
-Episode player: https://microsoftresearch.podcast.show/episode/138524698</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.21.mp3" length="201285" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.21</guid>
-<pubDate>Mon, 16 Nov 2026 13:44:00 +0000</pubDate>
-<itunes:duration>33</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>21</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.22 A primordial DNA store and compute engine</title>
-<description>Your lab's flagship. Listen as if you had to defend it to a computer architect: what is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/39174834/
-Publisher page (DOI): https://doi.org/10.1038/s41565-024-01771-6</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.22.mp3" length="207912" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.22</guid>
-<pubDate>Mon, 16 Nov 2026 13:45:00 +0000</pubDate>
-<itunes:duration>35</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>22</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.23 Molecular-level similarity search brings computing to DNA data storage</title>
-<description>The most convincing AI-shaped workload yet run in DNA: a neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over 1.6 million images happens by chemistry. With BINND it is a second case of machine learning used to design the molecules.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8346626/
-Publisher page (DOI): https://doi.org/10.1038/s41467-021-24991-z</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.23.mp3" length="281669" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.23</guid>
-<pubDate>Mon, 16 Nov 2026 13:46:00 +0000</pubDate>
-<itunes:duration>47</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>23</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.24 Parallel molecular computation on digital data stored in DNA</title>
-<description>Computation on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule 110. The clearest statement of what parallelism inside storage does and does not give you.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10500265/
-Publisher page (DOI): https://doi.org/10.1073/pnas.2217330120</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.24.mp3" length="257323" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.24</guid>
-<pubDate>Mon, 16 Nov 2026 13:47:00 +0000</pubDate>
-<itunes:duration>43</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>24</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.25 Scaling up digital circuit computation with DNA strand displacement cascades</title>
-<description>You have read this. Re-listen after lesson 5.6 and hear it as a paper about signal restoration.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/21636773/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.25.mp3" length="243227" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.25</guid>
-<pubDate>Mon, 16 Nov 2026 13:48:00 +0000</pubDate>
-<itunes:duration>40</itunes:duration>
-<itunes:season>5</itunes:season>
 <itunes:episode>25</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.26 Neural network computation with DNA strand displacement cascades</title>
-<description>The four-neuron associative memory. Compare it with the 2018 winner-take-all design to see why the architecture changed.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/21776082/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.26.mp3" length="232271" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.26</guid>
-<pubDate>Mon, 16 Nov 2026 13:49:00 +0000</pubDate>
-<itunes:duration>39</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>26</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.27 Molecular computation of solutions to combinatorial problems</title>
-<description>The origin story, four pages long. Worth hearing once for how simple the idea was.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/7973651/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.27.mp3" length="243931" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.27</guid>
-<pubDate>Mon, 16 Nov 2026 13:50:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>27</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.28 Enzyme-free nucleic acid logic circuits</title>
-<description>The first strand-displacement logic circuits with signal restoration. The start of the line that leads to seesaw gates.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/17158324/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.28.mp3" length="246214" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.28</guid>
-<pubDate>Mon, 16 Nov 2026 13:51:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>28</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.29 Programmable chemical controllers made from DNA</title>
-<description>Reaction networks compiled to DNA and run: the experimental follow-through on item 5.5, including a consensus algorithm.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4150546/
-Publisher page (DOI): https://doi.org/10.1038/nnano.2013.189</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.29.mp3" length="257310" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.29</guid>
-<pubDate>Mon, 16 Nov 2026 13:52:00 +0000</pubDate>
-<itunes:duration>43</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>29</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.30 Enzyme-free nucleic acid dynamical systems</title>
-<description>A chemical oscillator built from strand displacement alone. The closest thing the field has to a clock.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/29242317/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.30.mp3" length="226633" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.30</guid>
-<pubDate>Mon, 16 Nov 2026 13:53:00 +0000</pubDate>
-<itunes:duration>38</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>30</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.31 Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components</title>
-<description>The engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5331218/
-Publisher page (DOI): https://doi.org/10.1038/ncomms14373</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.31.mp3" length="276385" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.31</guid>
-<pubDate>Mon, 16 Nov 2026 13:54:00 +0000</pubDate>
-<itunes:duration>46</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>31</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.32 Effective design principles for leakless strand displacement systems</title>
-<description>How to design gates so that a spurious output needs several unlikely events at once. Von Neumann's redundancy, in base pairs.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC6310779/
-Publisher page (DOI): https://doi.org/10.1073/pnas.1806859115</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.32.mp3" length="265971" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.32</guid>
-<pubDate>Mon, 16 Nov 2026 13:55:00 +0000</pubDate>
-<itunes:duration>44</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>32</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.33 Analog computation by DNA strand displacement circuits</title>
-<description>Addition, subtraction and multiplication on concentrations. The analog alternative to seesaw logic.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/27363950/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.33.mp3" length="239317" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.33</guid>
-<pubDate>Mon, 16 Nov 2026 13:56:00 +0000</pubDate>
-<itunes:duration>40</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>33</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.34 A spatially localized architecture for fast and modular DNA computing</title>
-<description>Gates tethered to DNA origami so that signals pass between neighbours. Faster, and the same sequences can be reused in different places.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/28737747/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.34.mp3" length="252292" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.34</guid>
-<pubDate>Mon, 16 Nov 2026 13:57:00 +0000</pubDate>
-<itunes:duration>42</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>34</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.35 Diverse and robust molecular algorithms using reprogrammable DNA self-assembly</title>
-<description>One set of tiles, many six-bit algorithms. Self-assembly as a reprogrammable computer.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/30894725/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.35.mp3" length="248557" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.35</guid>
-<pubDate>Mon, 16 Nov 2026 13:58:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>35</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1365,23 +1241,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9214506/
 Publisher page (DOI): https://doi.org/10.1073/pnas.2111552119</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.36.mp3" length="240627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.36</guid>
-<pubDate>Mon, 16 Nov 2026 13:59:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:43:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>36</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.37 Chemical Boltzmann Machines</title>
-<description>You have this one. Stochastic reaction networks that sample from learned probability distributions.
-Publisher page (DOI): https://doi.org/10.1007/978-3-319-66799-7_14
-Caltech repository record: https://authors.library.caltech.edu/records/tgwe9-zwv34</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.37.mp3" length="251386" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.37</guid>
-<pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
-<itunes:duration>42</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>37</itunes:episode>
+<itunes:episode>26</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1390,22 +1253,10 @@ Caltech repository record: https://authors.library.caltech.edu/records/tgwe9-zwv
 Paper on arXiv (PDF): https://arxiv.org/pdf/2409.00034</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.38.mp3" length="242366" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.38</guid>
-<pubDate>Mon, 16 Nov 2026 14:01:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:44:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>38</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.39 Neural networks consisting of DNA</title>
-<description>A short tutorial chapter that walks through the winner-take-all network and DNA reservoir computing.
-Paper on arXiv (PDF): https://arxiv.org/pdf/2501.03235</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.39.mp3" length="217264" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.39</guid>
-<pubDate>Mon, 16 Nov 2026 14:02:00 +0000</pubDate>
-<itunes:duration>36</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>39</itunes:episode>
+<itunes:episode>27</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1414,23 +1265,58 @@ Paper on arXiv (PDF): https://arxiv.org/pdf/2501.03235</description>
 Paper at Nature Communications: https://www.nature.com/articles/s41467-025-66610-1</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.40.mp3" length="252756" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.40</guid>
-<pubDate>Mon, 16 Nov 2026 14:03:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:45:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>40</itunes:episode>
+<itunes:episode>28</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.41 Chemical implementation of neural networks and Turing machines</title>
-<description>The 1991 origin of chemical neural networks, written in the language of reaction kinetics you already speak.
-Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC53057/
-Publisher page (DOI): https://doi.org/10.1073/pnas.88.24.10983</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.41.mp3" length="253149" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.41</guid>
-<pubDate>Mon, 16 Nov 2026 14:04:00 +0000</pubDate>
+<title>5.57 Molecular convolutional neural networks with DNA regulatory circuits</title>
+<description>An earlier convolutional DNA network. Compare with item 5.13.
+Publisher page (DOI): https://doi.org/10.1038/s42256-022-00502-7</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.57.mp3" length="244947" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.57</guid>
+<pubDate>Mon, 16 Nov 2026 13:46:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>29</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.15 Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
+<description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533684" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.15</guid>
+<pubDate>Mon, 16 Nov 2026 13:47:00 +0000</pubDate>
+<itunes:duration>422</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>30</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.16 Nonlinear decision-making with enzymatic neural networks</title>
+<description>Neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/36261553/
+Publisher page (DOI): https://doi.org/10.1038/s41586-022-05218-7</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.16.mp3" length="234855" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.16</guid>
+<pubDate>Mon, 16 Nov 2026 13:48:00 +0000</pubDate>
+<itunes:duration>39</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>31</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.34 A spatially localized architecture for fast and modular DNA computing</title>
+<description>Gates tethered to DNA origami so that signals pass between neighbours. Faster, and the same sequences can be reused in different places.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/28737747/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.34.mp3" length="252292" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.34</guid>
+<pubDate>Mon, 16 Nov 2026 13:49:00 +0000</pubDate>
 <itunes:duration>42</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>41</itunes:episode>
+<itunes:episode>32</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1440,10 +1326,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11758091/
 Publisher page (DOI): https://doi.org/10.1126/science.add8468</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.42.mp3" length="245658" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.42</guid>
-<pubDate>Mon, 16 Nov 2026 14:05:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:50:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>42</itunes:episode>
+<itunes:episode>33</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1453,34 +1339,134 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9509348/
 Publisher page (DOI): https://doi.org/10.1038/s41467-022-33288-8</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.43.mp3" length="230959" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.43</guid>
-<pubDate>Mon, 16 Nov 2026 14:06:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 13:51:00 +0000</pubDate>
 <itunes:duration>38</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>34</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.52 Zibo Chen: What's really cool is when it's functional and predictable</title>
+<description>The designed-protein route to molecular circuits, from one of its builders. Pairs with item 5.42.
+Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats-really-cool-is-when-its-functional/id1555947480?i=1000619254212</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.52.mp3" length="177988" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.52</guid>
+<pubDate>Mon, 16 Nov 2026 13:52:00 +0000</pubDate>
+<itunes:duration>30</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>35</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.17 Self-assembly as computation: tiles, nucleation and equilibrium</title>
+<description>Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.17.mp3" length="3052078" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.17</guid>
+<pubDate>Mon, 16 Nov 2026 13:53:00 +0000</pubDate>
+<itunes:duration>509</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>36</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.18 Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly</title>
+<description>Pattern recognition with no circuit at all: 917 DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, 150 hours, and it is the best example of computation falling out of a physical process.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10794147/
+Publisher page (DOI): https://doi.org/10.1038/s41586-023-06890-z</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.18.mp3" length="291182" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.18</guid>
+<pubDate>Mon, 16 Nov 2026 13:54:00 +0000</pubDate>
+<itunes:duration>48</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>37</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.19 A thermodynamically favoured molecular computer</title>
+<description>Published September 2026. A scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two 25-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It is the experimental answer to the question lesson 2.7 raises, and it challenges the assumption that molecular computing must be slow and single-use.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC13581610/
+Publisher page (DOI): https://doi.org/10.1038/s41586-026-10996-5</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.19.mp3" length="300078" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.19</guid>
+<pubDate>Mon, 16 Nov 2026 13:55:00 +0000</pubDate>
+<itunes:duration>50</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>38</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.35 Diverse and robust molecular algorithms using reprogrammable DNA self-assembly</title>
+<description>One set of tiles, many six-bit algorithms. Self-assembly as a reprogrammable computer.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/30894725/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.35.mp3" length="248557" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.35</guid>
+<pubDate>Mon, 16 Nov 2026 13:56:00 +0000</pubDate>
+<itunes:duration>41</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>39</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.20 DNA storage as a computer's memory</title>
+<description>Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.20.mp3" length="3280865" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.20</guid>
+<pubDate>Mon, 16 Nov 2026 13:57:00 +0000</pubDate>
+<itunes:duration>547</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>40</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.21 Ideas: The journey to DNA data storage</title>
+<description>Microsoft's DNA storage team on the engineering that has to work before any computing can happen: writing, random access, reading, error correction and cost. Listen for where they place the bottleneck; it is not where most computing papers put it.
+Episode page: https://www.microsoft.com/en-us/research/?p=1103874
+Episode player: https://microsoftresearch.podcast.show/episode/138524698</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.21.mp3" length="201285" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.21</guid>
+<pubDate>Mon, 16 Nov 2026 13:58:00 +0000</pubDate>
+<itunes:duration>33</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>41</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.22 A primordial DNA store and compute engine</title>
+<description>Your lab's flagship. Listen as if you had to defend it to a computer architect: what is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/39174834/
+Publisher page (DOI): https://doi.org/10.1038/s41565-024-01771-6</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.22.mp3" length="207912" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.22</guid>
+<pubDate>Mon, 16 Nov 2026 13:59:00 +0000</pubDate>
+<itunes:duration>35</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>42</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.23 Molecular-level similarity search brings computing to DNA data storage</title>
+<description>The most convincing AI-shaped workload yet run in DNA: a neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over 1.6 million images happens by chemistry. With BINND it is a second case of machine learning used to design the molecules.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8346626/
+Publisher page (DOI): https://doi.org/10.1038/s41467-021-24991-z</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.23.mp3" length="281669" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.23</guid>
+<pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
+<itunes:duration>47</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>43</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.44 Synthetic analog computation in living cells</title>
-<description>Analog arithmetic with three genes instead of digital logic with dozens. Sarpeshkar's argument, demonstrated.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/23676681/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.44.mp3" length="231531" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.44</guid>
-<pubDate>Mon, 16 Nov 2026 14:07:00 +0000</pubDate>
-<itunes:duration>38</itunes:duration>
+<title>5.24 Parallel molecular computation on digital data stored in DNA</title>
+<description>Computation on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule 110. The clearest statement of what parallelism inside storage does and does not give you.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10500265/
+Publisher page (DOI): https://doi.org/10.1073/pnas.2217330120</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.24.mp3" length="257323" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.24</guid>
+<pubDate>Mon, 16 Nov 2026 14:01:00 +0000</pubDate>
+<itunes:duration>43</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>44</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.45 A molecular multi-gene classifier for disease diagnostics</title>
-<description>A classifier trained in software and run in DNA on expression signatures. The diagnostic use case, where a molecular computer goes where electronics cannot.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/29713032/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.45.mp3" length="232696" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.45</guid>
-<pubDate>Mon, 16 Nov 2026 14:08:00 +0000</pubDate>
-<itunes:duration>39</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>45</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1489,10 +1475,10 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/29713032/</description>
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/31068682/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.46.mp3" length="207047" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.46</guid>
-<pubDate>Mon, 16 Nov 2026 14:09:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:02:00 +0000</pubDate>
 <itunes:duration>34</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>46</itunes:episode>
+<itunes:episode>45</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1501,10 +1487,10 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/31068682/</description>
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/29457795/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.47.mp3" length="232396" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.47</guid>
-<pubDate>Mon, 16 Nov 2026 14:10:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:03:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>47</itunes:episode>
+<itunes:episode>46</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1515,10 +1501,10 @@ Tomek et al. (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8192770/
 Matange et al. (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7921107/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.48.mp3" length="273467" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.48</guid>
-<pubDate>Mon, 16 Nov 2026 14:11:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:04:00 +0000</pubDate>
 <itunes:duration>45</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>48</itunes:episode>
+<itunes:episode>47</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1528,46 +1514,10 @@ Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11499255/
 Publisher page (DOI): https://doi.org/10.1038/s41586-024-08040-5</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.49.mp3" length="237169" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.49</guid>
-<pubDate>Mon, 16 Nov 2026 14:12:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:05:00 +0000</pubDate>
 <itunes:duration>39</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>49</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.50 DNA Fountain enables a robust and efficient storage architecture</title>
-<description>Fountain codes applied to DNA, approaching the capacity of the channel. The coding side of lesson 1.8.
-PubMed record: https://pubmed.ncbi.nlm.nih.gov/28254941/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.50.mp3" length="242063" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.50</guid>
-<pubDate>Mon, 16 Nov 2026 14:13:00 +0000</pubDate>
-<itunes:duration>40</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>50</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.51 Jacob Majikes: The boring, basic details of molecular programming</title>
-<description>The unglamorous practical details that decide whether an experiment works. Useful before you start building.
-Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-the-boring-basic-details-of/id1555947480?i=1000648058303</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.51.mp3" length="177696" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.51</guid>
-<pubDate>Mon, 16 Nov 2026 14:14:00 +0000</pubDate>
-<itunes:duration>29</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>51</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.52 Zibo Chen: What's really cool is when it's functional and predictable</title>
-<description>The designed-protein route to molecular circuits, from one of its builders. Pairs with item 5.42.
-Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats-really-cool-is-when-its-functional/id1555947480?i=1000619254212</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.52.mp3" length="177988" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.52</guid>
-<pubDate>Mon, 16 Nov 2026 14:15:00 +0000</pubDate>
-<itunes:duration>30</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>52</itunes:episode>
+<itunes:episode>48</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1576,10 +1526,10 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats
 Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-the-first-ever-dna-computer-engine-and-storage-device</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.53.mp3" length="185748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.53</guid>
-<pubDate>Mon, 16 Nov 2026 14:16:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:06:00 +0000</pubDate>
 <itunes:duration>31</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>53</itunes:episode>
+<itunes:episode>49</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1588,10 +1538,97 @@ Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-
 Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-introduction</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.54.mp3" length="172462" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.54</guid>
-<pubDate>Mon, 16 Nov 2026 14:17:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:07:00 +0000</pubDate>
 <itunes:duration>29</itunes:duration>
 <itunes:season>5</itunes:season>
+<itunes:episode>50</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.30 Enzyme-free nucleic acid dynamical systems</title>
+<description>A chemical oscillator built from strand displacement alone. The closest thing the field has to a clock.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/29242317/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.30.mp3" length="226633" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.30</guid>
+<pubDate>Mon, 16 Nov 2026 14:08:00 +0000</pubDate>
+<itunes:duration>38</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>51</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.31 Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components</title>
+<description>The engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5331218/
+Publisher page (DOI): https://doi.org/10.1038/ncomms14373</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.31.mp3" length="276385" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.31</guid>
+<pubDate>Mon, 16 Nov 2026 14:09:00 +0000</pubDate>
+<itunes:duration>46</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>52</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.32 Effective design principles for leakless strand displacement systems</title>
+<description>How to design gates so that a spurious output needs several unlikely events at once. Von Neumann's redundancy, in base pairs.
+Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC6310779/
+Publisher page (DOI): https://doi.org/10.1073/pnas.1806859115</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.32.mp3" length="265971" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.32</guid>
+<pubDate>Mon, 16 Nov 2026 14:10:00 +0000</pubDate>
+<itunes:duration>44</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>53</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.33 Analog computation by DNA strand displacement circuits</title>
+<description>Addition, subtraction and multiplication on concentrations. The analog alternative to seesaw logic.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/27363950/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.33.mp3" length="239317" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.33</guid>
+<pubDate>Mon, 16 Nov 2026 14:11:00 +0000</pubDate>
+<itunes:duration>40</itunes:duration>
+<itunes:season>5</itunes:season>
 <itunes:episode>54</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.37 Chemical Boltzmann Machines</title>
+<description>You have this one. Stochastic reaction networks that sample from learned probability distributions.
+Publisher page (DOI): https://doi.org/10.1007/978-3-319-66799-7_14
+Caltech repository record: https://authors.library.caltech.edu/records/tgwe9-zwv34</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.37.mp3" length="251386" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.37</guid>
+<pubDate>Mon, 16 Nov 2026 14:12:00 +0000</pubDate>
+<itunes:duration>42</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>55</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.44 Synthetic analog computation in living cells</title>
+<description>Analog arithmetic with three genes instead of digital logic with dozens. Sarpeshkar's argument, demonstrated.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/23676681/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.44.mp3" length="231531" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.44</guid>
+<pubDate>Mon, 16 Nov 2026 14:13:00 +0000</pubDate>
+<itunes:duration>38</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>56</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>5.50 DNA Fountain enables a robust and efficient storage architecture</title>
+<description>Fountain codes applied to DNA, approaching the capacity of the channel. The coding side of lesson 1.8.
+PubMed record: https://pubmed.ncbi.nlm.nih.gov/28254941/</description>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.50.mp3" length="242063" type="audio/mpeg"/>
+<guid isPermaLink="false">dna-ai-audio-5.50</guid>
+<pubDate>Mon, 16 Nov 2026 14:14:00 +0000</pubDate>
+<itunes:duration>40</itunes:duration>
+<itunes:season>5</itunes:season>
+<itunes:episode>57</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1599,10 +1636,10 @@ Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-i
 <description>What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.55.mp3" length="3027884" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.55</guid>
-<pubDate>Mon, 16 Nov 2026 14:18:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:15:00 +0000</pubDate>
 <itunes:duration>505</itunes:duration>
 <itunes:season>5</itunes:season>
-<itunes:episode>55</itunes:episode>
+<itunes:episode>58</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1610,45 +1647,8 @@ Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-i
 <description>The groups, the conferences and a way of reading a new paper in ten minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.56.mp3" length="3065602" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.56</guid>
-<pubDate>Mon, 16 Nov 2026 14:19:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:16:00 +0000</pubDate>
 <itunes:duration>511</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>56</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.57 Molecular convolutional neural networks with DNA regulatory circuits</title>
-<description>An earlier convolutional DNA network. Compare with item 5.13.
-Publisher page (DOI): https://doi.org/10.1038/s42256-022-00502-7</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.57.mp3" length="244947" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.57</guid>
-<pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
-<itunes:duration>41</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>57</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.58 Erik Winfree on DNA Computers and Robots</title>
-<description>Winfree, one of the field's leading figures, explains it to a physicist: entering the field after Adleman's 1994 paper, algorithmic self-assembly and why it runs close to the melting temperature for the lowest error rates, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once, which Qian's recharging work addresses. The best single listen for how the people who built this phase think about it.
-Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/372-erik-winfree-on-dna-computers-and-robots/id1406534739?i=1000798166647
-Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/26/372-erik-winfree-on-dna-robots-and-computers/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.58.mp3" length="288263" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.58</guid>
-<pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
-<itunes:duration>48</itunes:duration>
-<itunes:season>5</itunes:season>
-<itunes:episode>58</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>5.59 Department seminar: Lulu Qian</title>
-<description>Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.
-Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.59.mp3" length="287964" type="audio/mpeg"/>
-<guid isPermaLink="false">dna-ai-audio-5.59</guid>
-<pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
-<itunes:duration>48</itunes:duration>
 <itunes:season>5</itunes:season>
 <itunes:episode>59</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -1658,7 +1658,7 @@ Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <description>What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.1.mp3" length="3545375" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.1</guid>
-<pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:17:00 +0000</pubDate>
 <itunes:duration>591</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>1</itunes:episode>
@@ -1669,7 +1669,7 @@ Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <description>Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.2</guid>
-<pubDate>Mon, 16 Nov 2026 14:24:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:18:00 +0000</pubDate>
 <itunes:duration>610</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>2</itunes:episode>
@@ -1682,7 +1682,7 @@ PubMed record: https://pubmed.ncbi.nlm.nih.gov/40903603/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09384-2</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.3.mp3" length="237857" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.3</guid>
-<pubDate>Mon, 16 Nov 2026 14:25:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:19:00 +0000</pubDate>
 <itunes:duration>40</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>3</itunes:episode>
@@ -1693,7 +1693,7 @@ Publisher page (DOI): https://doi.org/10.1038/s41586-025-09384-2</description>
 <description>The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.4.mp3" length="2665832" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.4</guid>
-<pubDate>Mon, 16 Nov 2026 14:26:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:20:00 +0000</pubDate>
 <itunes:duration>444</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>4</itunes:episode>
@@ -1704,7 +1704,7 @@ Publisher page (DOI): https://doi.org/10.1038/s41586-025-09384-2</description>
 <description>Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.5.mp3" length="2993299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.5</guid>
-<pubDate>Mon, 16 Nov 2026 14:27:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
 <itunes:duration>499</itunes:duration>
 <itunes:season>6</itunes:season>
 <itunes:episode>5</itunes:episode>
@@ -1717,10 +1717,10 @@ Part 1 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-progra
 Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717567584</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.7.mp3" length="204492" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.7</guid>
-<pubDate>Mon, 16 Nov 2026 14:29:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
 <itunes:duration>34</itunes:duration>
 <itunes:season>6</itunes:season>
-<itunes:episode>7</itunes:episode>
+<itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
@@ -1728,10 +1728,10 @@ Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-progra
 <description>How to set numbers in advance that would tell you a direction is working or dead.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.8.mp3" length="3347268" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.8</guid>
-<pubDate>Mon, 16 Nov 2026 14:30:00 +0000</pubDate>
+<pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
 <itunes:duration>558</itunes:duration>
 <itunes:season>6</itunes:season>
-<itunes:episode>8</itunes:episode>
+<itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 </channel>
