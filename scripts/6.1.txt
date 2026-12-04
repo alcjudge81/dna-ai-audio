@@ -4,6 +4,8 @@ Before you design a reactor, you write down the throughput you need and the conv
 
 Quick recall. In the last lesson of phase five, I described three ways that people have computed on DNA that is sitting in storage. Can you name them?
 
+[think]
+
 Searching by similarity, where a probe finds the records most like a query. Running a program in parallel on every stored register at once. And designing networks of strands that are meant to cross-bind, which is what BINND made possible.
 
 Now, the demand side. From phase three, you know the shape of an AI workload. Four numbers describe it.
@@ -78,6 +80,14 @@ The next lesson takes those meeting points and turns them into seven concrete ar
 
 Three sentences. An AI workload is wide, deep, modest in precision and vast in operation count, and chemistry offers endless events at three to five bits, with few interacting species and slow steps. The dilution law says that adding species slows every reaction, so one species per weight cannot scale, while one molecule per record can. Throughput is not the bottleneck: organisation is, meaning addressing, precision, depth, and input and output.
 
-[B] Three questions. One: state the dilution law, and say what it does to a network with a million weights. Two: a tube can out-count a data centre in raw events, so what are the four things that stand between those events and useful arithmetic? Three: why does depth, and not throughput, rule out training by gradient descent in a tube?
+[B] Three questions. One: state the dilution law, and say what it does to a network with a million weights.
 
----
+[think]
+
+[B] Two: a tube can out-count a data centre in raw events, so what are the four things that stand between those events and useful arithmetic?
+
+[think]
+
+[B] Three: why does depth, and not throughput, rule out training by gradient descent in a tube?
+
+[think]

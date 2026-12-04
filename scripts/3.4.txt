@@ -4,6 +4,8 @@ BINND has four and a half million weights. When it gets an answer wrong, which o
 
 Quick recall. A layer has n inputs and m outputs. How many parameters does it have? And why must there be a nonlinearity between layers?
 
+[think]
+
 n times m weights, plus m biases. And without a nonlinearity, a stack of layers collapses into one linear map, however many layers you stack.
 
 Start with what we want. The network makes a prediction. A loss function turns the gap between prediction and truth into one number: how wrong was that. What we want is, for every weight, the answer to a what-if question. If I nudged this one weight up a hair, would the loss go up or down, and how steeply? That steepness is the gradient. Once you have it for every weight, you step each weight a little in its downhill direction, and the network is slightly less wrong. Repeat a million times.
@@ -56,6 +58,14 @@ One last practical thing, so the vocabulary is in your ear before the next lesso
 
 Three sentences. Training needs the sensitivity of the loss to every weight, and backpropagation delivers all of them in one backward sweep by passing blame from each layer to the one before. To do that, each layer must remember its input and send the error back through its own weights in reverse. That makes four demands, exact mirrored weights, stored activations, signed wide-ranging errors, and tiny faithful updates, which digital hardware meets easily and chemistry does not.
 
-[B] Questions. One: why is nudging each weight in turn hopeless, and what does backpropagation cost instead? Two: what two things must a layer have on hand to do its share of the backward pass? Three: recite the four demands, and say which you think is hardest in a test tube.
+[B] Questions. One: why is nudging each weight in turn hopeless, and what does backpropagation cost instead?
 
----
+[think]
+
+[B] Two: what two things must a layer have on hand to do its share of the backward pass?
+
+[think]
+
+[B] Three: recite the four demands, and say which you think is hardest in a test tube.
+
+[think]

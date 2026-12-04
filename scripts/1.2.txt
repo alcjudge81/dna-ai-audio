@@ -4,6 +4,8 @@ Type a number into a calculator. When you press the second digit, the first is s
 
 Quick recall. Last lesson ended with three questions. Here is the second: in one sentence, what does gain buy you?
 
+[think]
+
 Restoration. A gate with gain turns a sloppy input into a clean, full-strength output, so errors are wiped out at every step instead of piling up. Keep gain in mind, because memory is built from it.
 
 Engineers sort circuits into two kinds. In the first kind, the output depends only on the inputs at this moment. An adder is like that. Give it two numbers and the sum appears; take them away and the sum is gone. These are called combinational circuits. In the second kind, the output depends on what happened before. A counter. A calculator display. Every computer's memory. These are called sequential circuits, and they need something the first kind lacks: a state.
@@ -58,6 +60,14 @@ The second is sequence: the order of bases along a strand. Sequence does not dri
 
 Three sentences. Feedback with gain creates two stable states, and a bistable system is a memory, whether it is a pair of inverters or an ignited reactor. A clock is a global agreement about when values are valid, and it exists because signals arrive at different times and would otherwise race. A well-mixed tube has no clock, so molecular designs avoid feedback, separate timescales, step the tube from outside, cycle the temperature, or build an oscillator, and they keep state either in concentrations, which are easily disturbed, or in sequence, which lasts.
 
-[B] Questions. One: what does a latch need, besides feedback, to have two stable states, and what is the reactor version? Two: what goes wrong in a circuit that has no clock? Three: name three ways to give a tube of DNA a sense of time.
+[B] Questions. One: what does a latch need, besides feedback, to have two stable states, and what is the reactor version?
 
----
+[think]
+
+[B] Two: what goes wrong in a circuit that has no clock?
+
+[think]
+
+[B] Three: name three ways to give a tube of DNA a sense of time.
+
+[think]

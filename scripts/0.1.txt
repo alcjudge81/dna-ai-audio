@@ -22,11 +22,11 @@ Six. Estimate what an AI workload would demand of a molecular system, compare th
 
 [B] That is a lot of ground. What order does it come in?
 
-Seven phases, numbered from zero. Phase zero is this lesson and one short radio segment about your lab's work. Phase one is computing from the ground up: bits, gates, memory, what can be computed and what it costs, and error correction. Phase two is analog against digital, and the physics of computation: noise, precision, energy. Phase three is how AI models are built, trained and run. Phase four is building models like BINND, with Claude as your pair of hands. Phase five is the field of molecular computing itself, from Adleman's first experiment in nineteen ninety-four to papers published this autumn. Phase six pulls it together: what AI in DNA would really take, and where the open problems are.
+Seven phases, numbered from zero. Phase zero is this lesson and one short radio segment about your lab's work. Phase one is computing from the ground up: bits, gates, memory, what can be computed and what it costs, and error correction. Phase two is analog against digital, and the physics of computation: noise, precision, energy. Phase three is how AI models are built, trained and run. Phase four is building models like BINND, with Claude as your pair of hands. Phase five is the field of molecular computing itself, from Adleman's first experiment in nineteen ninety-four to papers published in the autumn of twenty twenty-six. Phase six pulls it together: what AI in DNA would really take, and where the open problems are.
 
 Now, how the course works. There are four kinds of item.
 
-First, lessons like this one, written for you. Each one opens with a quick recall question about the lesson before, because pulling an idea back out of memory is what makes it stick. Each one ends with two or three questions and no answers. The answers arrive at the start of the next lesson. You will also hear a second voice from time to time.
+First, lessons like this one, written for you. Each one opens with a quick recall question about the lesson before, because pulling an idea back out of memory is what makes it stick. Each one ends with two or three more questions. After every question there are about seven seconds of silence. That silence is yours: answer out loud, in the car or at the sink, before the voice comes back. If your podcast app trims silences, switch that off for this show, or the pauses will vanish. One of the closing questions is answered at the start of the next lesson, and all the rest in a short review that ends each phase. You will also hear a second voice from time to time.
 
 [B] That would be me. I ask what a sharp chemical engineer would ask, and I read the questions at the end.
 

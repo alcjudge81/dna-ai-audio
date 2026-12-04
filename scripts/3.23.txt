@@ -4,6 +4,8 @@ Every learning method so far has needed a labelled answer for each example. But 
 
 Quick recall. Why is learning one denoising step easier than generating in a single jump?
 
+[think]
+
 Because each step is a small, local correction, so the network never has to produce the whole structure at once, and the training data for that one step make themselves by adding noise to real examples.
 
 Start with reinforcement learning, in four words: policy, reward, exploration, credit.
@@ -54,6 +56,14 @@ Reinforcement learning, for its part, has a quieter place here. Its natural use 
 
 Three sentences. Reinforcement learning learns a policy from delayed rewards, and spends most of its machinery on exploration and on deciding which actions earned the reward. Population methods, genetic algorithms and evolution strategies, need only forward evaluations, so they clear all four of backpropagation's demands, at the price of many evaluations and a poor estimate when there are many parameters. Chemistry already runs that loop as directed evolution and SELEX, with rounds counted in tens, and what nobody has yet done is use selection to optimise a computation rather than a molecule's own function.
 
-[B] Questions. One: what does exploration buy, and what does it cost? Two: why do population methods clear all four demands of backpropagation, and what do they pay instead? Three: in SELEX, what plays the part of the population, the evaluation, and the copying of winners?
+[B] Questions. One: what does exploration buy, and what does it cost?
 
----
+[think]
+
+[B] Two: why do population methods clear all four demands of backpropagation, and what do they pay instead?
+
+[think]
+
+[B] Three: in SELEX, what plays the part of the population, the evaluation, and the copying of winners?
+
+[think]

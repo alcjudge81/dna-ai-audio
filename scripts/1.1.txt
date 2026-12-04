@@ -4,6 +4,8 @@ A light switch. A telephone relay. A valve in a water pipe. A row of dominoes. E
 
 Quick recall first. In the map, I gave you three questions to ask of any computer. Can you name them?
 
+[think]
+
 They were: what carries the signal, how is the signal kept clean, and what limits the machine's size. This lesson is about the first two.
 
 Start with the smallest unit. A bit is usually introduced as a zero or a one. That is the wrong place to begin, because it sounds like arithmetic. A bit is a physical distinction that a system can make reliably. A wire is at high voltage or low voltage. A valve is open or shut. A tank is full or empty. What matters is not the two labels. What matters is that there are two regions, well separated, with a forbidden zone between them, so that a small disturbance never carries you from one to the other.
@@ -52,6 +54,14 @@ So, the verdict. DNA can pass all five tests, which is why digital circuits in a
 
 Let me pull it together in three sentences. A bit is a reliable physical distinction, and one kind of gate, copied enough times, can compute anything. To build with a device, it must be nonlinear, restore its signal, drive several successors, speak the same language in and out, and keep to itself. DNA gates can do all five, and the one they do worst, isolation, is where much of the field's effort goes.
 
-[B] Three questions to take with you. First: why can no linear device, however precise, serve as a logic gate? Second: in one sentence, what does gain buy you? Third: of the five tests, which does a DNA gate pass least well, and what are the two names for its failures?
+[B] Three questions to take with you. First: why can no linear device, however precise, serve as a logic gate?
 
----
+[think]
+
+[B] Second: in one sentence, what does gain buy you?
+
+[think]
+
+[B] Third: of the five tests, which does a DNA gate pass least well, and what are the two names for its failures?
+
+[think]

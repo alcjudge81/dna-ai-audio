@@ -4,6 +4,8 @@ Two years into a project, you have spent a great deal of effort and the result i
 
 Quick recall. Which three problems does most of the field wait on, and why those?
 
+[think]
+
 Predicting cross-binding at scale, circuits that can be run again and again, and error-driven learning in chemistry. Nothing large can be built without predictable binding, nothing iterative without reuse, and nothing can be called training without learning from error.
 
 Start with why advance numbers are necessary, because the reasons are about people and not about chemistry.
@@ -68,6 +70,14 @@ And they are confused with judgments about the researcher. A kill criterion is a
 
 Three sentences. Advance numbers are needed because the value you place on weak evidence rises once you have paid for it, because an unwritten target drifts to whatever you achieved, and because ambiguity is the most expensive state a project can occupy. Write four things: a milestone with a number, a method and a date; a kill criterion stated as a ceiling on the mechanism; a measurement built first and good enough to tell success from failure; and a leading indicator that moves early. Keep criteria strict enough to matter, on the quantity that decides the question, visible and dated so they cannot move quietly, and phrased so that a negative result is a finding about the mechanism rather than a verdict on you.
 
-[B] Questions. One: why must a kill criterion be written before the work starts? Two: what is the difference between a milestone and a leading indicator? Three: for error-driven learning in chemistry, what single measurement would distinguish it from the additive kind?
+[B] Questions. One: why must a kill criterion be written before the work starts?
 
----
+[think]
+
+[B] Two: what is the difference between a milestone and a leading indicator?
+
+[think]
+
+[B] Three: for error-driven learning in chemistry, what single measurement would distinguish it from the additive kind?
+
+[think]

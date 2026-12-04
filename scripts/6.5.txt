@@ -6,6 +6,8 @@ This is the last lesson of the core path. It gives you a list of ten open proble
 
 Quick recall. When one cycle of your computer takes minutes, what are the three design rules?
 
+[think]
+
 Few, fat steps: do as much as possible in each cycle. Read rarely. And keep the state in the molecules between cycles, instead of pulling it out and putting it back.
 
 Ten problems. I will give them in three groups, so they are easier to hold.
@@ -78,6 +80,14 @@ That is the end of the core path. The desk capstone asks you to put it to use: t
 
 Three sentences. The open problems fall into parts that work, learning, and whole systems, and the ones most things wait on are predictable binding, reuse, and error-driven learning. Choose by importance, by whether a first experiment would teach you something either way, and by your own edge, which is rates, transport, scale-up, control and cost. Then build the measurement first, keep experiment, simulation and model together, move a number, and set your kill criteria in advance.
 
-[B] Your last three questions. One: which three problems does most of the field wait on, and why those? Two: name four things a chemical engineer brings that this field is short of. Three: what would have to be true, by when, for you to drop the direction you are most excited about today?
+[B] Your last three questions. One: which three problems does most of the field wait on, and why those?
 
----
+[think]
+
+[B] Two: name four things a chemical engineer brings that this field is short of.
+
+[think]
+
+[B] Three: what would have to be true, by when, for you to drop the direction you are most excited about today?
+
+[think]

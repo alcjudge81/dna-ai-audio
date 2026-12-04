@@ -4,6 +4,8 @@ You can copy a program from one laptop to another, and it will run identically. 
 
 Quick recall. In a grid of adjustable resistors, which law does the multiplying, and which does the adding?
 
+[think]
+
 Ohm's law multiplies. Kirchhoff's law adds.
 
 Here is Hinton's argument, in four steps.
@@ -52,6 +54,14 @@ Evolution uses both, by the way. A genome is the immortal part. The state of a c
 
 Three sentences. Digital computing is immortal because software is separate from hardware, and it pays for that with precision and power. Mortal computation gives up copying to gain efficiency, and it needs learning methods that work without an exact model of the device, such as physics-aware training with the real system in the loop. A DNA computer is both at once: its sequences can be copied exactly, its concentrations cannot, and choosing which knowledge lives where is a design decision.
 
-[B] Questions. One: what do we pay for the ability to copy a program between machines? Two: in physics-aware training, what does the real system do, and what does the software model do? Three: a DNA computer holds knowledge in two forms. Which can be copied exactly, and which cannot?
+[B] Questions. One: what do we pay for the ability to copy a program between machines?
 
----
+[think]
+
+[B] Two: in physics-aware training, what does the real system do, and what does the software model do?
+
+[think]
+
+[B] Three: a DNA computer holds knowledge in two forms. Which can be copied exactly, and which cannot?
+
+[think]

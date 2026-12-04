@@ -4,6 +4,8 @@ In nineteen fifty-six, John von Neumann asked a question that every builder of m
 
 Quick recall. How many bits does a concentration known to plus or minus five percent carry, and why?
 
+[think]
+
 A little over three. Steps ten percent wide divide the full range into about ten distinguishable levels, and the logarithm to base two of ten is about three point three.
 
 Start with von Neumann's setting. Imagine gates that each give the wrong output some small fraction of the time, at random. Chain a thousand of them and, left alone, an error somewhere is almost certain, and it travels on through everything downstream.
@@ -52,6 +54,14 @@ Here is the arithmetic to carry away. Every layer of a circuit without restorati
 
 Three sentences. Von Neumann showed that unreliable parts can compute reliably for as long as you like, if the error per gate is below a threshold and majority votes keep restoring the signal. Biology does it by kinetic proofreading, spending energy on an irreversible delay so that wrong partners get two chances to leave, which trades energy and speed for accuracy. DNA circuits suffer leak, crosstalk, faulty strands and pipetting error, their remedies are the same ideas in base pairs, and the error each layer adds sets how deep a circuit can go before it must be restored.
 
-[B] Questions. One: what is a restoring organ, and what does the threshold result promise? Two: what does kinetic proofreading spend, and what does it buy? Three: name two kinds of error in DNA circuits, and a remedy for each.
+[B] Questions. One: what is a restoring organ, and what does the threshold result promise?
 
----
+[think]
+
+[B] Two: what does kinetic proofreading spend, and what does it buy?
+
+[think]
+
+[B] Three: name two kinds of error in DNA circuits, and a remedy for each.
+
+[think]

@@ -4,6 +4,8 @@ Every circuit so far has been a sequence of reactions, driven forwards, racing a
 
 Quick recall. Why does tethering gates to a surface allow sequences to be reused?
 
+[think]
+
 Because a tethered gate only meets its neighbours. Two gates in different places can carry the same sequence without interfering, since they never meet, so the same sequences can be used again elsewhere on the structure.
 
 Start with tile assembly. A tile is a rigid piece of DNA with four edges, each carrying a short single-stranded sticky end, and tiles stick together when their sticky ends match. Now add one condition: a tile attaches firmly only where it can bind to two neighbours at once, and falls off again if it has only one. That single rule turns growth into computation.
@@ -24,7 +26,7 @@ In twenty twenty-four, Evans, O'Brien, Winfree and Murugan used that sensitivity
 
 There is no circuit anywhere in that. No gate, no cascade, no threshold complex. The competition between nucleation pathways does the work that a neural network's weighted sums and thresholds would do. The cost is time: the experiment is an anneal of about a hundred and fifty hours.
 
-Now the third form, and the newest. In September of this year, Stérin, Eshra, Evans, Adio and Woods published what they call a thermodynamically favoured molecular computer. Here the idea is pushed all the way. Instead of driving a system away from equilibrium and guarding it against leak, they arrange the design so that the correct answer is the equilibrium state. The computation is the relaxation.
+Now the third form, and the newest. In September twenty twenty-six, Stérin, Eshra, Evans, Adio and Woods published what they call a thermodynamically favoured molecular computer. Here the idea is pushed all the way. Instead of driving a system away from equilibrium and guarding it against leak, they arrange the design so that the correct answer is the equilibrium state. The computation is the relaxation.
 
 Their system is scaffolded, so the pieces have places to sit rather than floating freely, and it ran ten different programs, including the addition of two twenty-five-bit numbers. It can be reused dozens of times. Small instances finish in under a minute, which for this field is startling. And it needs no error correction, because the answer is where the system wants to be anyway.
 
@@ -44,6 +46,14 @@ And there is a practical reason to care, beyond the elegance. This family turns 
 
 Three sentences. Tile assembly computes as it grows, because a tile placed between two neighbours is a lookup-table rule, and the two-neighbour condition corrects most errors thermodynamically; one reprogrammable tile set ran many six-bit algorithms in twenty nineteen. Nucleation can classify without any circuit: in twenty twenty-four, nine hundred and seventeen tiles that can assemble three ways recognised eighteen thirty-by-thirty images from the concentrations alone, over a hundred-and-fifty-hour anneal, and in twenty twenty-six a scaffolded equilibrium computer ran ten programs, including twenty-five-bit addition, reusable dozens of times and needing no error correction. All of these, and a Hopfield network, are the same architecture: the program is an energy landscape and the answer is where the system settles.
 
-[B] Questions. One: why does the two-neighbour rule give tile assembly its own error correction? Two: in the nucleation classifier, what is the input and what is the output? Three: what do the nucleation classifier, the equilibrium computer and a Hopfield network have in common?
+[B] Questions. One: why does the two-neighbour rule give tile assembly its own error correction?
 
----
+[think]
+
+[B] Two: in the nucleation classifier, what is the input and what is the output?
+
+[think]
+
+[B] Three: what do the nucleation classifier, the equilibrium computer and a Hopfield network have in common?
+
+[think]

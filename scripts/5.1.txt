@@ -4,6 +4,8 @@ Thirty years separate Adleman's tube of DNA from circuits that learn from exampl
 
 Quick recall. What does the shuffled-labels test detect, and why is it so valuable?
 
+[think]
+
 Shuffle the training labels and retrain, and the model should be unable to do better than guessing. If it still scores well, something in the inputs is carrying the answer, so you have found leakage before it found you.
 
 The story has a prologue. In nineteen eighty-two, Seeman proposed using DNA not as a carrier of genetic information but as a building material: branched junctions, assembled into lattices. That is the founding idea of the whole field. DNA's attraction is that its binding rules are simple, predictable and programmable, which no other material offers.
@@ -30,7 +32,7 @@ Now the neural thread, the fourth, which is the newest and the thinnest.
 
 Twenty eighteen: Cherry and Qian's winner-take-all network, which recognised patterns from handwritten digits, up to nine classes, and is the subject of lesson five point eight. Twenty twenty-two: Okumura and colleagues built neural networks with enzymes rather than displacement alone, which bought a sharp nonlinearity and more than one layer. Twenty twenty-four: Evans, O'Brien, Winfree and Murugan showed pattern recognition with no circuit at all, in the nucleation kinetics of self-assembly. And twenty twenty-five brought three things at once, which lesson five point ten takes apart: learning from examples in the tube, recharging circuits with heat, and a design aimed squarely at analog accuracy.
 
-Twenty twenty-six, this year, has brought two more. A thermodynamically favoured molecular computer, which computes by relaxing to equilibrium rather than being driven away from it. And BINND, which predicts binding from measured data and designs networks of strands with it.
+Twenty twenty-six brought two more. A thermodynamically favoured molecular computer, which computes by relaxing to equilibrium rather than being driven away from it. And BINND, which predicts binding from measured data and designs networks of strands with it.
 
 [B] And the schools? Who thinks what?
 
@@ -52,6 +54,14 @@ Set that against a chip with billions of transistors switching in picoseconds, a
 
 Three sentences. The field began with Seeman's structural idea and Adleman's search experiment, then moved through self-assembly and origami, into circuits built on strand displacement with the theory and the seesaw gates of two thousand and nine to twenty eleven, and then into the engineering of compilers, leakless design and oscillators. A separate storage thread went from the first megabyte demonstrations through coding and random access to computing on stored data, and a thin neural thread runs from the two thousand and eleven four-neuron network to the learning, reuse and accuracy results of twenty twenty-five. The scoreboard is a few hundred species, hours per run, reuse in the tens of cycles, three to five bits, and learning only just begun.
 
-[B] Questions. One: why did the search era end? Two: name the four threads of this history, and one landmark in each. Three: on the scoreboard, which row do you think most limits what can be built today, and why?
+[B] Questions. One: why did the search era end?
 
----
+[think]
+
+[B] Two: name the four threads of this history, and one landmark in each.
+
+[think]
+
+[B] Three: on the scoreboard, which row do you think most limits what can be built today, and why?
+
+[think]

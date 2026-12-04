@@ -6,6 +6,8 @@ There is, and it is astonishingly small. And the machine that comes closest to i
 
 Quick recall. Last lesson was about mortal computation. A DNA computer holds knowledge in two forms. Which form can be copied exactly, and which cannot?
 
+[think]
+
 Sequence can be copied exactly: that is what a polymerase does. Concentrations cannot. The pattern of how much of each strand is in your tube dies with the tube.
 
 Now, the price of a bit. In nineteen sixty-one, Rolf Landauer at IBM asked what part of computing truly requires energy. His answer: erasing. When you wipe a bit, you take something that could have been in either of two states and force it into one. You have squeezed out a little disorder, and the second law says that disorder has to go somewhere. It goes out as heat. The minimum is k T times the natural log of two, where k T is the thermal energy you know from every Arrhenius plot. At room temperature that is about three times ten to the minus twenty-one joules. Three zeptojoules, to erase one bit.
@@ -56,10 +58,18 @@ Two recent results show how alive these questions are.
 
 In twenty twenty-five, Tianqi Song and Lulu Qian at Caltech showed that plain heat can serve as a universal power supply. Warm a spent circuit and cool it again, and the molecules fold back into their strained, loaded states. They recharged circuits of more than two hundred different molecular species within minutes, and ran at least sixteen rounds of computation, with fresh inputs each time. Heat in, computation out, and reset.
 
-And in September of this year, a team at Maynooth University in Ireland, led by Damien Woods, published what they call a thermodynamically favoured molecular computer. It goes the opposite way. Instead of holding the system far from equilibrium and guarding it against errors, they arrange things so that the correct answer is the equilibrium state. The computation is the relaxation. They ran ten programs, including the addition of two twenty-five-bit numbers. It can be reused dozens of times, small instances finish in under a minute, and it needs no error correction, because the answer is where the system wants to be anyway. That is Bennett's idea, built.
+And in September twenty twenty-six, a team at Maynooth University in Ireland, led by Damien Woods, published what they call a thermodynamically favoured molecular computer. It goes the opposite way. Instead of holding the system far from equilibrium and guarding it against errors, they arrange things so that the correct answer is the equilibrium state. The computation is the relaxation. They ran ten programs, including the addition of two twenty-five-bit numbers. It can be reused dozens of times, small instances finish in under a minute, and it needs no error correction, because the answer is where the system wants to be anyway. That is Bennett's idea, built.
 
 So, three sentences. Physics sets a floor of about one k T per erased bit, and nucleic acid machinery works within a factor of tens of it. A bulk DNA gate throws that advantage away by using a million million molecules to carry one bit, so it costs more than silicon, not less. The advantage becomes real when volumes are tiny, or when every molecule does different work, which points toward search across stored data and away from copying silicon's logic gates.
 
-[B] Questions for the road. One: why does erasing a bit cost energy, when computing with it need not? Two: a strand displacement step costs about twenty k T and a graphics processor operation costs hundreds of millions. Why is a test tube gate still the more expensive of the two? Three: name the two ways to make DNA's energy advantage real.
+[B] Questions for the road. One: why does erasing a bit cost energy, when computing with it need not?
 
----
+[think]
+
+[B] Two: a strand displacement step costs about twenty k T and a graphics processor operation costs hundreds of millions. Why is a test tube gate still the more expensive of the two?
+
+[think]
+
+[B] Three: name the two ways to make DNA's energy advantage real.
+
+[think]

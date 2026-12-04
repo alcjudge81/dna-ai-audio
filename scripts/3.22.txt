@@ -4,6 +4,8 @@ So far every model in this phase has taken an input and produced a judgment: wil
 
 Quick recall. Which of backpropagation's four demands does feedback alignment remove?
 
+[think]
+
 The first one: that the backward path must know the forward weights exactly. Feedback alignment sends the error back through fixed, random connections instead, and the forward weights adapt to make use of them.
 
 Start with the simplest generative design, the autoencoder. It is two networks joined back to back. The encoder takes an input and squeezes it down to a short list of numbers, called the latent code. The decoder takes that code and tries to rebuild the original input. The loss is how badly the rebuild differs from what went in, and nothing else. No labels are needed.
@@ -60,6 +62,14 @@ The second span is a conceptual one, and it is worth holding loosely. Diffusion 
 
 Three sentences. An autoencoder learns to compress and rebuild, and its variational version keeps the code space tidy so that new codes decode to plausible outputs, at the usual cost in sharpness. Diffusion learns one small denoising step and runs it many times from pure noise, and autoregressive models build a sequence one position at a time and give explicit probabilities. In sequence design these are used to sample and screen, to generate under a condition, or to search a smooth latent space, and the pitfalls are memorised training data, the wrong measure, judging proposals with the predictor that chose them, collapsed diversity, and no experiment.
 
-[B] Questions. One: what does the variational autoencoder add to a plain autoencoder, and why? Two: why is learning one denoising step easier than generating in a single jump? Three: name two ways a generative model for sequences can look good and be useless.
+[B] Questions. One: what does the variational autoencoder add to a plain autoencoder, and why?
 
----
+[think]
+
+[B] Two: why is learning one denoising step easier than generating in a single jump?
+
+[think]
+
+[B] Three: name two ways a generative model for sequences can look good and be useless.
+
+[think]

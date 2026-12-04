@@ -4,6 +4,8 @@ A predictor that only grades candidates is a referee. The moment you let an opti
 
 Quick recall. Which three judgments do not delegate, and why is the split one of them?
 
+[think]
+
 The split, what counts as generalisation, and when to stop. The split is yours because deciding what would be a fair test of the thing you actually want to know is a judgment about your domain, not a software decision.
 
 Start with the simplest way to design: screening. Generate a large set of candidates, by random sampling or by rule, score every one with your model, and order the best few. It is crude, it is embarrassingly parallel, and it is often the right thing to do. It never asks the model about regions of sequence space you did not propose, which turns out to be a safety feature.
@@ -52,6 +54,14 @@ And notice the general shape, because it is the setting for the rest of the cour
 
 Three sentences. A predictor becomes a designer when an optimiser searches against it, by screening, by population search, or by gradient ascent on a relaxed, continuous version of the sequence that is snapped back at the end. The harder you optimise, the more likely you are standing on an artefact of the model rather than a real peak, so use an ensemble and watch for disagreement, constrain novelty, check with something the optimiser never saw, and validate at the bench. Choosing what to measure next is a separate question from choosing what is best, answered by balancing predicted quality against uncertainty, keeping each batch diverse, and designing against the cycle time of the slowest step.
 
-[B] Questions. One: why does hard optimisation against a model tend to find its blind spots? Two: what does disagreement across an ensemble tell you? Three: why is the best predicted candidate often not the most informative experiment?
+[B] Questions. One: why does hard optimisation against a model tend to find its blind spots?
 
----
+[think]
+
+[B] Two: what does disagreement across an ensemble tell you?
+
+[think]
+
+[B] Three: why is the best predicted candidate often not the most informative experiment?
+
+[think]

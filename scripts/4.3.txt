@@ -4,6 +4,8 @@ A modelling project does not usually fail with an error message. It fails by pro
 
 Quick recall. Under a random split, what has the model already seen in the test set, and what did the harder test show?
 
+[think]
+
 It has seen the same bait strands, because every bait appears in millions of pairs, so a random split puts the same baits in training and in test. The harder test, training on only a few baits, scored far worse: around zero point five five with very few, rising to about zero point eight with eleven.
 
 The workflow has thirteen steps. They are in order for a reason, and the order is the useful part.
@@ -66,6 +68,14 @@ And here is the DNA bridge, which is really a bench bridge. Every one of these t
 
 Three sentences. Work in order: name the decision, fix the metric, get baselines, look at the data, design the split, build the smallest end-to-end version, overfit one batch, then scale, regularise, tune, test once, ablate and analyse. Ten failures produce a good-looking number from a broken model, and each has a cheap check, of which overfitting one batch and recording batch and date as columns are the two that catch the most. In a field full of near-duplicate sequences and batched measurements, leakage and confounding are the default, so the split and the design are where the honesty of the whole project lives.
 
-[B] Questions. One: why overfit one batch on purpose, and what does it rule out? Two: what is wrong with reporting the best test score out of twenty configurations? Three: how would you check whether the experimental batch is confounded with the label?
+[B] Questions. One: why overfit one batch on purpose, and what does it rule out?
 
----
+[think]
+
+[B] Two: what is wrong with reporting the best test score out of twenty configurations?
+
+[think]
+
+[B] Three: how would you check whether the experimental batch is confounded with the label?
+
+[think]

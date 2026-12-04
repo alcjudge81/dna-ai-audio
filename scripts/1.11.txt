@@ -4,6 +4,8 @@ Your lab notebook has a thousand pages, and you want the page where you tried a 
 
 Quick recall. What does kinetic proofreading spend, and what does it buy?
 
+[think]
+
 It spends energy, and time, on an irreversible delay. It buys accuracy: a wrong partner has to survive two chances to leave, so in the ideal case the error rate is squared.
 
 Start with the plainest way to find something: look at every item until you hit it. That is linear search, and its cost grows in proportion to the number of items. A million items, up to a million looks.
@@ -42,6 +44,14 @@ Two catches, and they are exactly what your lab measures. The first is time. A c
 
 Three sentences. Sorting makes search logarithmic, hashing makes it a single look by computing the address from the content, and content-addressable memory compares a query against everything at once. Finding the most similar item is hard in many dimensions, so practical systems use approximate methods like locality-sensitive hashing, which is how vector databases and retrieval work. Hybridisation is a physical lookup by content across ten to the fifteenth molecules at once, and its price is reaction time and specificity, which is what a predictor like BINND is built to predict.
 
-[B] Questions. One: why does a hash table not slow down as it grows? Two: why is nearest-neighbour search hard in many dimensions, and what is the way out? Three: in the twenty twenty-one similarity search, what played the part of the hash function, and what did the comparing?
+[B] Questions. One: why does a hash table not slow down as it grows?
 
----
+[think]
+
+[B] Two: why is nearest-neighbour search hard in many dimensions, and what is the way out?
+
+[think]
+
+[B] Three: in the twenty twenty-one similarity search, what played the part of the hash function, and what did the comparing?
+
+[think]

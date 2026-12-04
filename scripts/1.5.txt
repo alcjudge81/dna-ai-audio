@@ -4,6 +4,8 @@ In nineteen ninety-four, Leonard Adleman solved a mathematical puzzle in a test 
 
 Quick recall. What is the von Neumann bottleneck?
 
+[think]
+
 Moving data between memory and processor costs more time and energy than the arithmetic itself.
 
 First idea: what can be computed. Start with a word. An algorithm is a finite recipe: a list of simple steps that a clerk with no imagination could follow, and that always finishes with an answer.
@@ -56,6 +58,14 @@ So carry this forward. For a substrate where each step takes minutes, sequential
 
 Three sentences. Every universal computer can imitate every other, so a new substrate changes only speed, cost, density and energy, never what is computable. Parallelism multiplies your power by a fixed factor, which cannot beat exponential growth, and that is why Adleman's method stopped at small puzzles. Parallelism pays when a computation is wide and shallow, as a matrix times a vector is, so for slow molecules the thing to watch is depth.
 
-[B] Questions. One: what does universality rule out for any new kind of computer? Two: why could Adleman's method not scale, even though a tube holds so many molecules? Three: a matrix a thousand by a thousand multiplies a vector. How wide is that computation, and roughly how deep?
+[B] Questions. One: what does universality rule out for any new kind of computer?
 
----
+[think]
+
+[B] Two: why could Adleman's method not scale, even though a tube holds so many molecules?
+
+[think]
+
+[B] Three: a matrix a thousand by a thousand multiplies a vector. How wide is that computation, and roughly how deep?
+
+[think]

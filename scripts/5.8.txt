@@ -4,6 +4,8 @@ In twenty eighteen, a test tube at Caltech looked at a handwritten digit and sai
 
 Quick recall. In a seesaw gate, which two operations, one after the other, give you signal restoration?
 
+[think]
+
 A threshold, which soaks up input until it is exhausted, followed by catalytic amplification, which turns whatever is left into a full-strength output.
 
 You know from phase three what a neuron has to do. Take several inputs. Multiply each by its own weight. Add the results. Then apply a nonlinearity. Let us build each of those four from strands.
@@ -58,6 +60,14 @@ So why does it matter? Because it settled an argument. It showed that a tube of 
 
 Three sentences. A DNA neuron stores each weight as the concentration of a weight molecule, gets the sum for free because identical strands pool, and uses threshold and amplification as its nonlinearity. The twenty eighteen winner-take-all network replaced per-neuron thresholds with pairwise annihilation and reached nine classes of hundred-bit patterns. In machine-learning terms it is a single-layer, nearest-template classifier whose weights were computed in software.
 
-[B] Your questions. One: in a DNA neuron, what physical quantity is the weight, and why is the sum free? Two: what did winner-take-all remove from the design, and what reaction replaced it? Three: for the twenty eighteen network, answer the four descriptive questions: how many layers, where the weights live, who computed them, and how long an answer takes.
+[B] Your questions. One: in a DNA neuron, what physical quantity is the weight, and why is the sum free?
 
----
+[think]
+
+[B] Two: what did winner-take-all remove from the design, and what reaction replaced it?
+
+[think]
+
+[B] Three: for the twenty eighteen network, answer the four descriptive questions: how many layers, where the weights live, who computed them, and how long an answer takes.
+
+[think]

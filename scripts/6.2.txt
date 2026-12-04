@@ -6,6 +6,8 @@ You cannot answer that until you can see all the options side by side. So this l
 
 Quick recall. What is the dilution law? And if throughput is not the bottleneck for molecular computing, what is?
 
+[think]
+
 The dilution law: total concentration is capped, so each species you add leaves less for the others, and every reaction slows. And the bottleneck is organisation: addressing, precision, depth, and getting data in and out.
 
 Route one: train in software, run in chemistry. You train a small network on an ordinary computer, then translate its weights into concentrations and build it. Almost every DNA neural network before twenty twenty-five was made this way. Four neurons in twenty eleven. Nine classes of hundred-bit patterns in twenty eighteen. Enzymatic networks in twenty twenty-two. Classifiers that read gene expression for diagnosis. What holds it back is the gap between the model and the tube. Your simulation says one thing, and leak, crosstalk and uncertain rate constants say another. And every design is a one-off. The tenfold levers are better predictors of what strands really do to each other, which is what BINND is, better compilers, and designs whose answers do not depend on reaction rates at all, like the rate-independent networks of Vasić and Soloveichik. This route is the workhorse. It is also where a molecular computer has its clearest practical use: making a decision inside a sample, where no chip can go.
@@ -38,6 +40,14 @@ Here is a judgment, and treat it as one. For usefulness soon: route four, on top
 
 Three sentences. Three routes make chemistry imitate a neural network: train in software, train with the tube in the loop, or learn in the chemistry. Three start from what molecules do well: retrieval from storage, selection across huge populations, and settling to equilibrium. Under all of them lies space, which is what loosens the limits on wiring and speed.
 
-[B] Questions. One: name the seven routes. Two: for route four, say which step is the molecular step, and why it is a bottleneck in the electronic version. Three: what are the two open questions behind the idea of very wide, very shallow molecular networks?
+[B] Questions. One: name the seven routes.
 
----
+[think]
+
+[B] Two: for route four, say which step is the molecular step, and why it is a bottleneck in the electronic version.
+
+[think]
+
+[B] Three: what are the two open questions behind the idea of very wide, very shallow molecular networks?
+
+[think]

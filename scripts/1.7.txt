@@ -4,6 +4,8 @@ A modern processor contains tens of billions of transistors. Nobody alive could 
 
 Quick recall. What does universality rule out for any new kind of computer?
 
+[think]
+
 It rules out computing anything that existing computers cannot. A new substrate changes only how fast, how cheap, how dense, and how much energy. Hold on to that, because it is why this lesson's trick works. If the substrate does not change what can be computed, you are free to hide it.
 
 The trick is layering. Here is the stack in a computer, from the bottom up. Transistors: switches made of silicon. Gates: a few transistors wired so that the group behaves as an AND gate, an OR gate, or an inverter. Blocks: gates wired into adders, registers and memories. The processor: blocks wired into the fetch, decode and execute machine from lesson one point four. The operating system: programs that share the processor, memory and storage among everything else. And programming languages, in which people write what they want done.
@@ -44,6 +46,14 @@ The upshot is that the molecular abstraction leaks. A circuit that is correct at
 
 Three sentences. Digital engineering scales because each layer offers a contract and hides the layer below, and the contracts hold because gates restore their signals and share standard interfaces. Design automation then turns a description of behaviour into a checked chip, with design rules carrying the physics of manufacturing. Molecular programming has the layers and several of the compilers, but lacks a characterised parts library, a design-rule checker for sequence space, and cheap pure strands, so its abstraction still leaks.
 
-[B] Questions. One: what two properties of digital electronics let each layer hide the one below? Two: what would a design-rule checker for DNA have to tell you, and why is it hard? Three: name one layer or tool that molecular programming has, and one thing it lacks.
+[B] Questions. One: what two properties of digital electronics let each layer hide the one below?
 
----
+[think]
+
+[B] Two: what would a design-rule checker for DNA have to tell you, and why is it hard?
+
+[think]
+
+[B] Three: name one layer or tool that molecular programming has, and one thing it lacks.
+
+[think]

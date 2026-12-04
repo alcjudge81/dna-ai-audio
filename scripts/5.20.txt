@@ -4,6 +4,8 @@ Every computer you have ever used keeps its data in one place and does its think
 
 Quick recall. What do the nucleation classifier, the equilibrium computer and a Hopfield network have in common?
 
+[think]
+
 In all three, the program is an energy landscape, and the answer is the state the system settles into.
 
 Let us start with storage as plain storage, because you need the pipeline in your head. It has seven steps.
@@ -52,6 +54,14 @@ DNA storage is a memory in which that operation is built into the physics. Every
 
 Three sentences. DNA is the densest and most durable memory tier, and the slowest, with writing as its bottleneck. The NC State engine showed store, non-destructive read, erase, rewrite and compute in a single material. Computing on stored data has taken three forms: similarity search with learned encodings, parallel programs on small registers, and designed cross-binding networks, and in two of those three, machine learning is the tool that designs the molecules.
 
-[B] Questions. One: name the seven steps of the storage pipeline. Two: how does reading by transcription differ from reading by amplification, and why does it matter? Three: in the similarity search work, what exactly did the neural network do, and what did the chemistry do?
+[B] Questions. One: name the seven steps of the storage pipeline.
 
----
+[think]
+
+[B] Two: how does reading by transcription differ from reading by amplification, and why does it matter?
+
+[think]
+
+[B] Three: in the similarity search work, what exactly did the neural network do, and what did the chemistry do?
+
+[think]

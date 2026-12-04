@@ -4,6 +4,8 @@ Take this sentence: the strand that the polymerase copied last week, which had b
 
 Quick recall. Why did BINND interleave its two strands, and what does a small filter see as a result?
 
+[think]
+
 So that each base sits right beside its would-be partner. A small filter then sees a candidate base pair together with its neighbouring pairs, which is where the stacking energy of a duplex lives.
 
 The first way is to read the sequence one token at a time and keep a running summary. A recurrent network holds a list of numbers called the hidden state. At each step it takes the next token and the old state, mixes them through a small network, and produces a new state. The same small network, with the same weights, is used at every step: weight sharing along time, the way a convolution shares weights along a sequence. When the reading is done, the hidden state is a summary of everything read.
@@ -48,6 +50,14 @@ In fact, hybridisation is softer than it first looks. Partial matches bind partl
 
 Three sentences. A recurrent network reads one token at a time into a hidden state, like a stirred tank, so it forgets old inputs and cannot use parallel hardware across the sequence, and gated memory helps only the first problem. Attention lets every position compare its query with every other position's key and take a weighted mix of their values, a soft and differentiable lookup by content, and a transformer block wraps that with a small feed-forward network, residual connections, normalisation, and separately encoded positions. It runs in parallel across positions, which suits graphics processors, at a cost that grows with the square of the length, and hybridisation is the hard, chemical version of the same lookup.
 
-[B] Questions. One: why can a recurrent network not make use of parallel hardware across a sequence? Two: in attention, what do the query, the key and the value each do? Three: why does the cost of attention grow with the square of the sequence length?
+[B] Questions. One: why can a recurrent network not make use of parallel hardware across a sequence?
 
----
+[think]
+
+[B] Two: in attention, what do the query, the key and the value each do?
+
+[think]
+
+[B] Three: why does the cost of attention grow with the square of the sequence length?
+
+[think]

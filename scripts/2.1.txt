@@ -4,6 +4,8 @@ Before digital computers took over, engineers often solved their equations by bu
 
 Quick recall. What is a restoring organ, and what does the threshold result promise?
 
+[think]
+
 A restoring organ takes a majority vote across redundant copies of a signal and sends the winner on. The threshold result promises that if each part's error rate is below a certain value, redundancy and restoration let you compute for as long as you like, with as small an error as you like. Keep that in mind, because the machines in this lesson have no restoring organs.
 
 An analog computer is a physical system that obeys the same equations as the problem you want to solve. You arrange for some physical quantity to stand for each variable, let the physics run, and measure. The word is the same as analogy: the machine is an analogy of the problem.
@@ -48,6 +50,14 @@ That gives you a way to read every DNA circuit you meet. Ask the analog programm
 
 Three sentences. An analog computer is a physical system that obeys the same equations as the problem, from the slide rule and Kelvin's tide predictor to Bush's differential analyzer and the patch-panel machines that once ran process simulation and control. You program one with an integrator per state variable and wiring that copies the equations, then scale every variable in magnitude and in time, and you get fully parallel, continuous computing at the price of low precision, drift and set-up labour. A chemical reaction network is an analog computer whose state variables are concentrations and whose integrator is mass-action kinetics, and since twenty ten we know that any such network can in principle be built from DNA.
 
-[B] Questions. One: a chemical reaction network is an analog computer. What are its state variables, and what does the integrating? Two: what two kinds of scaling did an analog programmer do, and what do they become in a tube? Three: name two weaknesses of analog computers.
+[B] Questions. One: a chemical reaction network is an analog computer. What are its state variables, and what does the integrating?
 
----
+[think]
+
+[B] Two: what two kinds of scaling did an analog programmer do, and what do they become in a tube?
+
+[think]
+
+[B] Three: name two weaknesses of analog computers.
+
+[think]

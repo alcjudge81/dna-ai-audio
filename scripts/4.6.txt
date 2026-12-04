@@ -4,6 +4,8 @@ BINND is one example of a whole genre: give a model a nucleic acid sequence, and
 
 Quick recall. Recite the five lines of the training loop.
 
+[think]
+
 Clear the gradients. Run the batch forward. Compute the loss. Call backward. Step the optimiser.
 
 Start with the questions people ask of sequences, because the question decides everything else. Will these two strands bind? How fast will they bind? What structure will this strand fold into? How much product will this construct make? Will this device switch when it should?
@@ -56,6 +58,14 @@ That last pair is the most useful idea in this lesson. These models are usually 
 
 Three sentences. Sequences are asked several distinct questions, and affinity, rate, structure and device function are not interchangeable; physics baselines answer the equilibrium question well and know nothing of kinetics, surfaces or assay artefacts. The four decisions are the encoding, which carries your prior knowledge; two towers for search or a joint model for accuracy; the form of the output; and where the labels come from, with simulation cheap, measurement real, and residual learning often the best use of a small measured set. The same model screens and designs, and designed cross-binding, whether avoided or sought, is the use that matters most for this field.
 
-[B] Questions. One: what are physics-based tools good at, and what are they blind to? Two: when would you choose a two-tower model over a joint model? Three: what does residual learning mean here, and when is it the right choice?
+[B] Questions. One: what are physics-based tools good at, and what are they blind to?
 
----
+[think]
+
+[B] Two: when would you choose a two-tower model over a joint model?
+
+[think]
+
+[B] Three: what does residual learning mean here, and when is it the right choice?
+
+[think]

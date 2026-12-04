@@ -4,6 +4,8 @@ In twenty eleven, a tube of DNA at Caltech computed the square root of a four-bi
 
 Quick recall. What does it mean for a chemical computation to be rate-independent?
 
+[think]
+
 Its final answer is the same whatever the reaction rates are. Only the amounts matter, not the speeds.
 
 Back in lesson one point one, I scored the seesaw gate against the five tests for a logic family and promised you the mechanics. Here they are.
@@ -60,6 +62,14 @@ One more thought. Notice that walls two and three are not about DNA at all. They
 
 Three sentences. A seesaw gate restores its signal with a threshold followed by catalytic amplification, sets AND or OR by the threshold level, and avoids NOT by carrying every bit on two strands. That design reached a hundred and thirty strands in twenty eleven, and then met six walls: leak, sequence space, dilution, strand quality, single use, and poor visibility. Each wall has a line of research aimed at it, and two of them come from the well-mixed tube and not from DNA.
 
-[B] Questions. One: in a seesaw gate, what does the threshold do, and what does the fuel do? Two: why is a NOT gate hard in chemistry, and how does dual-rail logic get round it? Three: name the six walls, and say which two would move if molecules had positions.
+[B] Questions. One: in a seesaw gate, what does the threshold do, and what does the fuel do?
 
----
+[think]
+
+[B] Two: why is a NOT gate hard in chemistry, and how does dual-rail logic get round it?
+
+[think]
+
+[B] Three: name the six walls, and say which two would move if molecules had positions.
+
+[think]

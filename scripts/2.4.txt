@@ -6,6 +6,8 @@ Two things changed at once: what chips could no longer do, and what we wanted th
 
 Quick recall. Roughly where do the analog and digital cost curves cross? And what is the hybrid strategy?
 
+[think]
+
 They cross at around six to eight bits. And the hybrid strategy is to compute a little in analog, restore the signal to clean levels, and repeat.
 
 Begin with what chips could no longer do. For thirty years, making transistors smaller also made them faster and less power-hungry, all together. That happy arrangement ended in the mid two-thousands. Transistors kept shrinking, but they stopped getting cooler. Since then, power has been the limit on almost everything.
@@ -64,6 +66,14 @@ The engineers who build analog chips have spent fifteen years on the problems yo
 
 Three sentences. Analog came back because power became the limit and neural networks need only one operation at low precision. A grid of adjustable resistors multiplies a matrix by a vector in a single step, inside the memory, with Ohm's law multiplying and Kirchhoff's law adding. Its troubles are variability, drift, few levels, and costly converters at the edges, and a tube of DNA has the same architecture, the same troubles, and the same remedies.
 
-[B] Questions. One: in the grid of wires, what plays the part of the input, the weight, and the output? Two: which of the four invoices is the largest, and why? Three: translate each of the four into its test tube equivalent.
+[B] Questions. One: in the grid of wires, what plays the part of the input, the weight, and the output?
 
----
+[think]
+
+[B] Two: which of the four invoices is the largest, and why?
+
+[think]
+
+[B] Three: translate each of the four into its test tube equivalent.
+
+[think]

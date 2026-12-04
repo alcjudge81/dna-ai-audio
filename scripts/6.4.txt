@@ -4,6 +4,8 @@ Imagine a processor a million times faster than any ever built, with one flaw: e
 
 Quick recall. What is the test to apply to any proposal for a hybrid machine, part electronic and part molecular?
 
+[think]
+
 Ask which step is the molecular step, and whether, in the all-electronic version, that step is the bottleneck. If it is not, the molecular version has nothing to win.
 
 A molecular computer has three interfaces with the rest of the world: writing, reading, and the clock. Take them in turn.
@@ -66,6 +68,14 @@ One last point, and it changes how you should think about the lab. The robot is 
 
 Three sentences. A molecular computer meets the world through writing, reading and a clock, and all three are slow: days to synthesise, hours to sequence, about a minute per tick. So design for few fat steps, read rarely, and keep the state in the molecules between steps. Put a cost on every design, per cycle and per molecule, and treat the robot as part of the computer.
 
-[B] Questions. One: name the four ways of writing information into molecules, and say which one avoids synthesis. Two: what plays the part of the clock in a molecular computer, and roughly how fast does it tick? Three: state the three design rules.
+[B] Questions. One: name the four ways of writing information into molecules, and say which one avoids synthesis.
 
----
+[think]
+
+[B] Two: what plays the part of the clock in a molecular computer, and roughly how fast does it tick?
+
+[think]
+
+[B] Three: state the three design rules.
+
+[think]

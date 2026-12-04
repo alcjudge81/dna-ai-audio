@@ -4,6 +4,8 @@ BINND has four million, four hundred and sixty-seven thousand, nine hundred and 
 
 Quick recall. What is the difference between a validation set and a test set?
 
+[think]
+
 The validation set is held out from training and used to tune the settings and decide when to stop. The test set is held out further still, and used once, at the end, for the honest score.
 
 Start with a single neuron. In a network, a neuron is a modest thing. It takes in several numbers. It multiplies each one by its own weight. It adds them up, together with one more number of its own, called the bias. Then it passes the total through a simple bend, called a nonlinearity, or an activation function. That is all a neuron does.
@@ -48,6 +50,14 @@ Notice what is missing from the list. No branching. No looking back at past exam
 
 Three sentences. A neuron is a weighted sum plus a bias, passed through a bend such as ReLU, and a layer of neurons is a matrix times a vector, with the bend applied afterwards. A layer with n inputs and m outputs has n times m weights plus m biases, a fully connected layer costs one multiply-add per weight per example, and batching lets each fetched weight be used many times. The outputs become probabilities through a sigmoid or a softmax, the loss is the surprise of the true answer, and the hardware needs only multiply-accumulate at scale and a simple bend.
 
-[B] Questions. One: a layer has n inputs and m outputs. How many parameters does it have? Two: why must there be a nonlinearity between layers? Three: what does softmax do to a list of logits?
+[B] Questions. One: a layer has n inputs and m outputs. How many parameters does it have?
 
----
+[think]
+
+[B] Two: why must there be a nonlinearity between layers?
+
+[think]
+
+[B] Three: what does softmax do to a list of logits?
+
+[think]

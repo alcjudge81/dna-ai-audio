@@ -4,6 +4,8 @@ You have trained random forests and boosted trees, and on a table of process dat
 
 Quick recall. Why can a chip have billions of wires while a well-mixed DNA circuit has hundreds?
 
+[think]
+
 On a chip, a wire is a place, and places do not interfere with one another. In a solution, nothing has a place, so every wire has to be a distinct sequence, and every pair of sequences is a chance for crosstalk. The number of pairs grows as the square of the number of species.
 
 Start with what does not change, because most of it does not. Supervised learning is the same game whichever model you use. You have examples. Each has inputs, called features, and an answer, called the label. A model is a function with adjustable parts that turns features into a prediction. A loss is a single number that says how wrong the predictions are. Training means adjusting the model to make the loss small on the examples it sees. And testing means measuring the loss on examples it has never seen, because what matters is how it does on next month's data from the plant, not last month's.
@@ -44,6 +46,14 @@ The second is hardware. A trained network is, almost entirely, multiplications a
 
 Three sentences. Supervised learning is the same game for trees and networks: features, labels, a loss, training, and an honest test on unseen data. Trees are superb on tables of meaningful columns but have no sense of locality or composition, so on raw sequence they need hand-made features, while deep networks learn the features themselves by training a stack of differentiable layers end to end, at the price of data, compute, and assumptions built into the architecture. A five-hundred-row assay table wants boosting, a hundred and forty-four million sequence pairs want a network, and a network's arithmetic is the kind molecules might one day do.
 
-[B] Questions. One: why do trees struggle with raw sequence? Two: what does it mean to train a network end to end? Three: what is the difference between a validation set and a test set?
+[B] Questions. One: why do trees struggle with raw sequence?
 
----
+[think]
+
+[B] Two: what does it mean to train a network end to end?
+
+[think]
+
+[B] Three: what is the difference between a validation set and a test set?
+
+[think]

@@ -4,6 +4,8 @@ Inside a modern computer, the arithmetic is the cheap part. Getting the numbers 
 
 Quick recall. What goes wrong in a circuit that has no clock?
 
+[think]
+
 Signals arrive at different times, so outputs glitch and signals race, and a latch can capture a wrong value and keep it. The clock lets everything settle, then has every part sample at once.
 
 Start with the design that almost every computer follows. It carries the name of John von Neumann, whom you will meet again in lesson one point nine, and it has two main parts.
@@ -46,6 +48,14 @@ It is the same idea, with a twist worth noticing. In silicon, in-memory computin
 
 Three sentences. A stored-program machine keeps instructions and data in the same memory and runs a loop of fetch, decode and execute. Memory comes in tiers, from registers at under a nanosecond to DNA at hours or days, with capacity and cheapness rising as speed falls. Moving data now costs more than computing with it, which is the von Neumann bottleneck, and DNA's answer is to compute where the data already sit.
 
-[B] Questions. One: what is the von Neumann bottleneck? Two: put these in order from fastest to slowest: flash, DNA, main memory, cache, disk. Three: why does the case for computing inside storage get stronger the slower the storage is?
+[B] Questions. One: what is the von Neumann bottleneck?
 
----
+[think]
+
+[B] Two: put these in order from fastest to slowest: flash, DNA, main memory, cache, disk.
+
+[think]
+
+[B] Three: why does the case for computing inside storage get stronger the slower the storage is?
+
+[think]

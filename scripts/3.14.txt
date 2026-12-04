@@ -6,6 +6,8 @@ That second question is the one that matters for you. Any new kind of hardware, 
 
 Quick recall. What is in-context learning?
 
+[think]
+
 A model changing its behaviour because of examples placed in its input, with no change to its weights at all.
 
 Let us count. Begin with one forward pass. You saw in lesson three point two that a layer is a matrix times a vector, and that every weight gets used once: one multiplication, one addition. So a forward pass costs about two arithmetic operations for every parameter. For a language model, that is two per parameter for each token it reads.
@@ -64,6 +66,14 @@ So the profile tells you where to look. Not at copying a deep network step for s
 
 Three sentences. A training run costs about six operations per parameter per token, which for a large model comes to around ten to the twenty-fifth operations, at about ten to the minus twelve joules each. The work is extremely wide and can be spread across hardware, but about a hundred layers and a million update steps must happen in sequence. Any new hardware must supply multiply-and-accumulate, exploit the width, cope with the depth, and ease the memory traffic, and molecules are strong on the first two, weak on the third, and potentially transformative on the fourth.
 
-[B] Three questions. One: roughly how many arithmetic operations does a forward pass cost per parameter, and how many does training cost? Two: what limits the speed of a large model on a modern chip, if not arithmetic? Three: give the four lines of the workload profile, and say which one is DNA's weakness.
+[B] Three questions. One: roughly how many arithmetic operations does a forward pass cost per parameter, and how many does training cost?
 
----
+[think]
+
+[B] Two: what limits the speed of a large model on a modern chip, if not arithmetic?
+
+[think]
+
+[B] Three: give the four lines of the workload profile, and say which one is DNA's weakness.
+
+[think]

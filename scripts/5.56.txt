@@ -4,6 +4,8 @@ Molecular computing is a small field. The same names recur across its papers, an
 
 Quick recall. What does an enumerator tell you that your own design notes do not?
 
+[think]
+
 Every reaction your design actually permits, including the ones you never intended. Your notes list the reactions you meant to build.
 
 Start with the names you will keep meeting, grouped by what they work on rather than by where they sit.
@@ -14,7 +16,7 @@ The theory side is where you will meet David Soloveichik: what reaction networks
 
 Seelig's group works on strand displacement aimed at biology: enzyme-free logic, and a classifier that reads gene-expression signatures, which is the diagnostic use where a molecular computer goes somewhere electronics cannot.
 
-The self-assembly and physics line includes Damien Woods, whose group at Maynooth built the reprogrammable tile set and, this year, the equilibrium computer; and Arvind Murugan, who works on learning in physical materials, and co-authored the nucleation classifier with Constantine Evans. Evans's name appears on both the nucleation and the equilibrium papers, which tells you something about how small the field is.
+The self-assembly and physics line includes Damien Woods, whose group at Maynooth built the reprogrammable tile set and, in twenty twenty-six, the equilibrium computer; and Arvind Murugan, who works on learning in physical materials, and co-authored the nucleation classifier with Constantine Evans. Evans's name appears on both the nucleation and the equilibrium papers, which tells you something about how small the field is.
 
 The enzyme school builds with polymerases, nickases and exonucleases. Okumura's enzymatic neural networks in cell-sized droplets are the example in this course.
 
@@ -62,6 +64,14 @@ A last practical note. The arXiv and bioRxiv versions of these papers appear mon
 
 Three sentences. The field is small enough to know: the Caltech strand-displacement line, the theory community, the self-assembly and physics group, the enzyme school, the cellular and protein neighbours, the storage line including your own group, and the modelling people. It meets at the DNA conference, FNANO and SEED, and talks at length on the molpigs podcast. Read any new paper with the three questions, what carries the signal, how is it kept clean, what limits its size, and write down the scorecard numbers, what is demonstrated against what is proposed, the comparison, and what it would take to build on.
 
-[B] Questions. One: which three questions do you ask of any paper in this field? Two: what does it tell you if a paper has no answer to the second question? Three: why should you treat a single demonstration in a small field as a single demonstration?
+[B] Questions. One: which three questions do you ask of any paper in this field?
 
----
+[think]
+
+[B] Two: what does it tell you if a paper has no answer to the second question?
+
+[think]
+
+[B] Three: why should you treat a single demonstration in a small field as a single demonstration?
+
+[think]

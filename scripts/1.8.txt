@@ -4,6 +4,8 @@ Every channel you have ever used makes mistakes. Phone lines crackle, radio fade
 
 Quick recall. What would a design-rule checker for DNA have to tell you, and why is it hard to build?
 
+[think]
+
 It would have to say which sequences, at which concentrations, will not interfere with one another. It is hard because in a tube every strand can meet every other, and crosstalk grows with the number of distinct sequences. Hold on to that word, interference, because this lesson is about living with noise.
 
 Begin with what information is. Information is a reduction of uncertainty. Before a coin is tossed, you do not know how it will land. Afterwards, someone tells you, and now you do. The amount you learned is measured in bits, and one bit is the answer to a question with two equally likely answers. A fair coin: one bit. A choice among four equally likely options: two bits, because two yes-or-no questions settle it. Among eight: three bits. In general, the number of bits is the logarithm to base two of the number of options: how many times you would have to halve the options to get down to one.
@@ -50,6 +52,14 @@ So a concentration in a tube, known to five percent, carries a little over three
 
 Three sentences. Information is a reduction of uncertainty, measured in bits, and entropy is the average surprise of a source. A noisy channel still has a definite capacity, and codes, from repetition through Hamming and Reed-Solomon to fountain codes, buy reliability with redundancy up to that limit, with DNA needing inner codes, outer codes and sequencing depth because it garbles bases and loses whole strands. One analog value carries the logarithm of its distinguishable levels, so a concentration known to five percent holds a little over three bits.
 
-[B] Questions. One: why does a fair coin carry one bit, and a loaded coin less? Two: what can a fountain code do that a repetition code cannot? Three: how many bits does a concentration known to plus or minus five percent carry, and why?
+[B] Questions. One: why does a fair coin carry one bit, and a loaded coin less?
 
----
+[think]
+
+[B] Two: what can a fountain code do that a repetition code cannot?
+
+[think]
+
+[B] Three: how many bits does a concentration known to plus or minus five percent carry, and why?
+
+[think]

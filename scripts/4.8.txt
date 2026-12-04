@@ -4,6 +4,8 @@ You are going to build models with Claude as your hands. That changes which skil
 
 Quick recall. When would you choose a two-tower model over a joint model?
 
+[think]
+
 For search. Each strand is embedded once, so a new query can be compared cheaply against a whole library. A joint model is more accurate, but every pair must go through the entire network.
 
 Start with what works well. Claude is good at the parts of this work that are standard: a training loop, a Dataset, a plotting routine, the shape of a project on disk. It is good at explaining unfamiliar code line by line, which is the fastest way to learn a library. It is good at writing the test you describe, and at refactoring. And it is tireless about the boring, valuable things, like adding shape checks everywhere.
@@ -60,6 +62,14 @@ Now the DNA bridge, and it is a close one. This workflow is a wet-lab workflow. 
 
 Three sentences. Claude writes the standard parts well and fails quietly at splits, preprocessing changed without mention, invented interfaces and over-engineering. The practice is a one-page specification, a plan before code, the smallest end-to-end version, four non-negotiable tests, shapes, overfit one batch, shuffled labels falling to chance and a baseline comparison, and an adversarial review in a fresh session. The split, what counts as generalisation and when to stop stay yours, and the four tests are the controls you would never run an assay without.
 
-[B] Questions. One: name the six items on the one-page specification. Two: what does the shuffled-labels test detect, and why is it so valuable? Three: which three judgments do not delegate, and why is the split one of them?
+[B] Questions. One: name the six items on the one-page specification.
 
----
+[think]
+
+[B] Two: what does the shuffled-labels test detect, and why is it so valuable?
+
+[think]
+
+[B] Three: which three judgments do not delegate, and why is the split one of them?
+
+[think]

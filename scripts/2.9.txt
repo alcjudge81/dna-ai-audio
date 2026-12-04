@@ -4,6 +4,8 @@ In an analog chip for AI, the grid that does the arithmetic is cheap. The conver
 
 Quick recall. Last time: name the two ways to make DNA's energy advantage real.
 
+[think]
+
 Shrink the volumes, so that far fewer copies carry each bit. Or give each molecule distinct work to do, as in a search across stored data, instead of using a million million identical copies for one signal.
 
 Every hybrid machine has two border crossings. On the way in, a digital-to-analog converter turns a number into a physical quantity: a voltage, a current, a concentration. On the way out, an analog-to-digital converter measures a physical quantity and turns it into a number. I will call them the converter in and the converter out.
@@ -52,6 +54,14 @@ Here is the contrast to carry into phase five. A DNA neural network that does a 
 
 Three sentences. Converters sit at every border between analog and digital, each extra bit of resolution multiplies their cost, and in analog AI chips they dominate, so the rule is to cross rarely and restore when you do. In a tube, the converter in is synthesis or dispensing, the converter out is fluorescence, sequencing or a nanopore, and the clock is whatever steps the protocol, usually a robot or a thermal cycler. Because those crossings take minutes to days, molecular designs should use few, fat steps, read rarely, and keep their state in the molecules.
 
-[B] Questions. One: in a tube, what plays the part of the converter going in, the converter coming out, and the clock? Two: why does each extra bit of converter resolution cost so much? Three: state the three design rules that follow from slow converters.
+[B] Questions. One: in a tube, what plays the part of the converter going in, the converter coming out, and the clock?
 
----
+[think]
+
+[B] Two: why does each extra bit of converter resolution cost so much?
+
+[think]
+
+[B] Three: state the three design rules that follow from slow converters.
+
+[think]

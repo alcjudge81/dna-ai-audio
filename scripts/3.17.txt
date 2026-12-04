@@ -6,6 +6,8 @@ This lesson is a menu: nine ways for a system to learn. For each, I will give yo
 
 Quick recall. Why can a trained network make predictions with only a few bits per number, when training it needs many more?
 
+[think]
+
 Prediction averages over many weights, and the network was trained to be robust. But training works by tiny adjustments, each a small fraction of a weight, and at low precision those adjustments round away to nothing.
 
 Nine ways, in three families. The first family keeps backpropagation, but moves it. The second replaces it with rules that are local. The third does without gradients altogether.
@@ -52,6 +54,14 @@ Notice what that list is not. It is not backpropagation. If learning in molecule
 
 Three sentences. There are three families of learning: move backpropagation elsewhere, replace it with local rules, or abandon gradients for selection, reservoirs and memory. They differ in whether they need a model of the hardware, how far error information must travel, and how many sequential steps they take. A wide, slow substrate favours the ones that take few steps, and so far chemistry has demonstrated the simplest of them: remembering.
 
-[B] Your questions. One: name the three families, and one method from each. Two: which of the four demands of backpropagation does feedback alignment remove? Three: why does perturb-and-select look hopeless on a chip and promising in a tube?
+[B] Your questions. One: name the three families, and one method from each.
 
----
+[think]
+
+[B] Two: which of the four demands of backpropagation does feedback alignment remove?
+
+[think]
+
+[B] Three: why does perturb-and-select look hopeless on a chip and promising in a tube?
+
+[think]

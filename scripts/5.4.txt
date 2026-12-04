@@ -4,6 +4,8 @@ Here is a claim that should interest you more than anyone. The thing you write o
 
 Quick recall. What drives a strand-displacement reaction to completion, and what sets its rate?
 
+[think]
+
 The driving force is the few base pairs that the toehold gains, which is why the reaction does not stop halfway. The rate is set by the toehold's length, rising about tenfold per base until it saturates at the diffusion limit.
 
 A chemical reaction network is three things. A set of species. A set of reactions, each turning some species into others. And a rate constant for each reaction. That is the whole language. A program in it looks like: A plus B goes to C, at this rate; C goes to A plus A, at that rate.
@@ -60,6 +62,14 @@ What you have to add is the habit of reading a reaction network as a program and
 
 Three sentences. A reaction network is species, reactions and rate constants, and it means differential equations at high copy numbers and a random jump process at low ones. There are three styles of computing with it: analog steady states, limited in precision; rate-independent computation, which computes exactly the continuous piecewise-linear functions, so minimum, maximum and ReLU are natural; and stochastic networks, which are universal with a small error. Since twenty ten any such network can in principle be compiled into strand displacement, at a cost in designed strands and fidelity, and a chemical engineer arrives already fluent in steady states, stability and timescales.
 
-[B] Questions. One: what does it mean for a chemical computation to be rate-independent? Two: how does a single reaction compute the minimum of two amounts? Three: when does the stochastic reading of a reaction network matter, and why?
+[B] Questions. One: what does it mean for a chemical computation to be rate-independent?
 
----
+[think]
+
+[B] Two: how does a single reaction compute the minimum of two amounts?
+
+[think]
+
+[B] Three: when does the stochastic reading of a reaction network matter, and why?
+
+[think]

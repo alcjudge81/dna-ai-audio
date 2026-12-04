@@ -4,6 +4,8 @@ BINND was trained from scratch on a hundred and forty-four million labelled pair
 
 Quick recall. In attention, what do the query, the key and the value each do?
 
+[think]
+
 The query says what a position is looking for. The key advertises what each position contains. And the value is what each position hands over, mixed in proportion to how well its key matched the query.
 
 Start with the trick that makes the data label itself. Take a mountain of text. Hide a word, and ask the model to predict it. Or show it the start of a sentence, and ask for the next word. Every sentence ever written becomes a training example, with the answer already inside it. That is pretraining: learning by prediction on unlabelled data. And to get good at predicting the next word in general, a model has to pick up grammar, facts about the world, and patterns of argument, because all of those make prediction easier.
@@ -50,6 +52,14 @@ There is also a practical lesson for your own projects. If you ever face a bindi
 
 Three sentences. Pretraining by prediction on unlabelled data builds a general model once, and fine-tuning or frozen embeddings with a small head transfer it cheaply to tasks with scarce labels. In-context learning changes a model's behaviour through examples in its input with no change to its weights, retrieval feeds it documents found by embedding similarity, and error has fallen as a smooth power law as models, data and computing grew. Protein and DNA language models carry the recipe into biology, but short synthetic oligos under assay conditions are far from natural genomes, so a small network trained on the right data can win, as BINND did.
 
-[B] Questions. One: what is in-context learning? Two: what is the difference between fine-tuning a pretrained model and using its frozen embeddings with a small head? Three: why might a language model trained on genomes be the wrong tool for predicting whether two twenty-base oligos bind?
+[B] Questions. One: what is in-context learning?
 
----
+[think]
+
+[B] Two: what is the difference between fine-tuning a pretrained model and using its frozen embeddings with a small head?
+
+[think]
+
+[B] Three: why might a language model trained on genomes be the wrong tool for predicting whether two twenty-base oligos bind?
+
+[think]

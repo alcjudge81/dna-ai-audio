@@ -6,6 +6,8 @@ That is how to read a modelling paper: not as a result, but as a chain of decisi
 
 Quick recall. I asked you to listen for three things in the paper. What were they?
 
+[think]
+
 How the two sequences are laid out for the network. How the data were generated. And what the model was compared against.
 
 Decision one: what question is the model answering? BINND answers a narrow one. Given two strands of DNA, each twenty bases long, will they bind in a pulldown, yes or no? That is a classification with two classes. The alternative would have been to predict a quantity: how strongly, or how fast. Yes-or-no is cruder, but it matches what the experiment measures cleanly, and it makes the problem easier to learn. The price is that the model cannot tell a barely bound pair from a tightly bound one.
@@ -56,6 +58,14 @@ Finally, take away five questions that work on any paper of this kind. Where did
 
 Three sentences. BINND is a compact convolutional classifier whose advantage comes less from its architecture than from a hundred and forty-four million measured labels and an encoding that puts would-be base pairs side by side. It beats thermodynamic tools on its own assay by about ten points, is cautious at its default cut-off, and generalises better to new prey than to new baits. Its limits, twenty bases, yes-or-no, one assay, twenty-six baits, are a list of projects.
 
-[B] Questions. One: why were the two strands interleaved, and what would a filter see if they were not? Two: what does the sixty-six percent result tell you about simulated labels? Three: under a random split, what has the model already seen in the test set, and what did the harder test show?
+[B] Questions. One: why were the two strands interleaved, and what would a filter see if they were not?
 
----
+[think]
+
+[B] Two: what does the sixty-six percent result tell you about simulated labels?
+
+[think]
+
+[B] Three: under a random split, what has the model already seen in the test set, and what did the harder test show?
+
+[think]

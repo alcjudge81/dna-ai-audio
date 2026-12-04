@@ -4,6 +4,8 @@ Claude will write your training code. You still have to read it, because the mis
 
 Quick recall. Why overfit one batch on purpose, and what does it rule out?
 
+[think]
+
 Because any reasonable network can memorise sixteen examples, so if the loss will not go to nearly zero, something is broken. It rules out bugs in the data pipeline, the loss and the optimiser, before you waste a day on tuning.
 
 Start with the one object everything is made of. A tensor is an array of numbers with a shape, and the shape is the thing to read. A batch of two hundred and fifty-six of BINND's inputs has shape two hundred and fifty-six by four by forty: two hundred and fifty-six examples, each a grid of four rows by forty columns. Most bugs you will meet announce themselves as a shape that is not what you expected, which is why the first check on any new code is to print the shapes.
@@ -68,6 +70,14 @@ And one thing does carry over directly. The five-line loop is the sequence every
 
 Three sentences. A training script is tensors with shapes, a Dataset that fetches one example and a DataLoader that batches and shuffles, a model whose forward method says how data flows, a loss that usually wants raw logits, and an optimiser holding the parameters and the learning rate. The loop is five lines: clear the gradients, forward, loss, backward, step; evaluation adds evaluation mode and no-grad. Checkpoints, seeds, one configuration file and a results log are what make a run mean something, and the script keeps the weights, the update rule and the clock in three separate places, which a tube cannot.
 
-[B] Questions. One: recite the five lines of the training loop. Two: what two things must change when you switch from training to evaluation, and what goes wrong if you forget each? Three: what does on logits mean in the name of a loss function, and what breaks if you ignore it?
+[B] Questions. One: recite the five lines of the training loop.
 
----
+[think]
+
+[B] Two: what two things must change when you switch from training to evaluation, and what goes wrong if you forget each?
+
+[think]
+
+[B] Three: what does on logits mean in the name of a loss function, and what breaks if you ignore it?
+
+[think]

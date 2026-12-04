@@ -4,6 +4,8 @@ An ordinary computer stores each number in thirty-two or sixty-four bits. A trai
 
 Quick recall. What limits the speed of a large model on a modern chip, if not arithmetic?
 
+[think]
+
 Memory traffic. To produce each token, the chip has to read every weight once, and memory cannot deliver weights as fast as the arithmetic units could use them. Which gives you the first reason people care about precision: fewer bits per weight means less traffic.
 
 Floating point, in one sentence: a number stored like scientific notation, as a few significant digits plus an exponent, so that the same bits can cover tiny and enormous values with the same relative precision. As lesson three point fourteen said, thirty-two bits gives about seven decimal digits, and sixteen bits gives three or four. The other common format is plain integers. Eight bits gives two hundred and fifty-six evenly spaced levels, with one scale factor stored for a whole block of weights.
@@ -46,6 +48,14 @@ The hard parts are elsewhere: setting a concentration precisely in the first pla
 
 Three sentences. Inference survives on eight, four, or even one bit per weight because networks are redundant, rounding errors cancel in large sums, and networks can be trained to expect rounding. Training needs more, because each update is a tiny fraction of a weight and low-precision storage rounds it away, so people keep a high-precision master copy or use stochastic rounding, and noise often helps as a regulariser. A tube's three to five bits are enough for inference, and a concentration is a fine accumulator of tiny updates, but it is hard to set and to read precisely.
 
-[B] Questions. One: why can a trained network make predictions with only a few bits per number, when training it needs many more? Two: what does stochastic rounding do, and why does it rescue training? Three: why is a concentration a good accumulator but a poor register?
+[B] Questions. One: why can a trained network make predictions with only a few bits per number, when training it needs many more?
 
----
+[think]
+
+[B] Two: what does stochastic rounding do, and why does it rescue training?
+
+[think]
+
+[B] Three: why is a concentration a good accumulator but a poor register?
+
+[think]

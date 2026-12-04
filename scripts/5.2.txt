@@ -4,6 +4,8 @@ Almost every circuit in this phase is built from one reaction. An incoming stran
 
 Quick recall. Name the four threads of this history, and one landmark in each.
 
+[think]
+
 Structures, from Seeman's junctions through tile assembly to origami. Circuits, from enzyme-free logic to the seesaw square-root circuit. Storage, from the first megabyte demonstrations to computing on stored data. And the neural thread, from the four-neuron network of twenty eleven to learning in the tube in twenty twenty-five.
 
 Start with vocabulary, because the whole field is designed in it. A domain is a stretch of sequence, typically five to twenty bases, treated as a single unit with a name. Designers reason about domains, not bases, which is the abstraction layer from lesson one point seven.
@@ -42,11 +44,11 @@ Unlike a transistor, in three ways. First, it is consumed. A gate complex fires 
 
 Which brings us to the arithmetic, and this is the thing to take away and use.
 
-For a reaction between two species, the half-time is about zero point seven divided by the rate constant times the concentration.
+For a reaction between two species that start at the same concentration, the half-time is one divided by the rate constant times the concentration. If one of them is in large excess, use its concentration, and the half-time comes out about a third shorter.
 
-Put in numbers. Take a fast reaction, a million per molar per second, close to the ceiling, with each species at a hundred nanomolar. The rate constant times the concentration is a tenth per second, and zero point seven divided by a tenth is about seven seconds. That is one step, under generous conditions.
+Put in numbers. Take a fast reaction, a million per molar per second, close to the ceiling, with each species at a hundred nanomolar. The rate constant times the concentration is a tenth per second, and one divided by a tenth is ten seconds. That is one step, under generous conditions.
 
-Now dilute by a hundred, to one nanomolar, and the half-time goes up by a hundred: about twelve minutes. Say those two again, because they bound everything in this phase. A hundred nanomolar, seven seconds. One nanomolar, twelve minutes.
+Now dilute by a hundred, to one nanomolar, and the half-time goes up by a hundred: a thousand seconds, about seventeen minutes. Say those two again, because they bound everything in this phase. A hundred nanomolar, ten seconds. One nanomolar, seventeen minutes.
 
 Three consequences follow, and they are the whole reason the next lessons look as they do.
 
@@ -56,8 +58,16 @@ Concentration is your only real speed knob, once the toehold is saturated, and r
 
 And a circuit with many species is slow for an unavoidable reason, not a fixable one. Lesson six point one calls this the dilution law and does the arithmetic properly.
 
-Three sentences. Strand displacement is a toehold binding, a random walk of the branch point, and the release of the resident strand, driven by the few base pairs that the toehold gains. The toehold's length sets the rate constant across about six orders of magnitude, rising roughly tenfold per base until it saturates at a diffusion-limited few million per molar per second, with leak at one to ten per molar per second as the noise floor, and toehold exchange buys reversibility while catalysis buys gain. It is transistor-like in function but consumed, slow, and concentration-dependent, so one step takes about seven seconds at a hundred nanomolar and about twelve minutes at one nanomolar.
+Three sentences. Strand displacement is a toehold binding, a random walk of the branch point, and the release of the resident strand, driven by the few base pairs that the toehold gains. The toehold's length sets the rate constant across about six orders of magnitude, rising roughly tenfold per base until it saturates at a diffusion-limited few million per molar per second, with leak at one to ten per molar per second as the noise floor, and toehold exchange buys reversibility while catalysis buys gain. It is transistor-like in function but consumed, slow, and concentration-dependent, so one step takes about ten seconds at a hundred nanomolar and about seventeen minutes at one nanomolar.
 
-[B] Questions. One: what drives a strand-displacement reaction to completion, and what sets its rate? Two: how large is the ratio between a fast displacement rate constant and the leak rate constant, and why does that number matter? Three: a reaction at a rate constant of a million per molar per second, with species at ten nanomolar. Roughly how long is its half-time?
+[B] Questions. One: what drives a strand-displacement reaction to completion, and what sets its rate?
 
----
+[think]
+
+[B] Two: how large is the ratio between a fast displacement rate constant and the leak rate constant, and why does that number matter?
+
+[think]
+
+[B] Three: a reaction at a rate constant of a million per molar per second, with species at ten nanomolar. Roughly how long is its half-time?
+
+[think]

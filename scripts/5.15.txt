@@ -6,6 +6,8 @@ It has at least four things, and each one is a way out of the well-mixed tube. T
 
 Quick recall. What is the tension between recharging a circuit with heat and having it learn?
 
+[think]
+
 Heat returns the circuit to its starting state, and a learned memory is a departure from the starting state. So the memory has to live somewhere that heat does not erase.
 
 First, be clear about why the stirred tube is the least scalable way to build a computer. In a well-mixed solution, every molecule can meet every other. So every pair is a possible unwanted reaction. Nothing has an address except its sequence. And because molecules must find their partners by wandering, everything slows as it gets more dilute. Those were walls two and three from lesson five point six.
@@ -56,6 +58,14 @@ It is a starting point, and a very good one, because it is the simplest system i
 
 Three sentences. The well-mixed tube is the least scalable architecture, because everything can meet everything and dilution slows it all down. Enzymes give sustained dynamics and sharp thresholds, tethering gives speed and reusable sequences, compartments give many independent computers, and cells show all of these working together. What biology has that tubes lack is recognition beyond base pairing, location, proofreading and turnover.
 
-[B] Questions. One: what do enzymes add to a molecular circuit, and what do they cost? Two: why does tethering gates to a surface allow sequences to be reused? Three: name the four things a cell has that a well-mixed tube lacks.
+[B] Questions. One: what do enzymes add to a molecular circuit, and what do they cost?
 
----
+[think]
+
+[B] Two: why does tethering gates to a surface allow sequences to be reused?
+
+[think]
+
+[B] Three: name the four things a cell has that a well-mixed tube lacks.
+
+[think]

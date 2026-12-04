@@ -4,6 +4,8 @@ There are perhaps eight pieces of software that this field runs on, and each ans
 
 Quick recall. How does reading by transcription differ from reading by amplification, and why does it matter?
 
+[think]
+
 Amplification copies the stored DNA, consuming the sample as it goes. Transcription makes RNA copies from a separate promoter and leaves the original DNA in place, so the store can be read again and again without being destroyed.
 
 Think of these tools in three groups, matching the three layers of lesson one point seven. At the bottom, the sequence layer: what will these particular bases do? In the middle, the domain layer: what reactions can these designed molecules undergo, and does my design implement the network I intended? And across both, dynamics: how does this system behave in time?
@@ -58,6 +60,14 @@ That second point is why the BINND line of work exists, and it is the honest sum
 
 Three sentences. At the sequence level, NUPACK and ViennaRNA answer equilibrium questions and Primer3 designs primers, all within the conditions their parameters came from. At the domain level, Nuskell compiles a reaction network into a design and verifies it, Peppercorn enumerates every reaction a design actually permits, and Visual DSD lets you write and simulate designs. For dynamics, a plain differential equation solver answers most circuit-level questions, Multistrand gives stochastic kinetics for a few strands and oxDNA gives three-dimensional mechanics, and the tool still missing is a reliable interference checker for real sequences at working concentrations.
 
-[B] Questions. One: what does an enumerator tell you that your own design notes do not? Two: when would you reach for oxDNA rather than NUPACK? Three: what is every one of these tools silent about, and which lesson's missing tool would fill the gap?
+[B] Questions. One: what does an enumerator tell you that your own design notes do not?
 
----
+[think]
+
+[B] Two: when would you reach for oxDNA rather than NUPACK?
+
+[think]
+
+[B] Three: what is every one of these tools silent about, and which lesson's missing tool would fill the gap?
+
+[think]

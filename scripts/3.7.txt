@@ -4,6 +4,8 @@ A binding site for a transcription factor can sit almost anywhere in a promoter.
 
 Quick recall. What does dropout do, and why does it help?
 
+[think]
+
 During training, it switches off a random fraction of the units on every step, so the network cannot lean on any single unit and has to spread what it knows. That makes it generalise better, and makes it more tolerant of noise.
 
 Start with how a sequence goes into a network. A strand of length L becomes a grid four rows high and L columns long, one row for each base. In each column there is a single one, in the row of the base at that position, and zeros everywhere else. That is called one-hot encoding.
@@ -44,6 +46,14 @@ Now the DNA bridge. A convolutional filter is a probe scanned along a sequence, 
 
 Three sentences. A convolutional filter is a small grid of weights slid along a sequence, and on one-hot DNA it is a learned position weight matrix that detects its motif anywhere with only a few dozen weights. Stacking filters builds arrangements of motifs, pooling forgives small shifts, and the receptive field widens with depth until fully connected layers make the final call. BINND interleaved its two strands into a four-by-forty grid so that a small filter sees a candidate base pair and its neighbours, where stacking energy lives, and that prior did nearly as well as a transformer trained for thirteen and a half times as long.
 
-[B] Questions. One: why does sharing one filter across every position work so well for DNA? Two: how is a filter on one-hot DNA like a position weight matrix? Three: why did BINND interleave its two strands, and what does a small filter see as a result?
+[B] Questions. One: why does sharing one filter across every position work so well for DNA?
 
----
+[think]
+
+[B] Two: how is a filter on one-hot DNA like a position weight matrix?
+
+[think]
+
+[B] Three: why did BINND interleave its two strands, and what does a small filter see as a result?
+
+[think]
