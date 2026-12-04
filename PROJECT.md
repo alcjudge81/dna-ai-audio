@@ -17,7 +17,7 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `site/index.html` | The private course hub (a claude.ai artifact). `data/hub.json` holds its slug. |
 | `labs/<id>/` | Desk labs: `PROMPT.md` (paste into Claude Code), `starter.ipynb`, `reference.ipynb`. Generated from `labs/_src/`. |
 | `labs/dnalab.py` | The finished pieces of desk labs 1 and 2 (pair generation, free energies, encodings, the network, the training loop) that later labs import. `labs/_work/` is git-ignored: data, models and Alex's own notes and memo stay there. |
-| `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
+| `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `hub_batches.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
 
 Feed address: `https://alcjudge81.github.io/dna-ai-audio/feed.xml` (Apple Podcasts: Library, the three-dot menu, Follow a Show by URL).
 
@@ -43,6 +43,8 @@ Voices: A = `af_heart` (narrator), B = `am_michael` (short questions only). Rend
 3. `python3 engine/build_feed.py && python3 engine/build_hub.py`
 4. Commit and push `main` (Pages redeploys in a minute or two).
 5. Republish the hub: `site/publish_files.json` lists the files for the artifact publish tool (patch mode, slug in `data/hub.json`).
+   They come to about 190 MB and one publish takes at most 64 MB, so `python3 engine/hub_batches.py` splits them: publish
+   `site/index.html` with batch 0 to the hub's URL, then each later batch to the same URL (files left out are kept).
 
 ## State on 16 November 2026
 
@@ -116,16 +118,18 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    concentration): 10 s at 10 nM, about 17 minutes at 1 nM, as 6.1 says; the 0.69 form holds only with one reactant in large
    excess) and its brief; 5.10's bits figure (four to five bits, by 1.8's rule); "this year" and similar phrases in
    0.1, 2.7, 5.1, 5.17 and 5.56 now name the year.
-   Phase reviews: WRITTEN 4 Dec for all six phases (1.14, 2.21, 3.29, 4.21, 5.60, 6.9), about 1,350 to 2,000 words each. One per phase, kind
+   Phase reviews: DONE 4 Dec for all six phases (1.14, 2.21, 3.29, 4.21, 5.60, 6.9), about 1,350 to 2,000 words and 10 to 16 minutes each. One per phase, kind
    `review` (helper `review()` in `syllabus_data.py`), the last episode of its phase in the feed. Rules in `STYLE` under PHASE
    REVIEWS: every closing question that no later quick recall on the core path answers, minus any the next phase's first lesson
    asks, then two to four from earlier phases, then the phase goal; depth-lesson questions last, as optional; answers use only
    what the lessons say. 6.9 also closes the course: after the phase goal it asks for the six abilities from 0.1.
    Lead-in names: DONE 4 Dec. All 222 capitalised words in lead-ins that no lesson uses were checked against Kokoro's phonemes.
    Fixed from the sources named in `lexicon.tsv`: Gleick, ACS, Hjelmfelt, Courbariaux, Scellier, Aguirre, Pérez-Mercader,
-   Noheda, Gaute (Einevoll) and BrainScaleS (10 lead-ins re-render). Left as Kokoro says them for want of a source, unless Alex
+   Noheda, Gaute (Einevoll) and BrainScaleS (9 lead-ins re-rendered; 2.19 has two of the names). Left as Kokoro says them for want of a source, unless Alex
    gives the pronunciation: Bengio, Ceze, Momeni, Ananthaswamy, Brihadiswaran, Angenent-Mari, Kempes.
-   Re-render: IN PROGRESS. Every lesson's spoken text changed, so all 50 lessons re-render, then the reviews.
+   Re-render: DONE 4 Dec. All 50 lessons, the six reviews and the 9 lead-ins (65 episodes); feed 156 episodes, 586 min.
+   Hub republished 4 Dec (113 files). One artifact publish takes at most 64 MB, so the files went in four publishes of under
+   58 MB each: the page with every script and the first audio files, then the rest of the audio; files left out are kept.
 
 ## Rules
 
