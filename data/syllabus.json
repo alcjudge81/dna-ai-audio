@@ -263,7 +263,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "The precision bill",
-     "mins": 8,
+     "mins": 9,
      "sum": "Why each extra bit costs an analog system four times the energy and a digital system one more wire, where the crossover sits, and where the noise in a tube of DNA really comes from.",
      "pairs": null,
      "script": true,

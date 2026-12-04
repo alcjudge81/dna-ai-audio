@@ -152,7 +152,7 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <title>The Information</title>
 <description>Syllabus item 1.12 (depth audiobook). The long narrative version of lesson 1.8: Babbage, Shannon, Turing, and the moment biologists realised DNA is a code. Background more than method. Take it if you like history with your ideas.
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/318248/</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.12.mp3" length="246046" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.12.mp3" length="246190" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.12</guid>
 <pubDate>Mon, 16 Nov 2026 12:13:00 +0000</pubDate>
 <itunes:duration>41</itunes:duration>
@@ -196,10 +196,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Computing by analogy</title>
 <description>Syllabus item 2.1 (core lesson). What an analog computer is, how one was programmed, and why a reaction network is one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3224257" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3375457" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:17:00 +0000</pubDate>
-<itunes:duration>537</itunes:duration>
+<itunes:duration>562</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -207,10 +207,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>The precision bill</title>
 <description>Syllabus item 2.2 (core lesson). Why each extra bit costs an analog system four times the energy and a digital system one more wire, where the crossover sits, and where the noise in a tube of DNA really comes from.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.2.mp3" length="3041375" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.2.mp3" length="3193583" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:18:00 +0000</pubDate>
-<itunes:duration>507</itunes:duration>
+<itunes:duration>532</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>2</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
