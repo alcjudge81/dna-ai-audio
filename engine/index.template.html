@@ -110,7 +110,7 @@ function el(tag,cls,text){var e=document.createElement(tag);if(cls){e.className=
 function fmt(m){if(m<60){return m+" min";}var h=Math.floor(m/60),r=m%60;return h+" h"+(r?" "+r+" min":"");}
 function hrs(m){return Math.round(m/60)+" h";}
 function rid(id){return "item-"+id.replace(".","-");}
-var KIND={lesson:"Lesson",podcast:"Podcast",audiobook:"Audiobook",paper:"Paper",article:"Article",video:"Video",lab:"Desk lab"};
+var KIND={lesson:"Lesson",review:"Review",podcast:"Podcast",audiobook:"Audiobook",paper:"Paper",article:"Article",video:"Video",lab:"Desk lab"};
 var CHECK={opened:"opened 16 Nov",indexed:"found by search 16 Nov",record:"database record",pattern:"address pattern checked",search:"search link, direct link to follow"};
 var all=[],phasesEl=document.getElementById("phases"),jump=document.getElementById("jump");
 function blobFallback(a,src,note){if(a.getAttribute("data-tried")){note.textContent="The audio could not load here. Use the podcast feed instead.";return;}a.setAttribute("data-tried","1");
@@ -120,7 +120,7 @@ if(it.source){p.appendChild(el("p","source",it.source));}
 if(it.sum){p.appendChild(el("p",null,it.sum));}
 if(it.why){p.appendChild(el("p",null,it.why));}
 if(it.pairs){p.appendChild(el("p","pairs","Pairs with "+it.pairs));}
-if(it.kind==="lesson"){
+if(it.kind==="lesson"||it.kind==="review"){
 if(it.audio){var a=el("audio"),an=el("p","note","");a.controls=true;a.preload="none";a.src="audio/"+it.id+".mp3";
 a.addEventListener("play",function(){try{a.playbackRate=store.rate;}catch(e){}try{if("mediaSession" in navigator&&window.MediaMetadata){navigator.mediaSession.metadata=new MediaMetadata({title:it.id+" "+it.title,artist:"DNA Computing Audio Course"});}}catch(e){}});
 a.addEventListener("error",function(){blobFallback(a,"audio/"+it.id+".mp3",an);});p.appendChild(a);p.appendChild(an);}
@@ -128,7 +128,7 @@ else{p.appendChild(el("p","note",it.script?"Script written. Audio not rendered y
 if(it.script){var b=el("button","btn ghost","Read the script"),box=el("div","script");b.type="button";box.hidden=true;
 b.addEventListener("click",function(){if(!box.hidden){box.hidden=true;b.textContent="Read the script";return;}box.hidden=false;b.textContent="Hide the script";
 if(!box.getAttribute("data-loaded")){box.textContent="Loading.";fetch("scripts/"+it.id+".txt").then(function(r){if(!r.ok){throw new Error("HTTP "+r.status);}return r.text();}).then(function(t){box.textContent="";box.setAttribute("data-loaded","1");
-t.split(/\n\s*\n/).forEach(function(par){par=par.trim();if(!par||par.charAt(0)==="#"){return;}if(par==="---"){box.appendChild(el("hr"));return;}var isB=par.indexOf("[B]")===0;box.appendChild(el("p",isB?"vb":null,par.replace(/^\[[AB]\]\s*/,"")));});
+t.split(/\n\s*\n/).forEach(function(par){par=par.trim();if(!par||par.charAt(0)==="#"){return;}if(par==="---"){box.appendChild(el("hr"));return;}if(par==="[think]"){return;}var isB=par.indexOf("[B]")===0;box.appendChild(el("p",isB?"vb":null,par.replace(/^\[[AB]\]\s*/,"")));});
 }).catch(function(e){box.textContent="The script could not load ("+e.message+").";});}});
 p.appendChild(b);p.appendChild(box);}}
 if(it.nlm){var n=el("div","nlm"),full=D.preamble+" "+it.nlm.focus,ta=el("textarea"),c=el("button","btn","Copy prompt");

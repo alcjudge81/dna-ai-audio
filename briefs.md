@@ -9,9 +9,12 @@ HOW TO WRITE A LESSON SCRIPT (plain text, for the ear)
 - Voices: untagged paragraphs are voice A (the narrator). A paragraph starting with [B] is voice B, used sparingly (3 to 6 short
   turns per lesson): the sharp question a chemical engineer would ask, and the self-check questions at the end. B never lectures.
 - Shape: (1) a cold open of two or three sentences that poses the lesson's question; (2) 'Quick recall' of one idea from the
-  previous lesson, asked then answered; (3) three or four idea blocks, each anchored to a concrete picture, ideally from chemical
-  engineering; (4) 'The DNA bridge': what this means for molecular computing; (5) a recap in three sentences; (6) two or three
-  self-check questions read by B, with a pause line '---' after them, and no answers (answers open the next lesson's recall).
+  previous lesson: the question as its own paragraph, then a '[think]' line, then the answer; (3) three or four idea blocks, each
+  anchored to a concrete picture, ideally from chemical engineering; (4) 'The DNA bridge': what this means for molecular
+  computing; (5) a recap in three sentences; (6) two or three self-check questions read by B, each its own [B] paragraph followed
+  by a '[think]' line, and no answers (one answer opens the next lesson's recall; the phase review answers the rest).
+- '[think]' on its own line is about seven seconds of silence for the listener to answer aloud. Use it only straight after a
+  question the listener is meant to answer: the quick recall question and each self-check question.
 - Numbers: say them in words when ambiguity is possible ('ten to the fifteenth', 'four and a half million'). Give each key number
   twice. Never read an equation symbol by symbol; say what it does. At most one 'equation in words' per lesson.
 - Acronyms: expand on first use; avoid ones that sound bad aloud (say 'analog-to-digital converter', not ADC).
@@ -25,6 +28,14 @@ HOW TO WRITE A LESSON SCRIPT (plain text, for the ear)
   the spoken form ('ex-or' for XOR). On first mention say 'exclusive or' for XOR and 'exclusive nor' for XNOR.
 - 'reuse' is read as the noun (ree-YOOSS) unless a cue the lexicon can see marks the verb: to, can, we, you and similar before
   it, or it, them, this, these, those after it. Phrase verb uses that way ('you can reuse the strands').
+
+PHASE REVIEWS (one per phase, kind 'review', the last episode of its phase)
+- Purpose: spaced retrieval with answers. B asks; '[think]'; A answers in two to four sentences. A never lectures beyond the answer.
+- Questions: every self-check question of the phase's lessons that no later quick recall answers on the core path (skip one the
+  next phase's first lesson asks, so its recall is not spoiled), then two to four key questions from earlier phases, then the
+  phase goal as a closing question. Depth lessons' questions go last, introduced as optional.
+- Facts: only what the lessons themselves say. Answers paraphrase the lesson that asked the question; name that lesson.
+- Length: 1,400 to 2,000 words (about ten to fourteen minutes with the pauses). No cold open beyond two sentences; no recap.
 ```
 
 ## Phase 0: Orientation
@@ -205,7 +216,7 @@ Timeline: Seeman 1982; Adleman 1994; Winfree's tile assembly 1998; Yurke's tweez
 
 ### 5.2 Strand displacement, the transistor of DNA computing (core, about 9 min)
 
-Domains; toehold (four to eight bases) and branch-migration domain; mechanism; rate constant rises about tenfold per toehold base then saturates near a few million per molar per second, spanning about six orders (Zhang and Winfree 2009). Driving force. Toehold exchange for reversibility; catalysis for gain; leak at roughly one to ten per molar per second as the noise floor. Why it is like a transistor and how it is not: consumed, slow, concentration-dependent. Time arithmetic: half-time = 0.69 over (rate constant times concentration): at a million per molar per second and 100 nanomolar, about seven seconds; at one nanomolar, about twelve minutes.
+Domains; toehold (four to eight bases) and branch-migration domain; mechanism; rate constant rises about tenfold per toehold base then saturates near a few million per molar per second, spanning about six orders (Zhang and Winfree 2009). Driving force. Toehold exchange for reversibility; catalysis for gain; leak at roughly one to ten per molar per second as the noise floor. Why it is like a transistor and how it is not: consumed, slow, concentration-dependent. Time arithmetic: with both reactants starting at the same concentration, half-time = 1 over (rate constant times concentration): at a million per molar per second and 100 nanomolar, about ten seconds; at one nanomolar, about a thousand seconds, seventeen minutes, as lesson 6.1 says. (0.69 over k times concentration holds only when one reactant is in large excess; corrected 4 Dec 2026.)
 
 ### 5.4 Chemistry as a programming language (core, about 9 min)
 

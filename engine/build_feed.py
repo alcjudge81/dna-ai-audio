@@ -11,7 +11,10 @@ def listening_order(items, phase_n):
     (paper, podcast, video, book) moves up to sit right after the block it pairs with: the lesson (or core item) named in
     its `pairs`, plus the core items that follow that lesson. A depth item whose pair is in another phase stays where the
     syllabus puts it, at the end of its own phase. Depth lessons stay put because their quick recall answers the lesson
-    before them in syllabus order."""
+    before them in syllabus order. A phase review (kind "review") always comes last in its phase, after any depth lessons,
+    because it asks the questions those lessons left unanswered."""
+    reviews = [it for it in items if it["kind"] == "review"]
+    items = [it for it in items if it["kind"] != "review"]
     def movable(it):
         return it["track"] == "depth" and it["kind"] not in ("lesson", "lab") and it.get("pairs") \
             and it["pairs"].split(".")[0] == str(phase_n)
@@ -29,7 +32,7 @@ def listening_order(items, phase_n):
             else: rest.append(it)
     out = [x for b in blocks for x in b + extras[id(b)]]
     rest_ids = {it["id"] for it in rest}
-    return out + [it for it in items if it["id"] in rest_ids]
+    return out + [it for it in items if it["id"] in rest_ids] + reviews
 
 eps, gi, season_n = [], 0, {}
 for ph in PHASES:

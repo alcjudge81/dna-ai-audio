@@ -5,6 +5,7 @@ VOICES = os.environ.get("KOKORO_VOICES", "/home/claude/tts/models/voices-v1.0.bi
 CACHE = os.environ.get("TTS_CACHE", "/home/claude/course/.ttscache")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SR = 24000
+THINK = 6.5   # seconds of silence for a '[think]' line; with the paragraph gap before it, about 7 s (under 6 s at 1.25x)
 VMAP = {"A": "af_heart", "B": "am_michael"}
 _k = None
 def kokoro():
@@ -35,7 +36,8 @@ def group(sents, maxlen=330):
     if cur: out.append(cur)
     return out
 def parse(path):
-    """Untagged paragraph = voice A. '[B] ...' = voice B for that paragraph only. '---' = long pause. '#' lines are not spoken."""
+    """Untagged paragraph = voice A. '[B] ...' = voice B for that paragraph only. '---' = long pause. '[think]' = THINK seconds of
+    silence after a question the listener should answer aloud. '#' lines are not spoken."""
     title, items = None, []
     for par in re.split(r"\n\s*\n", open(path, encoding="utf-8").read()):
         lines = [l for l in par.strip().split("\n") if l.strip()]
@@ -45,6 +47,7 @@ def parse(path):
         if not lines: continue
         text = " ".join(l.strip() for l in lines)
         if text == "---": items.append(("pause", 1.1)); continue
+        if text == "[think]": items.append(("pause", THINK)); continue   # silence for the listener to answer a question aloud
         voice = "A"; m = re.match(r"^\[([AB])\]\s*", text)
         if m: voice = m.group(1); text = text[m.end():]
         items.append(("say", voice, text)); items.append(("pause", 0.55))

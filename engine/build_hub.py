@@ -6,7 +6,7 @@ from briefs_data import BRIEFS, STYLE
 stats = {"lessons": 0, "scripts": 0, "audio": 0}
 for ph in PHASES:
     for it in ph["items"]:
-        if it["kind"] != "lesson": continue
+        if it["kind"] not in ("lesson", "review"): continue
         stats["lessons"] += 1
         it["script"] = os.path.exists(f"{ROOT}/scripts/{it['id']}.txt"); stats["scripts"] += it["script"]
         side = f"{ROOT}/audio/{it['id']}.json"
