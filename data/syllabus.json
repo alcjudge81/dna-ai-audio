@@ -298,7 +298,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "The analog comeback: why AI reopened the question",
-     "mins": 7,
+     "mins": 8,
      "sum": "How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.",
      "pairs": null,
      "script": true,
@@ -384,7 +384,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Where analog meets digital: converters and hybrid machines",
-     "mins": 7,
+     "mins": 8,
      "sum": "Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.",
      "pairs": null,
      "script": true,
@@ -676,7 +676,7 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (analog machines, the price of precision, in-memory computing, mortal computation, energy, converters and the scorecard), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   },
@@ -701,7 +701,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "A network is a stack of matrix multiplications",
-     "mins": 8,
+     "mins": 9,
      "sum": "Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.",
      "pairs": null,
      "script": true,
@@ -787,7 +787,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Convolutions: pattern detectors that slide",
-     "mins": 8,
+     "mins": 9,
      "sum": "Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.",
      "pairs": null,
      "script": true,
@@ -822,7 +822,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Sequences: from recurrence to attention",
-     "mins": 8,
+     "mins": 9,
      "sum": "Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.",
      "pairs": null,
      "script": true,
@@ -1081,7 +1081,7 @@
      "kind": "lesson",
      "track": "depth",
      "title": "Reinforcement learning and evolution as optimisers",
-     "mins": 8,
+     "mins": 9,
      "sum": "Learning from reward and from selection, and why population methods suit hardware that can only run forwards.",
      "pairs": "3.17",
      "script": true,
@@ -1234,11 +1234,11 @@
      "kind": "review",
      "track": "core",
      "title": "Phase 3 review",
-     "mins": 15,
+     "mins": 16,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (networks, backpropagation, training, convolution, attention, foundation models, compute, precision and learning rules), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   },

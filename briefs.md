@@ -93,7 +93,7 @@ Analog computer = a physical system that obeys the same equations as the problem
 
 Every analog value carries noise. Precision in bits = log two of range over noise. Thermal-noise-limited analog: one more bit means halving the noise relative to signal, which costs four times the power or energy: cost grows as four to the number of bits. Digital: one more bit is one more wire and a little more logic: cost grows about linearly (quadratically for multiplication). Crossover: analog wins below roughly six to eight bits, digital above (Sarpeshkar 1998). Error accumulation: analog errors compound stage by stage; digital gates restore. Chemistry's noise budget: counting noise goes as one over root N; at one nanomolar in ten microlitres there are about six billion molecules, so counting noise is negligible; in a femtolitre (a bacterium) one nanomolar is less than one molecule, so it dominates. In bulk tubes the errors are systematic: pipetting at one to five percent, strand purity, rate constants, leak. So a bulk DNA signal is good to three to five bits. Hybrid answer: compute in analog for a few stages, then restore. Preview: inference needs four to eight bits, training more.
 
-### 2.4 The analog comeback: why AI reopened the question (core, about 7 min)
+### 2.4 The analog comeback: why AI reopened the question (core, about 8 min)
 
 Why analog came back: Dennard scaling ended in the mid-2000s; AI is dominated by matrix-times-vector; most energy goes on moving weights. In-memory analog computing: weights stored as conductances at the crossings of a grid of wires; Ohm's law multiplies, Kirchhoff's current law adds; a whole matrix-vector product in one step, where the data sit. Devices: resistive memory, phase-change memory, flash. What goes wrong: device variability, drift, few distinguishable levels (roughly four to six bits), wire resistance, and converters at the edges that take most of the energy and area. Hardware-aware training: inject the hardware's noise during training. Inference works; training on the device is hard because it needs tiny, symmetric, repeatable updates. Also photonics and spiking neuromorphic chips, in a sentence each. DNA bridge: the same structure (concentrations as weights, mass action multiplies, mixing adds) with the same failings and the same remedies.
 
@@ -105,7 +105,7 @@ Hinton's argument (2022 paper, 2023 lectures): digital computing is immortal bec
 
 Landauer: erasing one bit costs at least k T ln 2, about 3 times ten to the minus 21 joules at room temperature. Bennett: logic itself can be reversible; a computer driven gently dissipates less the slower it runs; his Brownian computer and RNA polymerase as an example (order of tens of k T per base). Scale: a modern transistor switching event is of order ten thousand k T; a GPU spends roughly ten to the minus 12 joules per arithmetic operation, around a hundred million k T; a synaptic event in the brain roughly ten to the minus 14 joules. A strand displacement step releases of order ten to twenty k T. The catch: a bulk gate at 100 nanomolar in 20 microlitres involves about ten to the twelfth molecules, so one logical operation costs about ten to the minus 7 joules, far worse than a GPU. DNA wins on energy only when each molecule does distinct work (search across stored data) or volumes shrink. Also: the energy was paid at synthesis. Speed-accuracy-energy trade (kinetic proofreading). Two 2025-26 results: heat as a universal recharge (Song and Qian 2025, CHECKED) and computing by relaxing to equilibrium (Stérin et al. 2026, CHECKED: ten programs, 25-bit addition, reusable dozens of times, small instances under a minute).
 
-### 2.9 Where analog meets digital: converters and hybrid machines (core, about 7 min)
+### 2.9 Where analog meets digital: converters and hybrid machines (core, about 8 min)
 
 Converters: digital-to-analog on the way in, analog-to-digital on the way out; each extra bit of resolution roughly doubles to quadruples converter cost; in analog AI chips converters dominate. Design rule: cross the boundary as rarely as possible and restore when you do. For a tube: writing = synthesis (slow, costly per base) or dispensing premade strands (a liquid handler is a converter good to a few percent); reading = fluorescence (seconds, a few channels), sequencing (counts molecules; hours; billions of reads), nanopores (streaming). The clock = whatever steps the protocol: a robot, a thermal cycler, a pump. Consequences: few, fat steps; read rarely; keep state in molecules between steps. Use order-of-magnitude figures only and say they move fast.
 
@@ -119,7 +119,7 @@ KEYSTONE. Thirteen questions: signal carrier; primitive operations; gain and res
 
 Supervised learning as he knows it: features, label, loss, train and test. Trees and boosting: superb on tables, weak on raw images and sequences because they have no notion of locality or composition. Deep learning: learn the features too, by stacking differentiable layers trained end to end with gradient descent; needs data and compute; architecture carries assumptions (convolution: local patterns anywhere; attention: content-based interaction). Rule of thumb: a 500-row assay table wants boosting; 144.6 million raw sequence pairs want a network. Vocabulary map: model, parameters, weights, loss, epoch, batch, optimiser, hyperparameter, validation set.
 
-### 3.2 A network is a stack of matrix multiplications (core, about 8 min)
+### 3.2 A network is a stack of matrix multiplications (core, about 9 min)
 
 Neuron = weighted sum plus bias, then a nonlinearity. Layer = matrix times vector plus bias. Without nonlinearity a stack collapses to one linear map. ReLU. Forward pass. Counting parameters: inputs times outputs plus outputs; BINND has 4,467,969 (CHECKED). Cost: one multiply-add per weight per example. Batches turn it into matrix times matrix. Outputs: logits to probabilities by sigmoid or softmax; cross-entropy loss as surprise. Width versus depth. What hardware must do: multiply-accumulate at scale and apply a simple nonlinearity.
 
@@ -131,11 +131,11 @@ KEYSTONE. Goal: how much would the loss change if each weight changed a little. 
 
 Minibatch stochastic gradient descent and why noise helps; epochs; learning rate as the main knob; schedules and warm-up; momentum; Adam; initialisation; batch and layer normalisation; residual connections; regularisation by weight decay, dropout, early stopping; reading training against validation loss. BINND (CHECKED): ReLU, batch normalisation and dropout after each convolution; early stopping with patience of two epochs; hyperparameters searched with Ray Tune and the ASHA scheduler, which stops unpromising trials early.
 
-### 3.7 Convolutions: pattern detectors that slide (core, about 8 min)
+### 3.7 Convolutions: pattern detectors that slide (core, about 9 min)
 
 A filter is a small weight pattern slid along the input; shared weights mean few parameters and the same detector everywhere. For DNA: one-hot input four rows by L columns; a filter eight wide is a learned motif detector, a cousin of a position weight matrix. Stacking builds grammar from motifs; pooling; receptive field; channels; then fully connected layers. BINND (CHECKED): the two 20-mers are interleaved into a 4 by 40 matrix so each base sits beside its would-be partner; a small filter then sees a candidate base pair and its neighbours, which is where stacking energy lives. Encoding as prior knowledge. A RoBERTa-style transformer gained about 0.1 percent for 13.5 times the training time.
 
-### 3.9 Sequences: from recurrence to attention (core, about 8 min)
+### 3.9 Sequences: from recurrence to attention (core, about 9 min)
 
 Recurrent networks: a hidden state updated token by token; sequential, forgetful; LSTM gates. Attention: every position scores every other by content (query against key) and takes a weighted mix of values: a soft, differentiable lookup by content. Transformer block = attention, a small feed-forward network, residual connections, normalisation; positions encoded separately. Parallel across positions, so GPUs suit it; cost grows with the square of length. Tokens and embeddings. Bridge: hybridisation is a hard lookup by content; attention is its soft arithmetic cousin.
 
@@ -159,7 +159,7 @@ KEYSTONE. Nine routes. Train in software and deploy (all DNA networks before 202
 
 Depth. Autoencoders (compress, reconstruct), variational versions, diffusion (learn to remove noise step by step), autoregressive generation; how each is used to propose sequences; evaluation pitfalls. About 1,500 words.
 
-### 3.23 Reinforcement learning and evolution as optimisers (depth, about 8 min)
+### 3.23 Reinforcement learning and evolution as optimisers (depth, about 9 min)
 
 Depth. Reinforcement learning in outline (policy, reward, exploration); evolution strategies and genetic algorithms; why population methods need only forward evaluations; directed evolution and SELEX as the wet-lab versions. About 1,500 words.
 
