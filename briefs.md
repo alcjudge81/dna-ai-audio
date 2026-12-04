@@ -181,7 +181,7 @@ Tensor; Dataset and DataLoader; a module with layers and a forward method; devic
 
 Questions asked of sequences: binding, rate, structure, yield, device function. Physics baselines: nearest-neighbour thermodynamics, NUPACK, Primer3; good at equilibrium duplexes, blind to kinetics, surfaces, assay artefacts. Learned models: encodings (one-hot, k-mer, interleaved pair, pairing matrix); two-tower models (fast, give embeddings for search) versus joint models (more accurate); outputs; hybrids that learn the residual of a physics model. Data sources. Examples: hybridisation kinetics (Zhang 2018), simulated-label hybridisation (Buterez 2021, CHECKED: over 2.5 million pairs), learned encodings for similarity search (Bee 2021), toehold switches (2020), BINND (2026). Uses: screening, optimisation, orthogonal sets, deliberately cross-reactive sets.
 
-### 4.8 Directing Claude to build a model (core, about 8 min)
+### 4.8 Directing Claude to build a model (core, about 9 min)
 
 What Claude does well and where it fails quietly (plausible evaluation code that leaks, silently changed preprocessing, invented APIs, over-engineering). Practice: a one-page spec (decision, data schema, metric, baseline, split rule, compute budget); ask for a plan; smallest end-to-end version; insist on tests: shapes, overfit one batch, shuffled labels fall to chance, baseline comparison; ask for an adversarial review in a fresh session; read every diff that touches data; keep a results log; have it explain the training loop back. What stays yours: the split, what counts as generalisation, when to stop. Clusters and environments in two sentences.
 
@@ -227,11 +227,11 @@ Domains; toehold (four to eight bases) and branch-migration domain; mechanism; r
 
 Reaction network = species, reactions, rate constants. Two semantics: deterministic equations at high counts, stochastic at low. Three computing styles: analog steady state; rate-independent computation, whose answers do not depend on rates and which computes exactly the continuous piecewise-linear functions (so minimum, maximum and ReLU are natural); stochastic networks, universal with small error. DNA as universal substrate (2010): each formal reaction becomes a few displacement steps with fuel; cost in strands; accuracy limits. Built examples: consensus (Chen 2013), oscillator (Srinivas 2017). A chemical engineer's advantage: steady states, stability, residence times.
 
-### 5.6 Digital circuits in a test tube, and the scaling wall (core, about 7 min)
+### 5.6 Digital circuits in a test tube, and the scaling wall (core, about 8 min)
 
 Seesaw gate: threshold soaks up input until exhausted; catalysis with fuel amplifies to full output: restoration. Dual-rail logic. Square-root circuit, 130 strands, hours (Qian and Winfree 2011). Six walls: leak grows with gate count; finite orthogonal sequence space; concentration per species falls as species rise, so speed falls; strand quality and cost; single use; hard to observe. Routes round each: leakless design, localisation, enzymes, compartments, heat recharge, learned predictors of cross-binding (BINND).
 
-### 5.8 DNA neural networks I: how a tube computes a weighted sum (core, about 8 min)
+### 5.8 DNA neural networks I: how a tube computes a weighted sum (core, about 9 min)
 
 Inputs as strands; weights as concentrations of weight molecules; sum is free because converted strands are identical; nonlinearity by threshold and amplification; negative weights need dual rail or annihilation. 2011: four neurons (Qian, Winfree, Bruck). 2018 winner-take-all (CHECKED): weighted sums per class, pairwise annihilation until one remains, restoration reports it; up to nine classes; each pattern 20 molecules chosen from 100 representing a ten by ten image; correct with up to 30 of 100 bits flipped. In machine-learning terms: a single layer, nearest-template classifier with weights computed in software by averaging.
 
@@ -243,15 +243,15 @@ Three 2025 advances, each CHECKED. Learning: Cherry and Qian, training examples 
 
 Why well-mixed is the least scalable architecture. Enzymes (polymerase-nickase-exonuclease toolbox; transcriptional genelets): sustained dynamics and sharp thresholds; Okumura 2022 (CHECKED: majority on ten bits, two-layer network, cell-sized droplets). Localisation on origami (Chatterjee 2017): neighbours react fast, sequences reused. Compartments: droplets, gels, the dendricolloid: many small computers, lower molecule counts, noise returns. Cells: analog gene circuits (Daniel 2013), perceptrons in bacteria (Rizik 2022), protein winner-take-all in mammalian cells (Chen 2024). Biology keeps tens of thousands of species apart with recognition, location and proofreading, not base pairing alone.
 
-### 5.17 Self-assembly as computation: tiles, nucleation and equilibrium (core, about 8 min)
+### 5.17 Self-assembly as computation: tiles, nucleation and equilibrium (core, about 9 min)
 
 Tile assembly as computation (Winfree 1998); Woods 2019: one tile set, many six-bit algorithms. Nucleation as classifier (Evans 2024, CHECKED): 917 tiles, three structures, 18 images of 30 by 30 pixels, trained in silico, 150-hour anneal. Equilibrium computing (Stérin 2026, CHECKED). Common thread with Hopfield networks: the program is an energy landscape.
 
-### 5.20 DNA storage as a computer's memory (core, about 9 min)
+### 5.20 DNA storage as a computer's memory (core, about 10 min)
 
 KEYSTONE. Pipeline: encode, index, add redundancy, synthesise a pool, store, access, sequence, decode. Density about 215 petabytes per gram shown. NC State line (CHECKED for the 2024 paper): files on 50-micrometre cellulose-acetate dendricolloid particles; non-destructive reading by transcription from separate promoters; erase and replace; projected half-lives about 6,000 years at 4 Celsius and 2 million years at minus 18; RNA read by nanopore; enzymatic computation on simplified 3 by 3 chess and sudoku problems. Computing on stored data three ways: similarity search (Bee 2021: 1.6 million images, learned image-to-sequence encoding, probes as queries); parallel programs on registers (Wang 2023: data in nicks, binary counting and Rule 110, 4-bit registers, 244 strand exchanges); and designed cross-binding networks (BINND 2026). Architecture view: DNA as a memory tier with associative search built in.
 
-### 5.55 Tools of the trade: simulators, compilers and sequence design (depth, about 8 min)
+### 5.55 Tools of the trade: simulators, compilers and sequence design (depth, about 9 min)
 
 Depth. NUPACK, ViennaRNA, Primer3 (thermodynamics); Visual DSD, Peppercorn, Nuskell (enumeration and compilation); Multistrand, oxDNA (kinetics and coarse-grained dynamics); plain ODE solvers. What each answers. About 1,400 words.
 
@@ -265,15 +265,15 @@ Depth. Labs and what each is known for; the DNA computing conference, FNANO, SEE
 
 KEYSTONE. Currencies: operations, memory, precision, sequential depth, distinct addresses, time, energy, money. What chemistry offers: a micromole is six times ten to the seventeenth molecules; a bimolecular step takes one over (rate constant times concentration); three to five bits per concentration; few distinct interacting species; cheap events but many copies. The dilution law: total concentration is capped, so concentration per species falls as species are added and every reaction slows in proportion. A well-mixed analog matrix with a million weights would need a million species at picomolar each, hours per step. The alternative: sequence as data, one instruction applied to all molecules. Throughput arithmetic: ten to the fifteenth molecules stepped once an hour is far below one accelerator; but enzymes turn over hundreds of times a second each, so raw molecular throughput can be astronomical. Conclusion: throughput is not the bottleneck; organisation is: addressing, precision, depth, and getting data in and out. Five places DNA could win.
 
-### 6.2 The design space: seven routes to molecular AI (core, about 10 min)
+### 6.2 The design space: seven routes to molecular AI (core, about 11 min)
 
 KEYSTONE. Seven routes, each with what is shown, what binds, the tenfold levers. A: train in software, run in chemistry. B: hybrid training with the tube in the loop. C: learning rules in chemistry. D: storage-centred associative computing. E: evolution and selection as learning. F: equilibrium and energy-landscape computing. G: spatial, compartmentalised and enzymatic hardware underneath all the others. The general idea that molecular parallelism favours wide, shallow computation, stated as a hypothesis with its addressing problem. The hybrid machine: electronic controller, molecular co-processor.
 
-### 6.4 The interface and the clock (core, about 7 min)
+### 6.4 The interface and the clock (core, about 8 min)
 
 Budget for input and output: synthesis (cost per base, days), enzymatic synthesis, premade libraries assembled combinatorially, epigenetic writing (2024: 350 bits per reaction); dispensing; reading by fluorescence, sequencing, nanopore. The clock: stepped protocols, thermal cycling, microfluidics; cycle times of minutes. Design consequences: few fat steps, sparse read-out, state kept in molecules, the robot as part of the computer. A cost model: dollars per cycle plus dollars per molecule-operation.
 
-### 6.5 Open problems, and how to choose yours (core, about 8 min)
+### 6.5 Open problems, and how to choose yours (core, about 9 min)
 
 KEYSTONE. Ten open problems with what a result looks like: cross-binding prediction at scale; reusable clocked circuits for hundreds of cycles; error-driven learning in vitro; automated hybrid training loops; AI primitives inside storage; calibrated analog sums to five or six bits; a compiler from a trained network to strands with cost estimates; benchmarks and metrics; addressable compartment arrays; equilibrium computing for sampling and optimisation. Choosing: importance, tractability, your edge (kinetics, transport, reactor thinking, scale-up, automation, process economics); prefer problems where a negative result teaches; build the measurement first; set kill criteria.
 
@@ -281,6 +281,6 @@ KEYSTONE. Ten open problems with what a result looks like: cross-binding predict
 
 Capstone. Two pages: one architecture from lesson 6.2, the workload it targets, a resource estimate using the scorecard, the first experiment, three kill criteria. Then a fresh Claude session reviews it as a sceptical computer architect.
 
-### 6.8 What would change my mind: milestones and kill criteria (depth, about 9 min)
+### 6.8 What would change my mind: milestones and kill criteria (depth, about 10 min)
 
 Depth. Setting numerical milestones and kill criteria in advance; examples for three of the ten problems. About 1,400 words.

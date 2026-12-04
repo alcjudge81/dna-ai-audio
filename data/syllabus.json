@@ -1373,7 +1373,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Directing Claude to build a model",
-     "mins": 8,
+     "mins": 9,
      "sum": "What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.",
      "pairs": null,
      "script": true,
@@ -1621,11 +1621,11 @@
      "kind": "review",
      "track": "core",
      "title": "Phase 4 review",
-     "mins": 11,
+     "mins": 10,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (the BINND design review, the project workflow, training scripts, sequence-to-function models and directing Claude), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   },
@@ -1725,7 +1725,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Digital circuits in a test tube, and the scaling wall",
-     "mins": 7,
+     "mins": 8,
      "sum": "How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.",
      "pairs": null,
      "script": true,
@@ -1760,7 +1760,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "DNA neural networks I: how a tube computes a weighted sum",
-     "mins": 8,
+     "mins": 9,
      "sum": "Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.",
      "pairs": null,
      "script": true,
@@ -1962,7 +1962,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Self-assembly as computation: tiles, nucleation and equilibrium",
-     "mins": 8,
+     "mins": 9,
      "sum": "Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.",
      "pairs": null,
      "script": true,
@@ -2031,7 +2031,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "DNA storage as a computer's memory",
-     "mins": 9,
+     "mins": 10,
      "sum": "Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.",
      "pairs": null,
      "script": true,
@@ -2910,7 +2910,7 @@
      "kind": "lesson",
      "track": "depth",
      "title": "Tools of the trade: simulators, compilers and sequence design",
-     "mins": 8,
+     "mins": 9,
      "sum": "What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.",
      "pairs": "1.7",
      "script": true,
@@ -3007,7 +3007,7 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (strand displacement, chemical programs, circuits, DNA neural networks, learning, surfaces, self-assembly and storage), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   },
@@ -3032,7 +3032,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "The design space: seven routes to molecular AI",
-     "mins": 10,
+     "mins": 11,
      "sum": "Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.",
      "pairs": null,
      "script": true,
@@ -3072,7 +3072,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "The interface and the clock",
-     "mins": 7,
+     "mins": 8,
      "sum": "The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.",
      "pairs": null,
      "script": true,
@@ -3083,7 +3083,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Open problems, and how to choose yours",
-     "mins": 8,
+     "mins": 9,
      "sum": "Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.",
      "pairs": null,
      "script": true,
@@ -3134,7 +3134,7 @@
      "kind": "lesson",
      "track": "depth",
      "title": "What would change my mind: milestones and kill criteria",
-     "mins": 9,
+     "mins": 10,
      "sum": "How to set numbers in advance that would tell you a direction is working or dead.",
      "pairs": "6.5",
      "script": true,
@@ -3145,11 +3145,11 @@
      "kind": "review",
      "track": "core",
      "title": "Phase 6 review",
-     "mins": 12,
+     "mins": 11,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   }
