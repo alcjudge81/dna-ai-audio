@@ -73,3 +73,19 @@
 \bPetrovici\b	Petrovichee
 # Xiong from Pinyin (x = sh, iong = yoong).
 \bXiong\b	Shee-oong
+# 4 Dec 2026, audit of the names in lead-ins (never checked before). Each fixed only where Kokoro was clearly off, from:
+# Gleick: Wikipedia, James Gleick, /ɡlɪk/ (cited to an interview). ACS: initials of the American Chemical Society.
+# Hjelmfelt: Scandinavian spelling, hj = y. Courbariaux, Scellier: French spelling (-aux = o, -ier = yay).
+# Aguirre, Pérez-Mercader, Noheda: Spanish spelling (gui = gee, final syllable stressed after r, h silent).
+# Gaute (Einevoll): Norwegian spelling, au = ow, final e said. BrainScaleS: the project's name, read as "Brain Scales".
+# Left as Kokoro says them, with no source to go on: Bengio, Ceze, Momeni, Ananthaswamy, Brihadiswaran, Angenent-Mari, Kempes.
+\bGleick\b	Glick
+\bACS\b	A-C-S
+\bHjelmfelt\b	Yelmfelt
+\bCourbariaux\b	Coor-bar-yo
+\bScellier\b	Sel-yay
+\bAguirre\b	Ah-gheer-eh
+\bPérez-Mercader\b	Pérez Merka-dair
+\bNoheda\b	No-eh-da
+\bGaute\b	Gow-teh
+\bBrainScaleS\b	Brain Scales

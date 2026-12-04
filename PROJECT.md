@@ -121,7 +121,10 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    REVIEWS: every closing question that no later quick recall on the core path answers, minus any the next phase's first lesson
    asks, then two to four from earlier phases, then the phase goal; depth-lesson questions last, as optional; answers use only
    what the lessons say. 6.9 also closes the course: after the phase goal it asks for the six abilities from 0.1.
-   Lead-in names: TO DO. The names spoken in lead-ins were never pronunciation-audited; check them as in item 7.
+   Lead-in names: DONE 4 Dec. All 222 capitalised words in lead-ins that no lesson uses were checked against Kokoro's phonemes.
+   Fixed from the sources named in `lexicon.tsv`: Gleick, ACS, Hjelmfelt, Courbariaux, Scellier, Aguirre, Pérez-Mercader,
+   Noheda, Gaute (Einevoll) and BrainScaleS (10 lead-ins re-render). Left as Kokoro says them for want of a source, unless Alex
+   gives the pronunciation: Bengio, Ceze, Momeni, Ananthaswamy, Brihadiswaran, Angenent-Mari, Kempes.
    Re-render: IN PROGRESS. Every lesson's spoken text changed, so all 50 lessons re-render, then the reviews.
 
 ## Rules

@@ -234,11 +234,11 @@
      "kind": "review",
      "track": "core",
      "title": "Phase 1 review",
-     "mins": 11,
+     "mins": 12,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (gates, memory and time, the memory hierarchy, what can be computed, abstraction, information and reliable computing), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": false
+     "audio": true
     }
    ]
   },
