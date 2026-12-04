@@ -101,7 +101,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "What can be computed, and at what cost",
-     "mins": 8,
+     "mins": 9,
      "sum": "Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.",
      "pairs": null,
      "script": true,
@@ -131,7 +131,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Abstraction: building with billions of parts",
-     "mins": 8,
+     "mins": 9,
      "sum": "How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.",
      "pairs": null,
      "script": true,
@@ -228,6 +228,17 @@
      "pairs": "1.4",
      "pick": false,
      "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+    },
+    {
+     "id": "1.14",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 1 review",
+     "mins": 11,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (gates, memory and time, the memory hierarchy, what can be computed, abstraction, information and reliable computing), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": true,
+     "audio": false
     }
    ]
   },
@@ -655,6 +666,17 @@
      "pairs": "2.4",
      "pick": false,
      "note": null
+    },
+    {
+     "id": "2.21",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 2 review",
+     "mins": 11,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (analog machines, the price of precision, in-memory computing, mortal computation, energy, converters and the scorecard), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": true,
+     "audio": false
     }
    ]
   },
@@ -1206,6 +1228,17 @@
      "pairs": "3.4",
      "pick": false,
      "note": null
+    },
+    {
+     "id": "3.29",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 3 review",
+     "mins": 15,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (networks, backpropagation, training, convolution, attention, foundation models, compute, precision and learning rules), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": true,
+     "audio": false
     }
    ]
   },
@@ -1582,6 +1615,17 @@
      "pairs": "4.5",
      "pick": false,
      "note": null
+    },
+    {
+     "id": "4.21",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 4 review",
+     "mins": 11,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (the BINND design review, the project workflow, training scripts, sequence-to-function models and directing Claude), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": false,
+     "audio": false
     }
    ]
   },
@@ -2953,6 +2997,17 @@
      "pairs": "5.6",
      "pick": false,
      "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+    },
+    {
+     "id": "5.60",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 5 review",
+     "mins": 15,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (strand displacement, chemical programs, circuits, DNA neural networks, learning, surfaces, self-assembly and storage), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": false,
+     "audio": false
     }
    ]
   },
@@ -3084,6 +3139,17 @@
      "pairs": "6.5",
      "script": true,
      "audio": true
+    },
+    {
+     "id": "6.9",
+     "kind": "review",
+     "track": "core",
+     "title": "Phase 6 review",
+     "mins": 12,
+     "pairs": null,
+     "sum": "The phase's closing questions that no later lesson answers (sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
+     "script": false,
+     "audio": false
     }
    ]
   }

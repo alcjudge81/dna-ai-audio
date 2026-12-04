@@ -1,0 +1,119 @@
+# 2.21 Phase 2 review
+
+This is the review for phase two, on analog, digital and the physics of computation: the closing questions still open, three from phase one, and the phase goal. Answer each one out loud in the silence, then listen for the answer and the lesson it came from.
+
+[B] Lesson two point one, on analog computers. What two kinds of scaling did an analog programmer do, and what do they become in a tube?
+
+[think]
+
+Magnitude scaling, so that each variable's largest value fills most of the machine's range, and time scaling, so that an hour-long start-up runs in a second, or a fast process slows down enough to watch. In a tube, magnitude scaling becomes the choice of concentration ranges: too low, and everything is slow and noisy; too high, and you run out of room. Time scaling becomes the choice of rate constants and concentrations.
+
+[B] Name two weaknesses of analog computers.
+
+[think]
+
+The lesson listed four. Three to four digits of precision at best. Drift, as components warm up and age. Set-up labour, rewiring and rescaling for every new problem. And limited dynamic range. A reaction network inherits all four.
+
+[B] Lesson two point two, on the price of precision. Why does halving the noise relative to the signal cost four times the energy?
+
+[think]
+
+Thermal noise has a fixed power, set by the temperature, so the only way to halve the blur is to double the signal. Power goes as the square of amplitude, so twice the signal costs four times the power. In a noise-limited analog system, each extra bit costs four times the energy.
+
+[B] In ten microlitres at one nanomolar, is counting noise your problem, and if not, what is?
+
+[think]
+
+No. That is about six billion molecules, so counting noise is about one part in eighty thousand, sixteen bits' worth. Your problem is systematic error: pipetting, concentrations off by five or ten percent, truncated strands, rate constants that models only partly predict, and leak. Together they hold a bulk DNA signal to three to five bits, and you improve it by calibrating and restoring, not by adding molecules.
+
+[B] Lesson two point four, on analog's return. In the grid of wires, what plays the part of the input, the weight, and the output?
+
+[think]
+
+The inputs are voltages on the horizontal wires. Each weight is the conductance at a crossing, so Ohm's law does the multiplying. The output is the current collected at the bottom of each vertical wire, where Kirchhoff's law does the adding. The whole matrix times the vector happens in one step, inside the memory.
+
+[B] Which of the four invoices is the largest, and why?
+
+[think]
+
+The edges. The grid is analog, but the rest of the computer is digital, so every input needs a converter in and every output a converter back. Those converters take most of the chip's area and most of its energy.
+
+[B] Translate each of the four into its test tube equivalent.
+
+[think]
+
+Device variability becomes pipetting error and strand quality. Drift becomes degradation and leak. The limited number of levels is your three to five bits. And the expensive border crossings are synthesis on the way in and sequencing on the way out.
+
+[B] Lesson two point five, on mortal computation. What do we pay for the ability to copy a program between machines?
+
+[think]
+
+Precision and power. For one program to behave identically on a billion chips, every transistor must behave as designed, which takes extreme precision in manufacturing and signals driven far above the noise. Hinton's answer was that we pay with almost all the energy a computer uses.
+
+[B] In physics-aware training, what does the real system do, and what does the software model do?
+
+[think]
+
+The real system runs each input forward, and you measure what really comes out, every imperfection included. The software model is used only to work out how to adjust the parameters. It need not be exact, because the real system corrects the picture on every pass.
+
+[B] Lesson two point seven, on the energy of computing. Why does erasing a bit cost energy, when computing with it need not?
+
+[think]
+
+Erasing forces something that could be in either of two states into one. That squeezes out a little disorder, and the second law sends it out as heat: at least k T times the natural log of two, about three zeptojoules. Bennett saw that a computation that throws nothing away, so that every step could run backwards, has no minimum cost. The price is speed.
+
+[B] A strand displacement step costs about twenty k T, and a graphics processor operation costs hundreds of millions. Why is a test tube gate still the more expensive of the two?
+
+[think]
+
+Because a gate in a tube is not one molecule. At a hundred nanomolar in twenty microlitres, about a million million copies all react to carry the same single bit. That comes to about ten to the minus seven joules per logical operation, against ten to the minus twelve for the graphics processor: a hundred thousand times worse.
+
+[B] Lesson two point nine, on converters and clocks. Why does each extra bit of converter resolution cost so much?
+
+[think]
+
+Because the number of levels a converter must produce or tell apart doubles with every bit: two hundred and fifty-six at eight bits, four thousand and ninety-six at twelve. As a rough rule, each extra bit doubles to quadruples the converter's cost, in energy, in area, or in time.
+
+[B] State the three design rules that follow from slow converters.
+
+[think]
+
+Few, fat steps: make every tick do as much work as possible. Read rarely: at the end, or at a few chosen checkpoints. And keep the state in the molecules between steps, instead of reading the tube out, computing the next move on a laptop, and writing it back.
+
+[B] Lesson two point ten, the scorecard. Name the four families, and how many questions sit in each.
+
+[think]
+
+Signal, with four questions. Wiring, with one. Budget, with five. And living with the machine, with three. Four, one, five, three: thirteen in all.
+
+[B] Pick one weak row for DNA and say whether it is physics or engineering, and why.
+
+[think]
+
+The lesson gave four verdicts. Time per reaction at a given concentration is physics, because you cannot hurry diffusion, but concentration is a choice, and tethering raises it thousands of times. Energy per molecular event is physics, and excellent, while energy per useful operation is engineering. Running only once was engineering, and began to fall in twenty twenty-five. And the cost and delay of writing and reading are engineering, falling because the whole of genomics wants them cheaper.
+
+[B] Three from phase one, to keep them fresh. From lesson one point one: in one sentence, what does gain buy you?
+
+[think]
+
+Restoration. A gate with gain turns a sloppy input into a clean, full-strength output, so errors are wiped out at every step instead of piling up.
+
+[B] From lesson one point four: what is the von Neumann bottleneck?
+
+[think]
+
+Moving data between memory and processor costs more time and energy than the arithmetic itself. You met it again in lesson two point four, as the reason analog chips compute inside the memory.
+
+[B] From lesson one point eight: how many bits does a concentration known to plus or minus five percent carry?
+
+[think]
+
+A little over three. That is about ten levels you can tell apart, and the logarithm to base two of ten is about three point three. Lesson two point two widened it to three to five bits for a bulk DNA signal.
+
+[B] And the goal of phase two. Put numbers on the trade between analog and digital computing, and on what a computation costs in energy and time.
+
+[think]
+
+Precision first. Each extra bit costs an analog machine four times the energy, and a digital machine just one more wire, so the curves cross at around six to eight bits, and a bulk DNA signal holds three to five. Energy: a floor of about one k T per erased bit, ten to twenty k T for a strand displacement step, about ten thousand k T for a transistor switching, about ten to the minus twelve joules for a graphics processor operation, and about ten to the minus seven for a gate in a bulk tube. Time: a transistor switches in trillionths of a second, while a tube takes minutes to hours per step and minutes to days for every crossing in or out, which is why molecular designs use few, fat steps and read rarely.
+
+That is phase two. Phase three follows an AI model from data to trained weights to predictions.

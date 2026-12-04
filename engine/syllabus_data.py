@@ -23,6 +23,11 @@ def mlg(n):     return [web("Machine Learning Guide in Apple Podcasts", APPLE_ML
 
 def lesson(id, title, mins, sum, track="core", pairs=None):
     return {"id": id, "kind": "lesson", "track": track, "title": title, "mins": mins, "sum": sum, "pairs": pairs}
+def review(id, n, mins, topics):
+    # The last episode of each phase: its open closing questions, a few from earlier phases and the phase goal, each with a pause to answer aloud.
+    return {"id": id, "kind": "review", "track": "core", "title": f"Phase {n} review", "mins": mins, "pairs": None,
+            "sum": f"The phase's closing questions that no later lesson answers ({topics}), then a few from earlier phases "
+                   "and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last."}
 def ext(id, kind, title, source, mins, why, links, track="core", pairs=None, pick=False, note=None):
     return {"id": id, "kind": kind, "track": track, "title": title, "source": source, "mins": mins,
             "why": why, "links": links, "pairs": pairs, "pick": pick, "note": note}
@@ -75,6 +80,7 @@ PHASES = [
    ext("1.13", "video", "Crash Course Computer Science, episodes 1 to 9", "Crash Course on YouTube", 100,
        "An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.",
        [web("Playlist on YouTube (episodes 1 to 9 come first)", "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo", "opened", "25 Nov")], track="depth", pairs="1.4", note=YT_NOTE),
+   review("1.14", 1, 11, "gates, memory and time, the memory hierarchy, what can be computed, abstraction, information and reliable computing"),
   ]},
 
  {"n": 2, "title": "Analog, digital and the physics of computation",
@@ -138,6 +144,7 @@ PHASES = [
    ext("2.20", "podcast", "Bringing AI to the edge with analog computing", "Industrial IoT Spotlight, episode 185, August 2023, with Dave Fick, co-founder and CEO of Mythic", 45,
        "A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.",
        [web("Episode in Apple Podcasts", "https://podcasts.apple.com/us/podcast/ep-185-bringing-ai-to-the-edge-with-analog-computing/id1779886546?i=1000677060431", "opened", "1 Dec")], track="depth", pairs="2.4"),
+   review("2.21", 2, 11, "analog machines, the price of precision, in-memory computing, mortal computation, energy, converters and the scorecard"),
   ]},
 
  {"n": 3, "title": "How AI models are built, trained and run",
@@ -205,6 +212,7 @@ PHASES = [
    ext("3.28", "video", "Neural networks series", "3Blue1Brown on YouTube", 120,
        "The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.",
        [web("Playlist on YouTube", "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", "opened", "25 Nov"), web("Lessons on 3blue1brown.com", "https://www.3blue1brown.com/topics/neural-networks", "opened", "25 Nov")], track="depth", pairs="3.4"),
+   review("3.29", 3, 15, "networks, backpropagation, training, convolution, attention, foundation models, compute, precision and learning rules"),
   ]},
 
  {"n": 4, "title": "Building models like BINND, with Claude",
@@ -252,6 +260,7 @@ PHASES = [
    ext("4.20", "podcast", "MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter", "Machine Learning Guide, applied series. 18, 27 and 17 minutes", 62,
        "Short episodes on the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.",
        [web("Machine Learning Guide in Apple Podcasts", APPLE_MLG, "indexed")], track="depth", pairs="4.5"),
+   review("4.21", 4, 11, "the BINND design review, the project workflow, training scripts, sequence-to-function models and directing Claude"),
   ]},
 
  {"n": 5, "title": "Molecular computing: the field",
@@ -456,6 +465,7 @@ PHASES = [
    ext("5.59", "video", "Department seminar: Lulu Qian", "Imperial College London Bioengineering seminar, December 2020, on YouTube", 64,
        "Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.",
        [web("Video on YouTube", "https://www.youtube.com/watch?v=phAhRHppvHE", "opened", "1 Dec")], track="depth", pairs="5.6", note=YT_NOTE),
+   review("5.60", 5, 15, "strand displacement, chemical programs, circuits, DNA neural networks, learning, surfaces, self-assembly and storage"),
   ]},
 
  {"n": 6, "title": "Toward AI in DNA",
@@ -475,5 +485,6 @@ PHASES = [
        [web("Part 1 in Apple Podcasts", "https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717563314", "opened"),
         web("Part 2 in Apple Podcasts", "https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717567584", "opened")], track="depth", pairs="6.5"),
    lesson("6.8", "What would change my mind: milestones and kill criteria", 12, "How to set numbers in advance that would tell you a direction is working or dead.", track="depth", pairs="6.5"),
+   review("6.9", 6, 12, "sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course"),
   ]},
 ]

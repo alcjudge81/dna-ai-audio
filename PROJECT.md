@@ -61,6 +61,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    Conventions used, worth keeping for the lead-ins and any rewrite:
    Length matches scripts 1.1 and 5.10 at Alex's request: about 1,200 to 1,700 words, the range of the 21 earlier scripts, shorter than STYLE's.
    Quick recall answers the previous lesson in syllabus order; a core lesson after a depth lesson recalls the previous core lesson.
+   Since 4 December 2026 the phase review (item 8) answers every closing question that no later quick recall answers.
    Facts used beyond a brief, and how each was checked, are listed in the commit message that added the script.
 3. **Lead-ins**: for every item that is not a lesson or a lab, write `scripts/<id>.txt` of 60 to 120 words: say what it is and who made
    it, then the item's `why` text, then where the link is ('in this episode's notes and in the course hub'). For papers add the
@@ -70,8 +71,8 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    1 Dec 2026, at Alex's request so the feed alone covers the course: each paper's NotebookLM prompt (the same preamble plus
    focus as the hub's Copy prompt button) is now in its episode notes, and the seven desk labs (4.9 to 4.13, 4.15, 6.6) have
    spoken lead-ins of 100 to 120 words from their syllabus entry and `PROMPT.md`: what you build, how long, the question to
-   answer at the end, and to paste the prompt file into Claude Code (4.9 also gives the one-time setup). WRITTEN, NOT YET
-   RENDERED: render them in a render thread; the feed picks them up in syllabus order, after the lesson block they belong to.
+   answer at the end, and to paste the prompt file into Claude Code (4.9 also gives the one-time setup). Rendered on
+   1 December 2026; the feed places them in syllabus order, after the lesson block they belong to.
 4. **Direct links**: DONE on 25 November 2026. All eleven items (1.12, 1.13, 2.13, 2.14, 3.19, 3.24, 3.26, 3.27, 3.28, 5.37,
    5.57) now have direct links, each opened in a browser that day and marked `"opened", "25 Nov"`; no `search` links remain.
    New links must still be verified by opening the page; never add a link from memory.
@@ -106,6 +107,22 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    Majikes, Buterez, Zibo, Erlich. Karishma Matange (first author of BINND) is a woman; checked 1 Dec 2026 that no script,
    brief or syllabus entry gives her a wrong first name or pronoun.
    A spoken sample of the fixes is in project files, pronunciation/fixed-names-sample-2026-11-30.mp3.
+8. **Course improvements from the 1 December review**, which Alex approved on 4 December 2026.
+   Thinking pauses: DONE 4 Dec. A `[think]` line in a script is 6.5 s of silence (about 7 s with the paragraph gap, under 6 s
+   at 1.25x). Every lesson but 0.1 has one after its quick recall question and one after each closing question, each closing
+   question now its own `[B]` paragraph. 0.1 explains the pauses, asks the listener to answer aloud, and to switch off any
+   silence trimming in their podcast app. The hub's script view hides `[think]` lines.
+   Fixes: DONE 4 Dec. 5.2's half-time rule (with both reactants at the same concentration, half-time = 1 / (rate constant x
+   concentration): 10 s at 10 nM, about 17 minutes at 1 nM, as 6.1 says; the 0.69 form holds only with one reactant in large
+   excess) and its brief; 5.10's bits figure (four to five bits, by 1.8's rule); "this year" and similar phrases in
+   0.1, 2.7, 5.1, 5.17 and 5.56 now name the year.
+   Phase reviews: WRITTEN for phases 1 to 3 (1.14, 2.21, 3.29); phases 4 to 6 (4.21, 5.60, 6.9) to follow. One per phase, kind
+   `review` (helper `review()` in `syllabus_data.py`), the last episode of its phase in the feed. Rules in `STYLE` under PHASE
+   REVIEWS: every closing question that no later quick recall on the core path answers, minus any the next phase's first lesson
+   asks, then two to four from earlier phases, then the phase goal; depth-lesson questions last, as optional; answers use only
+   what the lessons say.
+   Lead-in names: TO DO. The names spoken in lead-ins were never pronunciation-audited; check them as in item 7.
+   Re-render: IN PROGRESS. Every lesson's spoken text changed, so all 50 lessons re-render, then the reviews.
 
 ## Rules
 
@@ -113,7 +130,8 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
   lessons: within each phase, lessons, labs and core items keep syllabus order. Each depth item that is not a lesson moves up to
   just after the block of the item named in its `pairs` (that lesson plus the core items after it, before the next core lesson).
   A depth item paired with a lesson in another phase stays at the end of its own phase, and depth lessons stay where the syllabus
-  puts them, because their quick recall answers the lesson before them in syllabus order. Season = phase (phases 0 and 1 share
+  puts them, because their quick recall answers the lesson before them in syllabus order. A phase review always comes last in
+  its phase, after any depth lessons, because it asks their questions too. Season = phase (phases 0 and 1 share
   season 1); episode number = listening position in the season; pubDates follow the same order. GUIDs never change, so a
   reorder never re-downloads anything. Since 4 December 2026 (Alex saw "Episode 7" titled "1.13" and read it as misnumbered),
   feed titles carry no syllabus id: the episode number is the only number in the title, and the notes open with

@@ -14,10 +14,10 @@
 <item>
 <title>The map</title>
 <description>Syllabus item 0.1 (core lesson). What the course builds and in what order, and the three questions to ask of any computer: what carries the signal, how it is kept clean, and what limits its size.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.1.mp3" length="2054964" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.1.mp3" length="2180244" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-0.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:01:00 +0000</pubDate>
-<itunes:duration>342</itunes:duration>
+<itunes:duration>363</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -37,10 +37,10 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <item>
 <title>Bits, gates and the digital abstraction</title>
 <description>Syllabus item 1.1 (core lesson). What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3207140" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3364244" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:03:00 +0000</pubDate>
-<itunes:duration>534</itunes:duration>
+<itunes:duration>561</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -48,10 +48,10 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <item>
 <title>State, memory and time</title>
 <description>Syllabus item 1.2 (core lesson). How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3787299" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3939075" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:04:00 +0000</pubDate>
-<itunes:duration>631</itunes:duration>
+<itunes:duration>656</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -71,10 +71,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <item>
 <title>The stored-program machine and the memory hierarchy</title>
 <description>Syllabus item 1.4 (core lesson). How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.4.mp3" length="2876816" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.4.mp3" length="3027296" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:06:00 +0000</pubDate>
-<itunes:duration>479</itunes:duration>
+<itunes:duration>504</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -94,10 +94,10 @@ Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playli
 <item>
 <title>What can be computed, and at what cost</title>
 <description>Syllabus item 1.5 (core lesson). Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2981779" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="3135859" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:08:00 +0000</pubDate>
-<itunes:duration>497</itunes:duration>
+<itunes:duration>523</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -129,10 +129,10 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <item>
 <title>Abstraction: building with billions of parts</title>
 <description>Syllabus item 1.7 (core lesson). How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.7.mp3" length="2941177" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.7.mp3" length="3090361" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:11:00 +0000</pubDate>
-<itunes:duration>490</itunes:duration>
+<itunes:duration>515</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>11</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>

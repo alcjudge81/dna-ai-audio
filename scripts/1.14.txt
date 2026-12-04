@@ -1,0 +1,123 @@
+# 1.14 Phase 1 review
+
+This is the review for phase one: every closing question that no lesson has answered yet, then one from the map and the phase goal. Answer each one out loud in the silence, and then I will give the answer and the lesson it came from.
+
+[B] Lesson one point one, on bits and gates. Why can no linear device, however precise, serve as a logic gate?
+
+[think]
+
+Because a linear device can only scale and add, and a chain of a thousand of them still only scales and adds. An AND gate has to stay at nothing until both inputs are present, and that takes a bend in the response: a threshold, like a relief valve that does nothing, and nothing, and then opens.
+
+[B] Of the five tests a logic family must pass, which does a DNA gate pass least well, and what are the two names for its failures?
+
+[think]
+
+Isolation, the test of keeping to itself. Leak is a gate releasing its output when no input is present. Crosstalk is strands with partly matching sequences sticking to the wrong partners. A solution has no insulation: every molecule can meet every other.
+
+[B] Lesson one point two, on memory and time. What does a latch need, besides feedback, to have two stable states, and what is the reactor version?
+
+[think]
+
+Gain. The loop's gain must be greater than one around the middle, which makes the middle unstable and pushes the system to one side or the other. The reactor version is a cooled, stirred tank running an exothermic reaction, with a low state and an ignited state. Between the ignition and extinction points, its state depends on its history, and that hysteresis is memory.
+
+[B] Name three ways to give a tube of DNA a sense of time.
+
+[think]
+
+The lesson gave five. Avoid the problem, with circuits that run forward once and are read at the end. Separate the timescales, so that fast reactions settle before slow ones matter. Make the clock external, adding one set of instruction strands at a time. Use temperature, the way thermal cycling does. Or build a chemical oscillator. Any three will do.
+
+[B] Lesson one point four, on the memory hierarchy. Put these in order from fastest to slowest: flash, DNA, main memory, cache, disk.
+
+[think]
+
+Cache, at a few nanoseconds. Main memory, at about a hundred nanoseconds. Flash, at about a hundred microseconds. A spinning disk, at about ten milliseconds. And DNA, at hours to days. Stretch a nanosecond to a second, and one access to DNA takes roughly a hundred thousand years.
+
+[B] Why does the case for computing inside storage get stronger the slower the storage is?
+
+[think]
+
+Because the trip out of storage is what computing in place saves. In silicon, the trip from main memory takes a hundred nanoseconds, so computing in memory is an optimisation. For DNA the trip takes hours, so computing where the data sit may be the only way to compute on them quickly.
+
+[B] Lesson one point five, on what can be computed. Why could Adleman's method not scale, even though a tube holds so many molecules?
+
+[think]
+
+Because he beat the exponential by making every candidate route, and paid for each one in molecules. Parallelism multiplies your power by a fixed factor, and no fixed factor beats exponential growth. Within a year, Juris Hartmanis worked out that for two hundred cities, the DNA would weigh more than the Earth.
+
+[B] A matrix a thousand by a thousand multiplies a vector. How wide is that computation, and roughly how deep?
+
+[think]
+
+A million multiplications wide, and none of them depends on another. Then each row's thousand products are added in pairs, which takes ten rounds. So about eleven stages deep: enormously wide and very shallow, the shape that suits slow molecules.
+
+[B] Lesson one point seven, on abstraction. What two properties of digital electronics let each layer hide the one below?
+
+[think]
+
+Restoration and standard interfaces. Gates that snap sloppy inputs to clean outputs stop small imperfections leaking upward. And every gate in a family speaks the same voltages and the same timing, so any output can drive any input.
+
+[B] Name one layer or tool that molecular programming has, and one thing it lacks.
+
+[think]
+
+It has the layers, from sequence to domain to gate to circuit, and tools such as the seesaw compiler and NUPACK, which designs sequences meant to pair as intended. It lacks a characterised parts library, a design-rule checker for sequence space, and cheap, pure strands. So its abstraction still leaks.
+
+[B] Lesson one point eight, on information and noise. Why does a fair coin carry one bit, and a loaded coin less?
+
+[think]
+
+A bit is the answer to a question with two equally likely answers, and that is exactly a fair toss. Load the coin to land heads nine times in ten, and you are rarely surprised by the result. Information is average surprise, which Shannon called entropy, and for that coin it comes to a little under half a bit.
+
+[B] What can a fountain code do that a repetition code cannot?
+
+[think]
+
+A repetition code sends every bit three times and takes a vote, at a third of the rate. A fountain code makes as many packets as you like, each a different mixture of the file, and any sufficient set recovers it, whichever ones arrive. That suits DNA, which loses whole strands, and DNA Fountain, in twenty seventeen, came close to the capacity of the channel.
+
+[B] Lesson one point nine, on reliable computing. What does kinetic proofreading spend, and what does it buy?
+
+[think]
+
+It spends energy, and time, on a step that cannot run backwards. It buys accuracy. A wrong partner has to survive two chances to leave, so in the ideal case the error rate is squared: one in a hundred becomes one in ten thousand, which is roughly what the ribosome achieves.
+
+[B] Name two kinds of error in DNA circuits, and a remedy for each.
+
+[think]
+
+The lesson named four: leak, crosstalk, synthesis errors and pipetting. For leak, there are thresholds that soak up small spurious signals, clamps at the ends of gates, and leakless designs in which a spurious output needs several unlikely events at once. For faulty strands from synthesis, there is purification, at a cost in money and time.
+
+[B] Now one from the map, lesson zero point one. Answer the three questions for a tube of DNA. What carries the signal, how is it kept clean, and what limits its size?
+
+[think]
+
+The concentration of a particular strand carries the signal. Keeping it clean is much harder than in a chip, and how well a design does it tells you most of what you need to know about that design. And the size is limited by how many different sequences can share a solution without sticking to each other, and by how slowly dilute molecules find one another.
+
+[B] And the goal of phase one. Explain what computation is without mentioning silicon, and say what any physical system must provide to do it.
+
+[think]
+
+Here is one version. A bit is a reliable physical distinction, and one kind of gate, copied enough times, can compute anything. To build with a device, it must be nonlinear, restore its signal, drive several successors, speak the same language in and out, and keep to itself. Add feedback with gain for memory, an agreement about when values are valid, and restoration often enough to keep errors below the threshold, and the material stops mattering: every universal computer can imitate every other.
+
+---
+
+That is the core of phase one. If you took the depth lesson on search and hashing, here are its three questions. If not, you are done, and lesson two point one is next.
+
+[B] Lesson one point eleven. Why does a hash table not slow down as it grows?
+
+[think]
+
+Because it works out where an item lives from the item itself. Feed the key through a hash function to get a box number, and go straight to that box: one look, whether you hold a thousand items or a billion. When two keys share a box, the box just holds a short list.
+
+[B] Why is nearest-neighbour search hard in many dimensions, and what is the way out?
+
+[think]
+
+In hundreds of dimensions, the number of neighbouring boxes to check grows exponentially, and nearly everything ends up about the same distance from everything else, so exact search slides back towards reading every item. The way out is to accept a close answer instead of the guaranteed best: locality-sensitive hashing, which sends similar items to the same box.
+
+[B] In the twenty twenty-one similarity search, what played the part of the hash function, and what did the comparing?
+
+[think]
+
+A neural network was the hash function. It turned images into DNA sequences, so that similar images got sequences that bind to each other. Hybridisation did the comparing, across all one point six million stored images at once.
+
+That is phase one. Phase two puts numbers on analog and digital machines, and on what a computation costs.

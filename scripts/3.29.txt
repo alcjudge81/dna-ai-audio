@@ -1,0 +1,177 @@
+# 3.29 Phase 3 review
+
+This is the review for phase three, on how AI models are built, trained and run. It is the longest review, so keep each answer to a sentence or two out loud, then listen for mine and the lesson it came from.
+
+[B] Lesson three point one, on trees and networks. Why do trees struggle with raw sequence?
+
+[think]
+
+A tree has no notion of locality or composition. It does not know that position seven sits next to position eight, or that a motif shifted along is the same motif, so it has to learn the motif separately at every position, from different examples. On raw sequence, a tree needs features made by hand, and it can never beat the features somebody thought of.
+
+[B] What does it mean to train a network end to end?
+
+[think]
+
+The whole stack is trained at once. The error at the output adjusts every layer, all the way down, so the early layers learn whatever features the final prediction needs. For that to work, every layer has to be differentiable.
+
+[B] Lesson three point two, on neurons and layers. What does softmax do to a list of logits?
+
+[think]
+
+It turns them into probabilities. Each logit is exponentiated into a positive weight, and the weights are divided by their total, so they sum to one. It has the form of a Boltzmann distribution, with each logit playing a negative energy: the highest logit gets the largest share, but every class gets some.
+
+[B] Lesson three point four, on backpropagation. Why is nudging each weight in turn hopeless, and what does backpropagation cost instead?
+
+[think]
+
+With four and a half million weights, nudging takes four and a half million runs of the network for a single step, and training takes a million steps. That is not slow. That is never. Backpropagation, the adjoint method under another name, gets every sensitivity at once for about two or three runs of the network, however many weights there are.
+
+[B] What two things must a layer have on hand to do its share of the backward pass?
+
+[think]
+
+Its input from the forward pass, on this particular example, which is why every activation has to be stored. And its own weights, run in reverse, to translate the error in its output into an error in its input.
+
+[B] Lesson three point five, on training in practice. What happens when the learning rate is too high, and when it is too low?
+
+[think]
+
+Too high, and you overshoot the valley floor, oscillate, and diverge. Too low, and training crawls or stalls. It is controller gain: too high and the loop oscillates, too low and it is sluggish.
+
+[B] What did the ASHA scheduler do for BINND's authors?
+
+[think]
+
+It made their automatic search of the settings, run with Ray Tune, efficient. It started many trial runs with different settings, checked them early, and stopped the unpromising ones, so the computing went to the few that looked good: a tournament with early elimination.
+
+[B] Lesson three point seven, on convolution. Why does sharing one filter across every position work so well for DNA?
+
+[think]
+
+Because the filter is learned once and finds its motif wherever the motif sits, with a few dozen weights instead of tens of thousands. The assumption is that a pattern means the same thing wherever it occurs, and for motifs in DNA that is mostly true.
+
+[B] How is a filter on one-hot DNA like a position weight matrix?
+
+[think]
+
+Each column of one-hot input holds a single one, so multiplying and adding just picks out one weight per position: the weight for whichever base is there. So the filter is a table of scores for A, C, G and T at each position, which is exactly a position weight matrix, except that its scores are learned by gradient descent instead of counted from aligned binding sites.
+
+[B] Lesson three point nine, on sequence models. Why can a recurrent network not make use of parallel hardware across a sequence?
+
+[think]
+
+Because recurrence is sequential. Step one hundred cannot start until step ninety-nine is finished, so a thousand tokens is a thousand steps in a row, however many arithmetic units you own. The depth equals the length of the sequence.
+
+[B] Why does the cost of attention grow with the square of the sequence length?
+
+[think]
+
+Because every position scores every other, so a sequence of length L needs L squared scores in every layer. Double the length, and the attention work goes up four times. A thousand tokens means a million scores per layer.
+
+[B] Lesson three point eleven, on pretrained models. What is the difference between fine-tuning a pretrained model and using its frozen embeddings with a small head?
+
+[think]
+
+Fine-tuning keeps training the whole model, a little, on your labelled examples, with a small learning rate. Frozen embeddings leave the model alone: you run each input through it, take its internal summary, and train only a small model on top, which may be all that a few hundred labels can afford.
+
+[B] Why might a language model trained on genomes be the wrong tool for predicting whether two twenty-base oligos bind?
+
+[think]
+
+It learned the statistics of what evolution produced and kept. A short synthetic oligo in pulldown buffer is a long way from a genome, and whether it binds depends on base pairing, salt, surfaces and the assay, not on patterns that evolution left behind. A small network trained on measured binding between synthetic strands can win, as BINND did.
+
+[B] Lesson three point fourteen, on the workload. Roughly how many arithmetic operations does a forward pass cost per parameter, and how many does training cost?
+
+[think]
+
+A forward pass costs about two per parameter for each token: one multiplication and one addition. Training costs about three times that, six per parameter per token, which for a large model comes to around ten to the twenty-fifth operations for one run.
+
+[B] Give the four lines of the workload profile, and say which one is DNA's weakness.
+
+[think]
+
+One: the work is dominated by a single operation, multiply and accumulate. Two: it is extremely wide. Three: it has irreducible depth, about a hundred layers per pass and about a million updates in sequence. Four: it is limited by memory traffic. Depth is DNA's weakness, because a chemical step takes seconds to hours.
+
+[B] Lesson three point fifteen, on precision. What does stochastic rounding do, and why does it rescue training?
+
+[think]
+
+It rounds up or down at random, with a probability set by how close the value is to each level. A change of one fortieth of a level is rounded up one time in forty. Any single step is wrong, but on average the tiny update survives, instead of rounding away to nothing.
+
+[B] Why is a concentration a good accumulator but a poor register?
+
+[think]
+
+Because molecules do not round. Add a few molecules to six billion and the total goes up by a few, so a concentration registers tiny increments and adds them up faithfully. But setting a concentration precisely in the first place, and reading it back precisely, both cost the converters of lesson two point nine.
+
+[B] Lesson three point seventeen, on learning without backpropagation. Name the three families, and one method from each.
+
+[think]
+
+Keep backpropagation but move it: train in software and deploy, or run the forward pass in the real hardware and the backward pass in a model. Replace it with local rules: the Hebbian and delta rules, energy-based learning, forward-forward, or feedback alignment. Or do without gradients altogether: perturb and select, the reservoir, or learning by remembering.
+
+[B] Which of the four demands of backpropagation does feedback alignment remove?
+
+[think]
+
+The first: that the backward path must know the forward weights exactly, which is the weight transport problem. Feedback alignment sends the error back through fixed, random connections, and the forward weights adapt to make use of them.
+
+[B] Why does perturb-and-select look hopeless on a chip and promising in a tube?
+
+[think]
+
+On a chip, one network tries one random change at a time, which is the nudge-one-weight idea again. A tube can make a million million variants, try them all at the same moment, and keep the best, which chemists already do as directed evolution. What nobody has shown is how to make it optimise a computation.
+
+[B] Two from earlier phases. From lesson two point two: where do the analog and digital cost curves cross, and how many bits does a bulk DNA signal carry?
+
+[think]
+
+They cross at around six to eight bits, which is roughly one percent accuracy. A bulk DNA signal carries three to five bits, which lesson three point fifteen found is enough for running a trained network.
+
+[B] From lesson one point five: for a substrate where each step takes minutes, which is the scarce resource, width or depth?
+
+[think]
+
+Depth. Width is nearly free in a tube. That is why the million sequential updates of training, line three of the workload profile, are the hard part for molecules.
+
+[B] And the goal of phase three. Follow a model from data to trained weights to predictions, and say what each step costs in arithmetic, memory and precision.
+
+[think]
+
+The data are split into training, validation and test sets, and the test set is used once, at the end. Training costs about six operations per parameter per example, three times a forward pass, and it must store every activation until the backward pass needs it, so it needs far more memory than prediction does. Its updates are tiny, so it needs more precision, kept with a high-precision master copy or with stochastic rounding. Predictions need only the forward pass, at eight, four or even one bit per weight, and their speed is set by memory traffic, not by arithmetic.
+
+---
+
+That is the core of phase three. If you took the depth lessons on generative models and on learning by selection, here are five more. If not, you are done.
+
+[B] Lesson three point twenty-two. What does the variational autoencoder add to a plain autoencoder, and why?
+
+[think]
+
+A second demand during training: keep the codes close to a simple, tidy distribution, usually a bell curve, as a penalty added to the loss. A plain autoencoder can scatter its codes with gaps between them, so a random code may decode to nonsense. The tidy version fills the code space smoothly, so new codes decode to plausible outputs, at a cost in sharpness.
+
+[B] Name two ways a generative model for sequences can look good and be useless.
+
+[think]
+
+The lesson gave five. It only remembers, reproducing its training sequences with small changes. It is measured on the wrong thing, plausible rather than good. It is judged by the same predictor that chose its proposals. It collapses onto a handful of outputs. And, in this field the big one, no wet-lab check.
+
+[B] Lesson three point twenty-three. What does exploration buy, and what does it cost?
+
+[think]
+
+It buys discovery. A policy that only does what currently looks best never finds anything better, so it must sometimes act against its own judgment, on purpose. Every time it explores, it gives up reward it could have collected.
+
+[B] Why do population methods clear all four demands of backpropagation, and what do they pay instead?
+
+[think]
+
+They never run anything backwards. They only ask the hardware what comes out for a given set of parameters, so nothing needs a mirror, stored activations, signed errors, or a precise tiny update to one chosen weight. They pay in evaluations: one full evaluation per variant, and an estimate that gets worse as the number of parameters grows.
+
+[B] In SELEX, what plays the part of the population, the evaluation, and the copying of winners?
+
+[think]
+
+The library of strands is the population. Exposing them to the target and washing away what does not stick is the evaluation. Amplifying what stuck is the copying of winners, and mutation during amplification is the random change.
+
+That is phase three. Phase four puts you to work on a model like BINND, with Claude as your pair of hands.
