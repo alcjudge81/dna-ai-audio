@@ -4,7 +4,7 @@
 <title>DNA Computing Audio Course</title>
 <link>https://alcjudge81.github.io/dna-ai-audio/</link>
 <language>en-us</language>
-<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Episodes are numbered in listening order; the number at the start of each title is its place in the syllabus.</description>
+<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Episodes are numbered in listening order. Each episode's notes give its syllabus item number, which the spoken audio and the course hub use.</description>
 <itunes:author>DNA Computing Audio Course</itunes:author>
 <itunes:type>serial</itunes:type>
 <itunes:explicit>false</itunes:explicit>
@@ -12,8 +12,8 @@
 <itunes:category text="Education"/>
 <itunes:block>Yes</itunes:block>
 <item>
-<title>0.1 The map</title>
-<description>What the course builds and in what order, and the three questions to ask of any computer: what carries the signal, how it is kept clean, and what limits its size.</description>
+<title>The map</title>
+<description>Syllabus item 0.1 (core lesson). What the course builds and in what order, and the three questions to ask of any computer: what carries the signal, how it is kept clean, and what limits its size.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.1.mp3" length="2054964" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-0.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:01:00 +0000</pubDate>
@@ -23,8 +23,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>0.2 Using DNA To Boost Digital Data Storage And Processing</title>
-<description>Your own lab's store-and-compute work explained to a general audience. Listen for each claim about density, speed and energy, and note which ones you could not yet defend with numbers. Phases 2 and 6 are where you learn to.
+<title>Using DNA To Boost Digital Data Storage And Processing</title>
+<description>Syllabus item 0.2 (core podcast). Your own lab's store-and-compute work explained to a general audience. Listen for each claim about density, speed and energy, and note which ones you could not yet defend with numbers. Phases 2 and 6 are where you learn to.
 Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data-storage-processing/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/0.2.mp3" length="221747" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-0.2</guid>
@@ -35,8 +35,8 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.1 Bits, gates and the digital abstraction</title>
-<description>What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.</description>
+<title>Bits, gates and the digital abstraction</title>
+<description>Syllabus item 1.1 (core lesson). What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3207140" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:03:00 +0000</pubDate>
@@ -46,8 +46,8 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.2 State, memory and time</title>
-<description>How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.</description>
+<title>State, memory and time</title>
+<description>Syllabus item 1.2 (core lesson). How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3787299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:04:00 +0000</pubDate>
@@ -57,8 +57,8 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.3 The Pattern on the Stone, chapters 1 to 4</title>
-<description>Hillis builds logic from sticks, string and water valves before he mentions electronics, which is exactly the habit of mind you need. These chapters cover Boolean logic, universal building blocks, programming and Turing machines. Listen for his argument that the physical parts stop mattering once they are reliable switches, then ask which of his assumptions a test tube breaks.
+<title>The Pattern on the Stone, chapters 1 to 4</title>
+<description>Syllabus item 1.3 (core audiobook). Hillis builds logic from sticks, string and water valves before he mentions electronics, which is exactly the habit of mind you need. These chapters cover Boolean logic, universal building blocks, programming and Turing machines. Listen for his argument that the physical parts stop mattering once they are reliable switches, then ask which of his assumptions a test tube breaks.
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-stone/2709094/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.3.mp3" length="285094" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.3</guid>
@@ -69,8 +69,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.4 The stored-program machine and the memory hierarchy</title>
-<description>How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.</description>
+<title>The stored-program machine and the memory hierarchy</title>
+<description>Syllabus item 1.4 (core lesson). How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.4.mp3" length="2876816" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:06:00 +0000</pubDate>
@@ -80,8 +80,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.13 Crash Course Computer Science, episodes 1 to 9</title>
-<description>An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.
+<title>Crash Course Computer Science, episodes 1 to 9</title>
+<description>Syllabus item 1.13 (depth video). An animated walk from relays and transistors up to a working processor. The pictures carry more here than in most items, so keep it for a time when you can watch.
 Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.13.mp3" length="246365" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.13</guid>
@@ -92,8 +92,8 @@ Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playli
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.5 What can be computed, and at what cost</title>
-<description>Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
+<title>What can be computed, and at what cost</title>
+<description>Syllabus item 1.5 (core lesson). Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.5.mp3" length="2981779" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:08:00 +0000</pubDate>
@@ -103,8 +103,8 @@ Playlist on YouTube (episodes 1 to 9 come first): https://www.youtube.com/playli
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.6 The Pattern on the Stone, chapters 5 to 9</title>
-<description>Algorithms and heuristics, memory and codes, parallel computers, machines that learn, and evolution as an engineering method. Hillis built one of the first massively parallel machines, so his chapter on parallelism is the one to hear twice: it is the honest version of the argument you will make for molecules.
+<title>The Pattern on the Stone, chapters 5 to 9</title>
+<description>Syllabus item 1.6 (core audiobook). Algorithms and heuristics, memory and codes, parallel computers, machines that learn, and evolution as an engineering method. Hillis built one of the first massively parallel machines, so his chapter on parallelism is the one to hear twice: it is the honest version of the argument you will make for molecules.
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-stone/2709094/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.6.mp3" length="273430" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.6</guid>
@@ -115,8 +115,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.10 In Our Time: P v NP</title>
-<description>Three mathematicians explain polynomial and exponential time to a non-specialist host, slowly and well. Worth it if lesson 1.5 left the difference between finding an answer and checking one feeling abstract.
+<title>In Our Time: P v NP</title>
+<description>Syllabus item 1.10 (depth podcast). Three mathematicians explain polynomial and exponential time to a non-specialist host, slowly and well. Worth it if lesson 1.5 left the difference between finding an answer and checking one feeling abstract.
 Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.10.mp3" length="254978" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.10</guid>
@@ -127,8 +127,8 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.7 Abstraction: building with billions of parts</title>
-<description>How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.</description>
+<title>Abstraction: building with billions of parts</title>
+<description>Syllabus item 1.7 (core lesson). How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.7.mp3" length="2941177" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:11:00 +0000</pubDate>
@@ -138,8 +138,8 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.8 Information, noise and error correction</title>
-<description>Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
+<title>Information, noise and error correction</title>
+<description>Syllabus item 1.8 (core lesson). Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3067316" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.8</guid>
 <pubDate>Mon, 16 Nov 2026 12:12:00 +0000</pubDate>
@@ -149,8 +149,8 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.12 The Information</title>
-<description>The long narrative version of lesson 1.8: Babbage, Shannon, Turing, and the moment biologists realised DNA is a code. Background more than method. Take it if you like history with your ideas.
+<title>The Information</title>
+<description>Syllabus item 1.12 (depth audiobook). The long narrative version of lesson 1.8: Babbage, Shannon, Turing, and the moment biologists realised DNA is a code. Background more than method. Take it if you like history with your ideas.
 Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/318248/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.12.mp3" length="246046" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.12</guid>
@@ -161,8 +161,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.9 Reliable computing from unreliable parts</title>
-<description>Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
+<title>Reliable computing from unreliable parts</title>
+<description>Syllabus item 1.9 (core lesson). Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3061125" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:14:00 +0000</pubDate>
@@ -172,8 +172,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>1.11 Search, hashing and nearest neighbours</title>
-<description>How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
+<title>Search, hashing and nearest neighbours</title>
+<description>Syllabus item 1.11 (depth lesson). How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814453" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:15:00 +0000</pubDate>
@@ -183,8 +183,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.1 Computing by analogy</title>
-<description>What an analog computer is, how one was programmed, and why a reaction network is one.</description>
+<title>Computing by analogy</title>
+<description>Syllabus item 2.1 (core lesson). What an analog computer is, how one was programmed, and why a reaction network is one.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3224257" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:16:00 +0000</pubDate>
@@ -194,8 +194,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.2 The precision bill</title>
-<description>Why each extra bit costs an analog system four times the energy and a digital system one more wire, where the crossover sits, and where the noise in a tube of DNA really comes from.</description>
+<title>The precision bill</title>
+<description>Syllabus item 2.2 (core lesson). Why each extra bit costs an analog system four times the energy and a digital system one more wire, where the crossover sits, and where the noise in a tube of DNA really comes from.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.2.mp3" length="3041375" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:17:00 +0000</pubDate>
@@ -205,8 +205,8 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.3 Analog versus digital: extrapolating from electronics to neurobiology</title>
-<description>The classic quantitative comparison. Sarpeshkar derives why analog is cheaper at low precision and digital at high precision, and argues that the best machines, brains included, are hybrids that alternate analog computing with digital restoration. That hybrid picture is the template for most serious DNA architectures.
+<title>Analog versus digital: extrapolating from electronics to neurobiology</title>
+<description>Syllabus item 2.3 (core paper). The classic quantitative comparison. Sarpeshkar derives why analog is cheaper at low precision and digital at high precision, and argues that the best machines, brains included, are hybrids that alternate analog computing with digital restoration. That hybrid picture is the template for most serious DNA architectures.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/9744889/
 
 NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
@@ -220,8 +220,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.17 Analog synthetic biology</title>
-<description>Sarpeshkar carries his analog-versus-digital argument into living cells and claims cells compute mostly in analog because it saves parts and energy. A bridge between this phase and the cell-based circuits of Phase 5.
+<title>Analog synthetic biology</title>
+<description>Syllabus item 2.17 (depth paper). Sarpeshkar carries his analog-versus-digital argument into living cells and claims cells compute mostly in analog because it saves parts and energy. A bridge between this phase and the cell-based circuits of Phase 5.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC3928905/
 Publisher page (DOI): https://doi.org/10.1098/rsta.2013.0110
 
@@ -236,8 +236,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.4 The analog comeback: why AI reopened the question</title>
-<description>How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.</description>
+<title>The analog comeback: why AI reopened the question</title>
+<description>Syllabus item 2.4 (core lesson). How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.4.mp3" length="2686878" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:20:00 +0000</pubDate>
@@ -247,8 +247,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.14 Analog computing, parts 1 and 2</title>
-<description>Part 1 shows mechanical and electronic analog computers at work; part 2 covers analog chips for neural networks. Good pictures for lessons 2.1 and 2.4.
+<title>Analog computing, parts 1 and 2</title>
+<description>Syllabus item 2.14 (depth video). Part 1 shows mechanical and electronic analog computers at work; part 2 covers analog chips for neural networks. Good pictures for lessons 2.1 and 2.4.
 Part 1 on YouTube: The Most Powerful Computers You've Never Heard Of: https://www.youtube.com/watch?v=IgF3OX8nT0w
 Part 2 on YouTube: Future Computers Will Be Radically Different: https://www.youtube.com/watch?v=GVsUOuSjvcg</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.14.mp3" length="270110" type="audio/mpeg"/>
@@ -260,8 +260,8 @@ Part 2 on YouTube: Future Computers Will Be Radically Different: https://www.you
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.16 Hardware implementation of memristor-based artificial neural networks</title>
-<description>A long, practical review of how analog neural-network chips are built, from devices to converters. Dip in for the sections on non-idealities: variability, drift and the cost of conversion.
+<title>Hardware implementation of memristor-based artificial neural networks</title>
+<description>Syllabus item 2.16 (depth paper). A long, practical review of how analog neural-network chips are built, from devices to converters. Dip in for the sections on non-idealities: variability, drift and the cost of conversion.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10912231/
 Publisher page (DOI): https://doi.org/10.1038/s41467-024-45670-9
 
@@ -276,8 +276,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.20 Bringing AI to the edge with analog computing</title>
-<description>A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.
+<title>Bringing AI to the edge with analog computing</title>
+<description>Syllabus item 2.20 (depth podcast). A chip company's case for analog AI. Mythic builds analog processors for machine learning on small devices and claims they are about ten times more power-efficient and cheaper than digital ones. Treat it as the sales pitch and audit it with lessons 2.2 and 2.9: what precision does the work need, and what do the converters cost? The episode also asks how analog hardware copes with messy data.
 Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing-ai-to-the-edge-with-analog-computing/id1779886546?i=1000677060431</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.20.mp3" length="270988" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.20</guid>
@@ -288,8 +288,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.5 Mortal computation: machines that learn in their own physics</title>
-<description>Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
+<title>Mortal computation: machines that learn in their own physics</title>
+<description>Syllabus item 2.5 (core lesson). Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2726777" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:24:00 +0000</pubDate>
@@ -299,8 +299,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.6 Deep physical neural networks trained with backpropagation</title>
-<description>The cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.
+<title>Deep physical neural networks trained with backpropagation</title>
+<description>Syllabus item 2.6 (core paper). The cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8791835/
 Publisher page (DOI): https://doi.org/10.1038/s41586-021-04223-6
 
@@ -315,8 +315,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.12 Two Paths to Intelligence</title>
-<description>The source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you; the rest is about AI risk.
+<title>Two Paths to Intelligence</title>
+<description>Syllabus item 2.12 (depth video). The source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you; the rest is about AI risk.
 Lecture page: https://cser.ac.uk/news/geoff-hinton-public-lecture
 Video on YouTube: https://www.youtube.com/watch?v=rGgGOccMEiY</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.12.mp3" length="264776" type="audio/mpeg"/>
@@ -328,8 +328,8 @@ Video on YouTube: https://www.youtube.com/watch?v=rGgGOccMEiY</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.13 The Forward-Forward Algorithm: Some Preliminary Investigations</title>
-<description>The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.
+<title>The Forward-Forward Algorithm: Some Preliminary Investigations</title>
+<description>Syllabus item 2.13 (depth paper). The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.
 Paper on arXiv: https://arxiv.org/abs/2212.13345
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -343,8 +343,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.18 Equilibrium Propagation: bridging the gap between energy-based models and backpropagation</title>
-<description>A learning rule for systems that settle to an energy minimum: compare two settled states and you have the gradient. One of the few rules that a physical system at equilibrium could run on itself.
+<title>Equilibrium Propagation: bridging the gap between energy-based models and backpropagation</title>
+<description>Syllabus item 2.18 (depth paper). A learning rule for systems that settle to an energy minimum: compare two settled states and you have the gradient. One of the few rules that a physical system at equilibrium could run on itself.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5415673/
 Publisher page (DOI): https://doi.org/10.3389/fncom.2017.00024
 
@@ -359,8 +359,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.19 On neuromorphic computing, with Mihai Petrovici</title>
-<description>Petrovici was a key contributor to BrainScaleS-2, an analog neuromorphic chip whose circuits run a thousand to ten thousand times faster than biological real time. He explains how such chips are designed, why an analog substrate that cannot be perfectly controlled can still compute, and why the goal is learning on the chip itself with local rules instead of backpropagation run on a separate computer. Listen for that last part: it is the silicon version of the problem of training chemistry.
+<title>On neuromorphic computing, with Mihai Petrovici</title>
+<description>Syllabus item 2.19 (depth podcast). Petrovici was a key contributor to BrainScaleS-2, an analog neuromorphic chip whose circuits run a thousand to ten thousand times faster than biological real time. He explains how such chips are designed, why an analog substrate that cannot be perfectly controlled can still compute, and why the goal is learning on the chip itself with local rules instead of backpropagation run on a separate computer. Listen for that last part: it is the silicon version of the problem of training chemistry.
 Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/on-neuromorphic-computing-with-mihai-petrovici-45/id1712874871?i=1000791232457
 Episode page with player and transcript: https://www.thetransmitter.org/theoretical-neuroscience-podcast/how-neuromorphic-computing-could-improve-ai/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.19.mp3" length="293454" type="audio/mpeg"/>
@@ -372,8 +372,8 @@ Episode page with player and transcript: https://www.thetransmitter.org/theoreti
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.7 What a bit costs: the thermodynamics of computation</title>
-<description>Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
+<title>What a bit costs: the thermodynamics of computation</title>
+<description>Syllabus item 2.7 (core lesson). Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3197072" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:30:00 +0000</pubDate>
@@ -383,8 +383,8 @@ Episode page with player and transcript: https://www.thetransmitter.org/theoreti
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.8 Tom Ouldridge: Molecular Programming and the Physics of Computation</title>
-<description>Ouldridge works on exactly the question in lesson 2.7: what thermodynamics permits a molecular computer to do, and what copying and measuring information must cost. Listen for his distinction between systems that sit at equilibrium and systems that must be driven, and for why Maxwell's demon keeps coming up.
+<title>Tom Ouldridge: Molecular Programming and the Physics of Computation</title>
+<description>Syllabus item 2.8 (core podcast). Ouldridge works on exactly the question in lesson 2.7: what thermodynamics permits a molecular computer to do, and what copying and measuring information must cost. Listen for his distinction between systems that sit at equilibrium and systems that must be driven, and for why Maxwell's demon keeps coming up.
 Episode page with player: https://player.fm/1BFGUdg
 The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.8.mp3" length="248544" type="audio/mpeg"/>
@@ -396,8 +396,8 @@ The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.15 The thermodynamic efficiency of computations made in cells across the range of life</title>
-<description>Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.
+<title>The thermodynamic efficiency of computations made in cells across the range of life</title>
+<description>Syllabus item 2.15 (depth paper). Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5686401/
 Publisher page (DOI): https://doi.org/10.1098/rsta.2016.0343
 
@@ -412,8 +412,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.9 Where analog meets digital: converters and hybrid machines</title>
-<description>Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.</description>
+<title>Where analog meets digital: converters and hybrid machines</title>
+<description>Syllabus item 2.9 (core lesson). Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.9.mp3" length="2684727" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:33:00 +0000</pubDate>
@@ -423,8 +423,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.10 A scorecard for any computing substrate</title>
-<description>Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.</description>
+<title>A scorecard for any computing substrate</title>
+<description>Syllabus item 2.10 (core lesson). Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.10.mp3" length="3491542" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.10</guid>
 <pubDate>Mon, 16 Nov 2026 12:34:00 +0000</pubDate>
@@ -434,8 +434,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2.11 Toward a formal theory for computing machines made out of whatever physics offers</title>
-<description>A theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.
+<title>Toward a formal theory for computing machines made out of whatever physics offers</title>
+<description>Syllabus item 2.11 (core paper). A theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10432384/
 Publisher page (DOI): https://doi.org/10.1038/s41467-023-40533-1
 
@@ -450,8 +450,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.1 From random forests to deep learning</title>
-<description>What changes and what stays the same when you move from the tree-based methods you know to networks that learn their own features.</description>
+<title>From random forests to deep learning</title>
+<description>Syllabus item 3.1 (core lesson). What changes and what stays the same when you move from the tree-based methods you know to networks that learn their own features.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.1.mp3" length="3141617" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:36:00 +0000</pubDate>
@@ -461,8 +461,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.20 MLG 005, 007, 008 and 015: the statistical ground floor</title>
-<description>Cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.
+<title>MLG 005, 007, 008 and 015: the statistical ground floor</title>
+<description>Syllabus item 3.20 (depth podcast). Cost functions, gradient descent on a simple model, evaluation and overfitting. Most of it will be revision of what you did with random forests and boosting, in the vocabulary deep learning uses.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/5</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.20.mp3" length="238742" type="audio/mpeg"/>
@@ -474,8 +474,8 @@ Episode page with player: https://ocdevel.com/mlg/5</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.2 A network is a stack of matrix multiplications</title>
-<description>Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.</description>
+<title>A network is a stack of matrix multiplications</title>
+<description>Syllabus item 3.2 (core lesson). Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.2.mp3" length="2977467" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:38:00 +0000</pubDate>
@@ -485,8 +485,8 @@ Episode page with player: https://ocdevel.com/mlg/5</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.3 MLG 009 Deep Learning</title>
-<description>A second voice on the material in lesson 3.2, at a gentler pace: neurons, layers, activation functions and the families of architectures. Recorded in 2017, so ignore anything about which software is popular.
+<title>MLG 009 Deep Learning</title>
+<description>Syllabus item 3.3 (core podcast). A second voice on the material in lesson 3.2, at a gentler pace: neurons, layers, activation functions and the families of architectures. Recorded in 2017, so ignore anything about which software is popular.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/9</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.3.mp3" length="194210" type="audio/mpeg"/>
@@ -498,8 +498,8 @@ Episode page with player: https://ocdevel.com/mlg/9</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.4 Backpropagation out loud</title>
-<description>How a network assigns blame to millions of weights in one backward sweep, and the four things that sweep demands of the hardware.</description>
+<title>Backpropagation out loud</title>
+<description>Syllabus item 3.4 (core lesson). How a network assigns blame to millions of weights in one backward sweep, and the four things that sweep demands of the hardware.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.4.mp3" length="2891477" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:40:00 +0000</pubDate>
@@ -509,8 +509,8 @@ Episode page with player: https://ocdevel.com/mlg/9</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.18 Why Machines Learn: The Elegant Math Behind Modern AI</title>
-<description>The mathematics behind this whole phase, told as history: perceptrons, gradient descent, Bayes, kernels, Hopfield networks, backpropagation and deep networks. It suits your maths background and is the best single depth item in the course. It comes with a PDF of the equations; you will follow most of it without.
+<title>Why Machines Learn: The Elegant Math Behind Modern AI</title>
+<description>Syllabus item 3.18 (depth audiobook). The mathematics behind this whole phase, told as history: perceptrons, gradient descent, Bayes, kernels, Hopfield networks, backpropagation and deep networks. It suits your maths background and is the best single depth item in the course. It comes with a PDF of the equations; you will follow most of it without.
 Audiobook listing: https://libro.fm/audiobooks/9780593786949-why-machines-learn</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.18.mp3" length="290724" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.18</guid>
@@ -521,8 +521,8 @@ Audiobook listing: https://libro.fm/audiobooks/9780593786949-why-machines-learn<
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.28 Neural networks series</title>
-<description>The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.
+<title>Neural networks series</title>
+<description>Syllabus item 3.28 (depth video). The best pictures of gradient descent, backpropagation and attention anywhere. Not for the car: watch when you have a screen and the ideas from lessons 3.2 to 3.9 are fresh.
 Playlist on YouTube: https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.28.mp3" length="255989" type="audio/mpeg"/>
@@ -534,8 +534,8 @@ Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.5 Making training work</title>
-<description>Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.</description>
+<title>Making training work</title>
+<description>Syllabus item 3.5 (core lesson). Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.5.mp3" length="3228289" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:43:00 +0000</pubDate>
@@ -545,8 +545,8 @@ Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.6 MLG 027 and 028 Hyperparameters 1 and 2</title>
-<description>Two episodes that walk through every knob on a training run and how people search over them. BINND's authors tuned theirs with an automated search, so this is the vocabulary of that part of the paper.
+<title>MLG 027 and 028 Hyperparameters 1 and 2</title>
+<description>Syllabus item 3.6 (core podcast). Two episodes that walk through every knob on a training run and how people search over them. BINND's authors tuned theirs with an automated search, so this is the vocabulary of that part of the paper.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/27
 Episode page for part 2: https://ocdevel.com/mlg/28</description>
@@ -559,8 +559,8 @@ Episode page for part 2: https://ocdevel.com/mlg/28</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.7 Convolutions: pattern detectors that slide</title>
-<description>Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.</description>
+<title>Convolutions: pattern detectors that slide</title>
+<description>Syllabus item 3.7 (core lesson). Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.7.mp3" length="2999927" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:45:00 +0000</pubDate>
@@ -570,8 +570,8 @@ Episode page for part 2: https://ocdevel.com/mlg/28</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.8 MLG 025 Convolutional Neural Networks</title>
-<description>Reinforces lesson 3.7 with image examples. Translate as you listen: where he says pixels and edges, think bases and motifs.
+<title>MLG 025 Convolutional Neural Networks</title>
+<description>Syllabus item 3.8 (core podcast). Reinforces lesson 3.7 with image examples. Translate as you listen: where he says pixels and edges, think bases and motifs.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/25</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.8.mp3" length="164562" type="audio/mpeg"/>
@@ -583,8 +583,8 @@ Episode page with player: https://ocdevel.com/mlg/25</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.9 Sequences: from recurrence to attention</title>
-<description>Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.</description>
+<title>Sequences: from recurrence to attention</title>
+<description>Syllabus item 3.9 (core lesson). Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3006836" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:47:00 +0000</pubDate>
@@ -594,8 +594,8 @@ Episode page with player: https://ocdevel.com/mlg/25</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.10 MLG 033 Transformers</title>
-<description>Explains attention and the transformer block without pictures. Listen for the idea that attention is a lookup by content, which lesson 5.20 connects to search by hybridisation.
+<title>MLG 033 Transformers</title>
+<description>Syllabus item 3.10 (core podcast). Explains attention and the transformer block without pictures. Listen for the idea that attention is a lookup by content, which lesson 5.20 connects to search by hybridisation.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/33</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.10.mp3" length="187299" type="audio/mpeg"/>
@@ -607,8 +607,8 @@ Episode page with player: https://ocdevel.com/mlg/33</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.24 Attention Is All You Need</title>
-<description>The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.
+<title>Attention Is All You Need</title>
+<description>Syllabus item 3.24 (depth paper). The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.
 Paper in the NeurIPS proceedings: https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
 Paper on arXiv: https://arxiv.org/abs/1706.03762
 
@@ -623,8 +623,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.11 Foundation models, embeddings and in-context learning</title>
-<description>Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.</description>
+<title>Foundation models, embeddings and in-context learning</title>
+<description>Syllabus item 3.11 (core lesson). Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.11.mp3" length="2723748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:50:00 +0000</pubDate>
@@ -634,8 +634,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.12 MLG 034 and 035 Large Language Models 1 and 2</title>
-<description>How transformers became today's large models: scaling, pretraining, fine-tuning, in-context learning and retrieval. You have already worked through a transformer layer's arithmetic; this fills in the training and usage story around it.
+<title>MLG 034 and 035 Large Language Models 1 and 2</title>
+<description>Syllabus item 3.12 (core podcast). How transformers became today's large models: scaling, pretraining, fine-tuning, in-context learning and retrieval. You have already worked through a transformer layer's arithmetic; this fills in the training and usage story around it.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page for part 1: https://ocdevel.com/mlg/34
 Episode page for part 2: https://ocdevel.com/mlg/35</description>
@@ -648,8 +648,8 @@ Episode page for part 2: https://ocdevel.com/mlg/35</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.13 Deep learning</title>
-<description>The field's own summary by three of its founders, written just before transformers. Dense and authoritative. Good consolidation once lessons 3.1 to 3.9 are behind you.
+<title>Deep learning</title>
+<description>Syllabus item 3.13 (core paper). The field's own summary by three of its founders, written just before transformers. Dense and authoritative. Good consolidation once lessons 3.1 to 3.9 are behind you.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/26017442/
 
 NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
@@ -663,8 +663,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.19 Deep Dive into LLMs like ChatGPT</title>
-<description>The best single explanation of how large language models are built, trained and used, end to end. Mostly talk over slides, so it works with the screen in a dashboard mount.
+<title>Deep Dive into LLMs like ChatGPT</title>
+<description>Syllabus item 3.19 (depth video). The best single explanation of how large language models are built, trained and used, end to end. Mostly talk over slides, so it works with the screen in a dashboard mount.
 Video on YouTube: https://www.youtube.com/watch?v=7xTGNNLPyMI</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.19.mp3" length="236271" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.19</guid>
@@ -675,8 +675,8 @@ Video on YouTube: https://www.youtube.com/watch?v=7xTGNNLPyMI</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.14 The compute behind AI</title>
-<description>Counting the arithmetic in a training run, what a GPU provides, why memory traffic is the bottleneck, and the workload profile any new hardware has to meet.</description>
+<title>The compute behind AI</title>
+<description>Syllabus item 3.14 (core lesson). Counting the arithmetic in a training run, what a GPU provides, why memory traffic is the bottleneck, and the workload profile any new hardware has to meet.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.14.mp3" length="2849140" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.14</guid>
 <pubDate>Mon, 16 Nov 2026 12:54:00 +0000</pubDate>
@@ -686,8 +686,8 @@ Video on YouTube: https://www.youtube.com/watch?v=7xTGNNLPyMI</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.15 How much precision does learning need?</title>
-<description>Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.</description>
+<title>How much precision does learning need?</title>
+<description>Syllabus item 3.15 (core lesson). Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.15.mp3" length="2741301" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.15</guid>
 <pubDate>Mon, 16 Nov 2026 12:55:00 +0000</pubDate>
@@ -697,8 +697,8 @@ Video on YouTube: https://www.youtube.com/watch?v=7xTGNNLPyMI</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.16 The Hardware Lottery</title>
-<description>A short essay arguing that which AI ideas win has depended on which hardware happened to exist. Read it as a licence: if the hardware were molecular, different architectures might win. Read it also as a warning about how hard an incumbent is to dislodge.
+<title>The Hardware Lottery</title>
+<description>Syllabus item 3.16 (core paper). A short essay arguing that which AI ideas win has depended on which hardware happened to exist. Read it as a licence: if the hardware were molecular, different architectures might win. Read it also as a warning about how hard an incumbent is to dislodge.
 Paper on arXiv: https://arxiv.org/abs/2009.06489
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -712,8 +712,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.26 Binarized Neural Networks</title>
-<description>Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.
+<title>Binarized Neural Networks</title>
+<description>Syllabus item 3.26 (depth paper). Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.
 Paper on arXiv: https://arxiv.org/abs/1602.02830
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -727,8 +727,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.17 Learning without backpropagation</title>
-<description>The menu of learning rules a physical system could run on itself, from Hebbian rules to evolution, and which have been tried in chemistry.</description>
+<title>Learning without backpropagation</title>
+<description>Syllabus item 3.17 (core lesson). The menu of learning rules a physical system could run on itself, from Hebbian rules to evolution, and which have been tried in chemistry.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.17.mp3" length="3098271" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.17</guid>
 <pubDate>Mon, 16 Nov 2026 12:58:00 +0000</pubDate>
@@ -738,8 +738,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.21 MLG 029 Reinforcement Learning and MLG 036 Autoencoders</title>
-<description>Two further families of learning: by reward, and by compression. Reinforcement learning is the closest software cousin of learning by selection, which matters in Phase 6.
+<title>MLG 029 Reinforcement Learning and MLG 036 Autoencoders</title>
+<description>Syllabus item 3.21 (depth podcast). Two further families of learning: by reward, and by compression. Reinforcement learning is the closest software cousin of learning by selection, which matters in Phase 6.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130
 Episode page with player: https://ocdevel.com/mlg/29
 Episode page for Autoencoders: https://ocdevel.com/mlg/36</description>
@@ -752,8 +752,8 @@ Episode page for Autoencoders: https://ocdevel.com/mlg/36</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.25 Random synaptic feedback weights support error backpropagation for deep learning</title>
-<description>Shows that the backward pass does not need a perfect copy of the forward weights: fixed random feedback still trains a network. One of the results that makes learning in physical hardware look less hopeless.
+<title>Random synaptic feedback weights support error backpropagation for deep learning</title>
+<description>Syllabus item 3.25 (depth paper). Shows that the backward pass does not need a perfect copy of the forward weights: fixed random feedback still trains a network. One of the results that makes learning in physical hardware look less hopeless.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5105169/
 Publisher page (DOI): https://doi.org/10.1038/ncomms13276
 
@@ -768,8 +768,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.27 Learning without neurons in physical systems</title>
-<description>A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.
+<title>Learning without neurons in physical systems</title>
+<description>Syllabus item 3.27 (depth paper). A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.
 Publisher page (DOI): https://doi.org/10.1146/annurev-conmatphys-040821-113439
 Free preprint on arXiv: https://arxiv.org/abs/2206.05831
 
@@ -784,8 +784,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.22 Generative models in brief: autoencoders and diffusion</title>
-<description>How models learn to generate, in enough detail to follow sequence-design papers.</description>
+<title>Generative models in brief: autoencoders and diffusion</title>
+<description>Syllabus item 3.22 (depth lesson). How models learn to generate, in enough detail to follow sequence-design papers.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.22.mp3" length="3143509" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.22</guid>
 <pubDate>Mon, 16 Nov 2026 13:02:00 +0000</pubDate>
@@ -795,8 +795,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3.23 Reinforcement learning and evolution as optimisers</title>
-<description>Learning from reward and from selection, and why population methods suit hardware that can only run forwards.</description>
+<title>Reinforcement learning and evolution as optimisers</title>
+<description>Syllabus item 3.23 (depth lesson). Learning from reward and from selection, and why population methods suit hardware that can only run forwards.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.23.mp3" length="3016065" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.23</guid>
 <pubDate>Mon, 16 Nov 2026 13:03:00 +0000</pubDate>
@@ -806,8 +806,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.1 Deep learning predicts dissimilar DNA-DNA binding and engineers hyperconnected networks (BINND)</title>
-<description>Listen once before the dissection in 4.2. BINND is a compact convolutional classifier that predicts whether two 20-base strands bind, trained on about 144.6 million measured pairs. Listen for three decisions: how the two sequences are laid out for the network, how the data were generated, and what the model was compared against.
+<title>Deep learning predicts dissimilar DNA-DNA binding and engineers hyperconnected networks (BINND)</title>
+<description>Syllabus item 4.1 (core paper). Listen once before the dissection in 4.2. BINND is a compact convolutional classifier that predicts whether two 20-base strands bind, trained on about 144.6 million measured pairs. Listen for three decisions: how the two sequences are laid out for the network, how the data were generated, and what the model was compared against.
 Paper at Nature Communications: https://www.nature.com/articles/s41467-026-75395-w
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC13478463/
 
@@ -822,8 +822,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.2 BINND dissected: a design review</title>
-<description>The paper taken apart decision by decision: framing, data, encoding, architecture, training, evaluation and limits, with the questions to ask of any model like it.</description>
+<title>BINND dissected: a design review</title>
+<description>Syllabus item 4.2 (core lesson). The paper taken apart decision by decision: framing, data, encoding, architecture, training, evaluation and limits, with the questions to ask of any model like it.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.2.mp3" length="3436381" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.2</guid>
 <pubDate>Mon, 16 Nov 2026 13:05:00 +0000</pubDate>
@@ -833,8 +833,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.3 The project workflow, and ten ways it silently goes wrong</title>
-<description>The order of work on a modelling project, and ten failures that produce a good-looking number from a broken model, each with the check that catches it.</description>
+<title>The project workflow, and ten ways it silently goes wrong</title>
+<description>Syllabus item 4.3 (core lesson). The order of work on a modelling project, and ten failures that produce a good-looking number from a broken model, each with the check that catches it.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.3.mp3" length="3469382" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.3</guid>
 <pubDate>Mon, 16 Nov 2026 13:06:00 +0000</pubDate>
@@ -844,8 +844,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.4 A Recipe for Training Neural Networks</title>
-<description>The practitioner's checklist that lesson 4.3 builds on. Its two premises are that training is a leaky abstraction and that it fails silently. Make it a NotebookLM Deep Dive.
+<title>A Recipe for Training Neural Networks</title>
+<description>Syllabus item 4.4 (core article). The practitioner's checklist that lesson 4.3 builds on. Its two premises are that training is a leaky abstraction and that it fails silently. Make it a NotebookLM Deep Dive.
 Blog post: https://karpathy.github.io/2019/04/25/recipe/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.4.mp3" length="210498" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.4</guid>
@@ -856,8 +856,8 @@ Blog post: https://karpathy.github.io/2019/04/25/recipe/</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.5 PyTorch by ear: the anatomy of a training script</title>
-<description>Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences.</description>
+<title>PyTorch by ear: the anatomy of a training script</title>
+<description>Syllabus item 4.5 (core lesson). Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.5.mp3" length="3111245" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.5</guid>
 <pubDate>Mon, 16 Nov 2026 13:08:00 +0000</pubDate>
@@ -867,8 +867,8 @@ Blog post: https://karpathy.github.io/2019/04/25/recipe/</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.20 MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter</title>
-<description>Short episodes on the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.
+<title>MLA 002, 005 and 007: NumPy and pandas, tensors, Jupyter</title>
+<description>Syllabus item 4.20 (depth podcast). Short episodes on the everyday tools. Listen before the desk labs if the vocabulary of arrays, shapes and notebooks is rusty.
 Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1204521130</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.20.mp3" length="197271" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.20</guid>
@@ -879,8 +879,8 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.6 Sequence-to-function models for nucleic acids</title>
-<description>Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them.</description>
+<title>Sequence-to-function models for nucleic acids</title>
+<description>Syllabus item 4.6 (core lesson). Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.6.mp3" length="3209882" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.6</guid>
 <pubDate>Mon, 16 Nov 2026 13:10:00 +0000</pubDate>
@@ -890,8 +890,8 @@ Machine Learning Guide in Apple Podcasts: https://podcasts.apple.com/podcast/id1
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.7 Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning</title>
-<description>The closest earlier work to BINND: deep networks trained on more than 2.5 million sequence pairs labelled by simulation instead of experiment. Compare the two papers on one question: where did the labels come from, and what does that do to what the model can learn?
+<title>Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning</title>
+<description>Syllabus item 4.7 (core paper). The closest earlier work to BINND: deep networks trained on more than 2.5 million sequence pairs labelled by simulation instead of experiment. Compare the two papers on one question: where did the labels come from, and what does that do to what the model can learn?
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8519920/
 Publisher page (DOI): https://doi.org/10.1038/s41598-021-97238-y
 
@@ -906,8 +906,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.16 Megan Engel: Harnessing Machine Learning to Build Better Molecular Models</title>
-<description>A conversation about using machine learning to build better molecular models. A useful counterpoint to BINND's purely data-driven route.
+<title>Megan Engel: Harnessing Machine Learning to Build Better Molecular Models</title>
+<description>Syllabus item 4.16 (depth podcast). A conversation about using machine learning to build better molecular models. A useful counterpoint to BINND's purely data-driven route.
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/megan-engel-harnessing-machine-learning-to-build-better/id1555947480?i=1000745654742</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.16.mp3" length="197576" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.16</guid>
@@ -918,8 +918,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/megan-engel-har
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.17 Predicting DNA hybridization kinetics from sequence</title>
-<description>Predicts how fast two strands hybridise, not only whether they do. A reminder that rate is a separate question from affinity, and that a modest, carefully measured dataset can support a useful model.
+<title>Predicting DNA hybridization kinetics from sequence</title>
+<description>Syllabus item 4.17 (depth paper). Predicts how fast two strands hybridise, not only whether they do. A reminder that rate is a separate question from affinity, and that a modest, carefully measured dataset can support a useful model.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5739081/
 Publisher page (DOI): https://doi.org/10.1038/nchem.2877
 
@@ -934,8 +934,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.18 A deep learning approach to programmable RNA switches, with its companion paper on riboregulators</title>
-<description>A matched pair of papers that trained deep networks on a large measured library of toehold switches. The best worked example of sequence-to-function learning for an engineered nucleic-acid device.
+<title>A deep learning approach to programmable RNA switches, with its companion paper on riboregulators</title>
+<description>Syllabus item 4.18 (depth paper). A matched pair of papers that trained deep networks on a large measured library of toehold switches. The best worked example of sequence-to-function learning for an engineered nucleic-acid device.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7541447/
 Publisher page (DOI): https://doi.org/10.1038/s41467-020-18677-1
 Companion paper (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7541510/
@@ -951,8 +951,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.8 Directing Claude to build a model</title>
-<description>What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.</description>
+<title>Directing Claude to build a model</title>
+<description>Syllabus item 4.8 (core lesson). What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.8.mp3" length="3012446" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.8</guid>
 <pubDate>Mon, 16 Nov 2026 13:15:00 +0000</pubDate>
@@ -962,8 +962,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.9 Desk lab 1: a first training loop</title>
-<description>Train a tiny network on synthetic data in PyTorch, watch the loss, overfit one batch on purpose, then break it three ways and see what each failure looks like.
+<title>Desk lab 1: a first training loop</title>
+<description>Syllabus item 4.9 (core lab). Train a tiny network on synthetic data in PyTorch, watch the loss, overfit one batch on purpose, then break it three ways and see what each failure looks like.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.9</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.9.mp3" length="263198" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.9</guid>
@@ -974,8 +974,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.10 Desk lab 2: a mini-BINND on simulated labels</title>
-<description>Generate random 20-mer pairs, label them with a thermodynamic calculation, encode them the way BINND does, train a small convolutional network and compare it with a Hamming-distance baseline.
+<title>Desk lab 2: a mini-BINND on simulated labels</title>
+<description>Syllabus item 4.10 (core lab). Generate random 20-mer pairs, label them with a thermodynamic calculation, encode them the way BINND does, train a small convolutional network and compare it with a Hamming-distance baseline.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.10</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.10.mp3" length="265659" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.10</guid>
@@ -986,8 +986,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.11 Desk lab 3: evaluate like a reviewer</title>
-<description>Re-split the data so test sequences are unlike training ones, check for leakage, draw the curves, and test whether the interleaved encoding really helps.
+<title>Desk lab 3: evaluate like a reviewer</title>
+<description>Syllabus item 4.11 (core lab). Re-split the data so test sequences are unlike training ones, check for leakage, draw the curves, and test whether the interleaved encoding really helps.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.11</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.11.mp3" length="236707" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.11</guid>
@@ -998,8 +998,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.12 Desk lab 4: tune and shrink</title>
-<description>Run an automated hyperparameter search with early stopping, then build a smaller model and plot accuracy against size and speed.
+<title>Desk lab 4: tune and shrink</title>
+<description>Syllabus item 4.12 (core lab). Run an automated hyperparameter search with early stopping, then build a smaller model and plot accuracy against size and speed.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.12</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.12.mp3" length="217114" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.12</guid>
@@ -1010,8 +1010,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.13 Desk lab 5: the real thing</title>
-<description>Clone the BINND repository, run the released model on a bait-by-prey matrix, and reproduce one evaluation figure on a subset of the public data.
+<title>Desk lab 5: the real thing</title>
+<description>Syllabus item 4.13 (core lab). Clone the BINND repository, run the released model on a bait-by-prey matrix, and reproduce one evaluation figure on a subset of the public data.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.13</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.13.mp3" length="231801" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.13</guid>
@@ -1022,8 +1022,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.14 From model to design: optimisation, active learning and the wet-lab loop</title>
-<description>Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
+<title>From model to design: optimisation, active learning and the wet-lab loop</title>
+<description>Syllabus item 4.14 (depth lesson). Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.14.mp3" length="3098023" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.14</guid>
 <pubDate>Mon, 16 Nov 2026 13:21:00 +0000</pubDate>
@@ -1033,8 +1033,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.15 Desk lab 6: a neural network made of reactions</title>
-<description>Simulate a small winner-take-all DNA network as mass-action equations, then train its concentrations by gradient descent through the simulation.
+<title>Desk lab 6: a neural network made of reactions</title>
+<description>Syllabus item 4.15 (depth lab). Simulate a small winner-take-all DNA network as mass-action equations, then train its concentrations by gradient descent through the simulation.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/4.15</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.15.mp3" length="253853" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.15</guid>
@@ -1045,8 +1045,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4.19 A primer on deep learning in genomics</title>
-<description>A tutorial written for biologists, with a worked example of a convolutional network finding a motif. Useful revision of Phase 3 in genomic vocabulary.
+<title>A primer on deep learning in genomics</title>
+<description>Syllabus item 4.19 (depth paper). A tutorial written for biologists, with a worked example of a convolutional network finding a motif. Useful revision of Phase 3 in genomic vocabulary.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11180539/
 Publisher page (DOI): https://doi.org/10.1038/s41588-018-0295-5
 
@@ -1061,8 +1061,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.1 The field in one sitting</title>
-<description>Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
+<title>The field in one sitting</title>
+<description>Syllabus item 5.1 (core lesson). Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.1.mp3" length="3239237" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.1</guid>
 <pubDate>Mon, 16 Nov 2026 13:24:00 +0000</pubDate>
@@ -1072,8 +1072,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.27 Molecular computation of solutions to combinatorial problems</title>
-<description>The origin story, four pages long. Worth hearing once for how simple the idea was.
+<title>Molecular computation of solutions to combinatorial problems</title>
+<description>Syllabus item 5.27 (depth paper). The origin story, four pages long. Worth hearing once for how simple the idea was.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/7973651/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1087,8 +1087,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.58 Erik Winfree on DNA Computers and Robots</title>
-<description>Winfree, one of the field's leading figures, explains it to a physicist: entering the field after Adleman's 1994 paper, algorithmic self-assembly and why it runs close to the melting temperature for the lowest error rates, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once, which Qian's recharging work addresses. The best single listen for how the people who built this phase think about it.
+<title>Erik Winfree on DNA Computers and Robots</title>
+<description>Syllabus item 5.58 (depth podcast). Winfree, one of the field's leading figures, explains it to a physicist: entering the field after Adleman's 1994 paper, algorithmic self-assembly and why it runs close to the melting temperature for the lowest error rates, the square-root circuit with Lulu Qian, molecular robots, and why test-tube systems settle to equilibrium and run once, which Qian's recharging work addresses. The best single listen for how the people who built this phase think about it.
 Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/372-erik-winfree-on-dna-computers-and-robots/id1406534739?i=1000798166647
 Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/26/372-erik-winfree-on-dna-robots-and-computers/</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.58.mp3" length="288263" type="audio/mpeg"/>
@@ -1100,8 +1100,8 @@ Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/2
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.2 Strand displacement, the transistor of DNA computing</title>
-<description>Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.</description>
+<title>Strand displacement, the transistor of DNA computing</title>
+<description>Syllabus item 5.2 (core lesson). Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.2.mp3" length="3114273" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.2</guid>
 <pubDate>Mon, 16 Nov 2026 13:27:00 +0000</pubDate>
@@ -1111,8 +1111,8 @@ Episode page with transcript: https://preposterousuniverse.com/podcast/2026/10/2
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.3 Dynamic DNA nanotechnology using strand-displacement reactions</title>
-<description>The standard review of the mechanism under almost every circuit in this phase. If you have already listened to it, go straight to 5.4.
+<title>Dynamic DNA nanotechnology using strand-displacement reactions</title>
+<description>Syllabus item 5.3 (core paper). The standard review of the mechanism under almost every circuit in this phase. If you have already listened to it, go straight to 5.4.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/21258382/
 
 NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
@@ -1126,8 +1126,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.28 Enzyme-free nucleic acid logic circuits</title>
-<description>The first strand-displacement logic circuits with signal restoration. The start of the line that leads to seesaw gates.
+<title>Enzyme-free nucleic acid logic circuits</title>
+<description>Syllabus item 5.28 (depth paper). The first strand-displacement logic circuits with signal restoration. The start of the line that leads to seesaw gates.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/17158324/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1141,8 +1141,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.51 Jacob Majikes: The boring, basic details of molecular programming</title>
-<description>The unglamorous practical details that decide whether an experiment works. Useful before you start building.
+<title>Jacob Majikes: The boring, basic details of molecular programming</title>
+<description>Syllabus item 5.51 (depth podcast). The unglamorous practical details that decide whether an experiment works. Useful before you start building.
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-the-boring-basic-details-of/id1555947480?i=1000648058303</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.51.mp3" length="177696" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.51</guid>
@@ -1153,8 +1153,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-t
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.4 Chemistry as a programming language</title>
-<description>Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.</description>
+<title>Chemistry as a programming language</title>
+<description>Syllabus item 5.4 (core lesson). Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.4.mp3" length="3167968" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.4</guid>
 <pubDate>Mon, 16 Nov 2026 13:31:00 +0000</pubDate>
@@ -1164,8 +1164,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/jacob-majikes-t
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.5 DNA as a universal substrate for chemical kinetics</title>
-<description>The result that makes reaction networks a real programming language: any set of mass-action equations you can write down can, in principle, be built from strand displacement. For a chemical engineer this is the most natural doorway into the field.
+<title>DNA as a universal substrate for chemical kinetics</title>
+<description>Syllabus item 5.5 (core paper). The result that makes reaction networks a real programming language: any set of mass-action equations you can write down can, in principle, be built from strand displacement. For a chemical engineer this is the most natural doorway into the field.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC2851759/
 Publisher page (DOI): https://doi.org/10.1073/pnas.0909380107
 
@@ -1180,8 +1180,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.29 Programmable chemical controllers made from DNA</title>
-<description>Reaction networks compiled to DNA and run: the experimental follow-through on item 5.5, including a consensus algorithm.
+<title>Programmable chemical controllers made from DNA</title>
+<description>Syllabus item 5.29 (depth paper). Reaction networks compiled to DNA and run: the experimental follow-through on item 5.5, including a consensus algorithm.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4150546/
 Publisher page (DOI): https://doi.org/10.1038/nnano.2013.189
 
@@ -1196,8 +1196,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.41 Chemical implementation of neural networks and Turing machines</title>
-<description>The 1991 origin of chemical neural networks, written in the language of reaction kinetics you already speak.
+<title>Chemical implementation of neural networks and Turing machines</title>
+<description>Syllabus item 5.41 (depth paper). The 1991 origin of chemical neural networks, written in the language of reaction kinetics you already speak.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC53057/
 Publisher page (DOI): https://doi.org/10.1073/pnas.88.24.10983
 
@@ -1212,8 +1212,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.6 Digital circuits in a test tube, and the scaling wall</title>
-<description>How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.</description>
+<title>Digital circuits in a test tube, and the scaling wall</title>
+<description>Syllabus item 5.6 (core lesson). How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.6.mp3" length="2673058" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.6</guid>
 <pubDate>Mon, 16 Nov 2026 13:35:00 +0000</pubDate>
@@ -1223,8 +1223,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.7 Dominic Scalise on building a stored-program chemical computer</title>
-<description>Scalise, then in Lulu Qian's lab, talks through what it would take to build a chemical computer that stores and runs programs. It joins lesson 1.4 to lesson 5.6: architecture questions asked of molecules.
+<title>Dominic Scalise on building a stored-program chemical computer</title>
+<description>Syllabus item 5.7 (core podcast). Scalise, then in Lulu Qian's lab, talks through what it would take to build a chemical computer that stores and runs programs. It joins lesson 1.4 to lesson 5.6: architecture questions asked of molecules.
 Episode page with player: https://player.fm/1BEjfLy
 The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.7.mp3" length="216283" type="audio/mpeg"/>
@@ -1236,8 +1236,8 @@ The molpigs Podcast in Apple Podcasts: https://podcasts.apple.com/gb/podcast/the
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.25 Scaling up digital circuit computation with DNA strand displacement cascades</title>
-<description>You have read this. Re-listen after lesson 5.6 and hear it as a paper about signal restoration.
+<title>Scaling up digital circuit computation with DNA strand displacement cascades</title>
+<description>Syllabus item 5.25 (depth paper). You have read this. Re-listen after lesson 5.6 and hear it as a paper about signal restoration.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/21636773/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1251,8 +1251,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.59 Department seminar: Lulu Qian</title>
-<description>Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.
+<title>Department seminar: Lulu Qian</title>
+<description>Syllabus item 5.59 (depth video). Qian's own account of her lab's work as of late 2020: information-processing circuits, molecular robots and reconfigurable DNA nanostructures. It predates the 2025 papers on learning and recharging (items 5.11 and 5.12), so listen for the design reasoning behind the earlier circuits rather than the latest results. It is a talk over slides.
 Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.59.mp3" length="287964" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.59</guid>
@@ -1263,8 +1263,8 @@ Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.8 DNA neural networks I: how a tube computes a weighted sum</title>
-<description>Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
+<title>DNA neural networks I: how a tube computes a weighted sum</title>
+<description>Syllabus item 5.8 (core lesson). Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.8.mp3" length="2931254" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.8</guid>
 <pubDate>Mon, 16 Nov 2026 13:39:00 +0000</pubDate>
@@ -1274,8 +1274,8 @@ Video on YouTube: https://www.youtube.com/watch?v=phAhRHppvHE</description>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.9 Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks</title>
-<description>You have this one. Listen again after lesson 5.8 and Phase 3, with the prompt below, and it becomes a paper about architecture choice: why winner-take-all, and what that bought in scale.
+<title>Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks</title>
+<description>Syllabus item 5.9 (core paper). You have this one. Listen again after lesson 5.8 and Phase 3, with the prompt below, and it becomes a paper about architecture choice: why winner-take-all, and what that bought in scale.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/29973727/
 Publisher page (DOI): https://doi.org/10.1038/s41586-018-0289-6
 
@@ -1290,8 +1290,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.26 Neural network computation with DNA strand displacement cascades</title>
-<description>The four-neuron associative memory. Compare it with the 2018 winner-take-all design to see why the architecture changed.
+<title>Neural network computation with DNA strand displacement cascades</title>
+<description>Syllabus item 5.26 (depth paper). The four-neuron associative memory. Compare it with the 2018 winner-take-all design to see why the architecture changed.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/21776082/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1305,8 +1305,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.39 Neural networks consisting of DNA</title>
-<description>A short tutorial chapter that walks through the winner-take-all network and DNA reservoir computing.
+<title>Neural networks consisting of DNA</title>
+<description>Syllabus item 5.39 (depth paper). A short tutorial chapter that walks through the winner-take-all network and DNA reservoir computing.
 Paper on arXiv (PDF): https://arxiv.org/pdf/2501.03235
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1320,8 +1320,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.45 A molecular multi-gene classifier for disease diagnostics</title>
-<description>A classifier trained in software and run in DNA on expression signatures. The diagnostic use case, where a molecular computer goes where electronics cannot.
+<title>A molecular multi-gene classifier for disease diagnostics</title>
+<description>Syllabus item 5.45 (depth paper). A classifier trained in software and run in DNA on expression signatures. The diagnostic use case, where a molecular computer goes where electronics cannot.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/29713032/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1335,8 +1335,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.10 DNA neural networks II: analog accuracy, reuse and learning in the tube</title>
-<description>The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
+<title>DNA neural networks II: analog accuracy, reuse and learning in the tube</title>
+<description>Syllabus item 5.10 (core lesson). The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.10.mp3" length="3106950" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.10</guid>
 <pubDate>Mon, 16 Nov 2026 13:44:00 +0000</pubDate>
@@ -1346,8 +1346,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.11 Supervised learning in DNA neural networks</title>
-<description>The first enzyme-free DNA network that learns from examples in the tube instead of having its weights computed on a laptop. Training examples arrive as molecules and are written into concentrations that later classify 100-bit patterns. Listen closely for what kind of learning this is, and what kind it is not.
+<title>Supervised learning in DNA neural networks</title>
+<description>Syllabus item 5.11 (core paper). The first enzyme-free DNA network that learns from examples in the tube instead of having its weights computed on a laptop. Training examples arrive as molecules and are written into concentrations that later classify 100-bit patterns. Listen closely for what kind of learning this is, and what kind it is not.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12443606/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09479-w
 
@@ -1362,8 +1362,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.12 Heat-rechargeable computation in DNA logic circuits and neural networks</title>
-<description>Most DNA circuits run once and die. Here a temperature ramp resets circuits of more than 200 species within minutes, for at least 16 rounds of computation with new inputs each time. Reuse is the precondition for anything iterative, training included.
+<title>Heat-rechargeable computation in DNA logic circuits and neural networks</title>
+<description>Syllabus item 5.12 (core paper). Most DNA circuits run once and die. Here a temperature ramp resets circuits of more than 200 species within minutes, for at least 16 rounds of computation with new inputs each time. Reuse is the precondition for anything iterative, training included.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12507696/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09570-2
 
@@ -1378,8 +1378,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.13 Deep convolutional and fully-connected DNA neural networks</title>
-<description>A design aimed at the weak point of earlier DNA networks: analog accuracy. It reports weighted sums accurate to a few percent, small convolutional and fully connected networks, and a reset step. Compare its claims with the Caltech papers on precision, depth and reuse, and note how slow the nonlinear step is.
+<title>Deep convolutional and fully-connected DNA neural networks</title>
+<description>Syllabus item 5.13 (core paper). A design aimed at the weak point of earlier DNA networks: analog accuracy. It reports weighted sums accurate to a few percent, small convolutional and fully connected networks, and a reset step. Compare its claims with the Caltech papers on precision, depth and reuse, and note how slow the nonlinear step is.
 Paper at Nature Communications: https://www.nature.com/articles/s41467-025-65618-x
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1393,8 +1393,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.14 Deep Molecular Programming: a natural implementation of binary-weight ReLU neural networks</title>
-<description>The cleanest theoretical bridge between Phase 3 and this phase: a binary-weight network trained normally in software compiles directly into a reaction network whose answer does not depend on reaction rates. Train in silico, deploy in chemistry.
+<title>Deep Molecular Programming: a natural implementation of binary-weight ReLU neural networks</title>
+<description>Syllabus item 5.14 (core paper). The cleanest theoretical bridge between Phase 3 and this phase: a binary-weight network trained normally in software compiles directly into a reaction network whose answer does not depend on reaction rates. Train in silico, deploy in chemistry.
 Paper on arXiv: https://arxiv.org/abs/2003.13720v3
 Conference page: https://proceedings.mlr.press/v119/vasic20a.html
 
@@ -1409,8 +1409,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.36 Programming and training rate-independent chemical reaction networks</title>
-<description>The follow-up to item 5.14: training reaction networks directly.
+<title>Programming and training rate-independent chemical reaction networks</title>
+<description>Syllabus item 5.36 (depth paper). The follow-up to item 5.14: training reaction networks directly.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9214506/
 Publisher page (DOI): https://doi.org/10.1073/pnas.2111552119
 
@@ -1425,8 +1425,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.38 Neural CRNs: a natural implementation of learning in chemical reaction networks</title>
-<description>A proposal for reaction networks that learn by their own dynamics. Theory, and a good map of earlier chemical-learning proposals.
+<title>Neural CRNs: a natural implementation of learning in chemical reaction networks</title>
+<description>Syllabus item 5.38 (depth paper). A proposal for reaction networks that learn by their own dynamics. Theory, and a good map of earlier chemical-learning proposals.
 Paper on arXiv (PDF): https://arxiv.org/pdf/2409.00034
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1440,8 +1440,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.40 Interpretable molecular decision-making with DNA-based scalable and memory-efficient tree computation</title>
-<description>Decision trees in DNA. Your tree-based background meets strand displacement.
+<title>Interpretable molecular decision-making with DNA-based scalable and memory-efficient tree computation</title>
+<description>Syllabus item 5.40 (depth paper). Decision trees in DNA. Your tree-based background meets strand displacement.
 Paper at Nature Communications: https://www.nature.com/articles/s41467-025-66610-1
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1455,8 +1455,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.57 Molecular convolutional neural networks with DNA regulatory circuits</title>
-<description>An earlier convolutional DNA network. Compare with item 5.13.
+<title>Molecular convolutional neural networks with DNA regulatory circuits</title>
+<description>Syllabus item 5.57 (depth paper). An earlier convolutional DNA network. Compare with item 5.13.
 Publisher page (DOI): https://doi.org/10.1038/s42256-022-00502-7
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1470,8 +1470,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.15 Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
-<description>Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
+<title>Beyond the well-mixed tube: enzymes, surfaces, compartments and cells</title>
+<description>Syllabus item 5.15 (core lesson). Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.15.mp3" length="2533684" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.15</guid>
 <pubDate>Mon, 16 Nov 2026 13:53:00 +0000</pubDate>
@@ -1481,8 +1481,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.16 Nonlinear decision-making with enzymatic neural networks</title>
-<description>Neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.
+<title>Nonlinear decision-making with enzymatic neural networks</title>
+<description>Syllabus item 5.16 (core paper). Neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/36261553/
 Publisher page (DOI): https://doi.org/10.1038/s41586-022-05218-7
 
@@ -1497,8 +1497,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.34 A spatially localized architecture for fast and modular DNA computing</title>
-<description>Gates tethered to DNA origami so that signals pass between neighbours. Faster, and the same sequences can be reused in different places.
+<title>A spatially localized architecture for fast and modular DNA computing</title>
+<description>Syllabus item 5.34 (depth paper). Gates tethered to DNA origami so that signals pass between neighbours. Faster, and the same sequences can be reused in different places.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/28737747/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1512,8 +1512,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.42 A synthetic protein-level neural network in mammalian cells</title>
-<description>Winner-take-all computation built from designed proteins inside cells. The same architecture as item 5.9, in a different chemistry.
+<title>A synthetic protein-level neural network in mammalian cells</title>
+<description>Syllabus item 5.42 (depth paper). Winner-take-all computation built from designed proteins inside cells. The same architecture as item 5.9, in a different chemistry.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11758091/
 Publisher page (DOI): https://doi.org/10.1126/science.add8468
 
@@ -1528,8 +1528,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.43 Synthetic neuromorphic computing in living cells</title>
-<description>Perceptron-like gene circuits in bacteria.
+<title>Synthetic neuromorphic computing in living cells</title>
+<description>Syllabus item 5.43 (depth paper). Perceptron-like gene circuits in bacteria.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC9509348/
 Publisher page (DOI): https://doi.org/10.1038/s41467-022-33288-8
 
@@ -1544,8 +1544,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.52 Zibo Chen: What's really cool is when it's functional and predictable</title>
-<description>The designed-protein route to molecular circuits, from one of its builders. Pairs with item 5.42.
+<title>Zibo Chen: What's really cool is when it's functional and predictable</title>
+<description>Syllabus item 5.52 (depth podcast). The designed-protein route to molecular circuits, from one of its builders. Pairs with item 5.42.
 Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats-really-cool-is-when-its-functional/id1555947480?i=1000619254212</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.52.mp3" length="177988" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.52</guid>
@@ -1556,8 +1556,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.17 Self-assembly as computation: tiles, nucleation and equilibrium</title>
-<description>Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.</description>
+<title>Self-assembly as computation: tiles, nucleation and equilibrium</title>
+<description>Syllabus item 5.17 (core lesson). Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.17.mp3" length="3052078" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.17</guid>
 <pubDate>Mon, 16 Nov 2026 13:59:00 +0000</pubDate>
@@ -1567,8 +1567,8 @@ Episode in Apple Podcasts: https://podcasts.apple.com/gb/podcast/zibo-chen-whats
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.18 Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly</title>
-<description>Pattern recognition with no circuit at all: 917 DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, 150 hours, and it is the best example of computation falling out of a physical process.
+<title>Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly</title>
+<description>Syllabus item 5.18 (core paper). Pattern recognition with no circuit at all: 917 DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, 150 hours, and it is the best example of computation falling out of a physical process.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10794147/
 Publisher page (DOI): https://doi.org/10.1038/s41586-023-06890-z
 
@@ -1583,8 +1583,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.19 A thermodynamically favoured molecular computer</title>
-<description>Published September 2026. A scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two 25-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It is the experimental answer to the question lesson 2.7 raises, and it challenges the assumption that molecular computing must be slow and single-use.
+<title>A thermodynamically favoured molecular computer</title>
+<description>Syllabus item 5.19 (core paper). Published September 2026. A scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two 25-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It is the experimental answer to the question lesson 2.7 raises, and it challenges the assumption that molecular computing must be slow and single-use.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC13581610/
 Publisher page (DOI): https://doi.org/10.1038/s41586-026-10996-5
 
@@ -1599,8 +1599,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.35 Diverse and robust molecular algorithms using reprogrammable DNA self-assembly</title>
-<description>One set of tiles, many six-bit algorithms. Self-assembly as a reprogrammable computer.
+<title>Diverse and robust molecular algorithms using reprogrammable DNA self-assembly</title>
+<description>Syllabus item 5.35 (depth paper). One set of tiles, many six-bit algorithms. Self-assembly as a reprogrammable computer.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/30894725/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1614,8 +1614,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.20 DNA storage as a computer's memory</title>
-<description>Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.</description>
+<title>DNA storage as a computer's memory</title>
+<description>Syllabus item 5.20 (core lesson). Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.20.mp3" length="3280865" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.20</guid>
 <pubDate>Mon, 16 Nov 2026 14:03:00 +0000</pubDate>
@@ -1625,8 +1625,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.21 Ideas: The journey to DNA data storage</title>
-<description>Microsoft's DNA storage team on the engineering that has to work before any computing can happen: writing, random access, reading, error correction and cost. Listen for where they place the bottleneck; it is not where most computing papers put it.
+<title>Ideas: The journey to DNA data storage</title>
+<description>Syllabus item 5.21 (core podcast). Microsoft's DNA storage team on the engineering that has to work before any computing can happen: writing, random access, reading, error correction and cost. Listen for where they place the bottleneck; it is not where most computing papers put it.
 Episode page: https://www.microsoft.com/en-us/research/?p=1103874
 Episode player: https://microsoftresearch.podcast.show/episode/138524698</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.21.mp3" length="201285" type="audio/mpeg"/>
@@ -1638,8 +1638,8 @@ Episode player: https://microsoftresearch.podcast.show/episode/138524698</descri
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.22 A primordial DNA store and compute engine</title>
-<description>Your lab's flagship. Listen as if you had to defend it to a computer architect: what is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?
+<title>A primordial DNA store and compute engine</title>
+<description>Syllabus item 5.22 (core paper). Your lab's flagship. Listen as if you had to defend it to a computer architect: what is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/39174834/
 Publisher page (DOI): https://doi.org/10.1038/s41565-024-01771-6
 
@@ -1654,8 +1654,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.23 Molecular-level similarity search brings computing to DNA data storage</title>
-<description>The most convincing AI-shaped workload yet run in DNA: a neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over 1.6 million images happens by chemistry. With BINND it is a second case of machine learning used to design the molecules.
+<title>Molecular-level similarity search brings computing to DNA data storage</title>
+<description>Syllabus item 5.23 (core paper). The most convincing AI-shaped workload yet run in DNA: a neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over 1.6 million images happens by chemistry. With BINND it is a second case of machine learning used to design the molecules.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8346626/
 Publisher page (DOI): https://doi.org/10.1038/s41467-021-24991-z
 
@@ -1670,8 +1670,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.24 Parallel molecular computation on digital data stored in DNA</title>
-<description>Computation on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule 110. The clearest statement of what parallelism inside storage does and does not give you.
+<title>Parallel molecular computation on digital data stored in DNA</title>
+<description>Syllabus item 5.24 (core paper). Computation on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule 110. The clearest statement of what parallelism inside storage does and does not give you.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10500265/
 Publisher page (DOI): https://doi.org/10.1073/pnas.2217330120
 
@@ -1686,8 +1686,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.46 Molecular digital data storage using DNA</title>
-<description>The standard review of DNA storage: encoding, synthesis, random access, sequencing and cost.
+<title>Molecular digital data storage using DNA</title>
+<description>Syllabus item 5.46 (depth paper). The standard review of DNA storage: encoding, synthesis, random access, sequencing and cost.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/31068682/
 
 NotebookLM: Deep Dive, Longer length. Focus prompt to paste:
@@ -1701,8 +1701,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.47 Random access in large-scale DNA data storage</title>
-<description>The 200-megabyte demonstration with primer-based random access.
+<title>Random access in large-scale DNA data storage</title>
+<description>Syllabus item 5.47 (depth paper). The 200-megabyte demonstration with primer-based random access.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/29457795/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1716,8 +1716,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.48 Three NC State storage papers: dynamic access, file operations and stability</title>
-<description>The NC State line before the 2024 engine: reading files without destroying them, primers that select groups of files, and why chemical stability belongs in the design from the start.
+<title>Three NC State storage papers: dynamic access, file operations and stability</title>
+<description>Syllabus item 5.48 (depth paper). The NC State line before the 2024 engine: reading files without destroying them, primers that select groups of files, and why chemical stability belongs in the design from the start.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7293219/
 Tomek et al. (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC8192770/
 Matange et al. (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC7921107/
@@ -1733,8 +1733,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.49 Parallel molecular data storage by printing epigenetic bits on DNA</title>
-<description>Writing data by methylating premade DNA instead of synthesising new strands: 350 bits per reaction. A different answer to the cost of writing.
+<title>Parallel molecular data storage by printing epigenetic bits on DNA</title>
+<description>Syllabus item 5.49 (depth paper). Writing data by methylating premade DNA instead of synthesising new strands: 350 bits per reaction. A different answer to the cost of writing.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC11499255/
 Publisher page (DOI): https://doi.org/10.1038/s41586-024-08040-5
 
@@ -1749,8 +1749,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.53 The first ever DNA computer engine and storage device</title>
-<description>A second, longer conversation about the 2024 engine. An alternative to item 0.2.
+<title>The first ever DNA computer engine and storage device</title>
+<description>Syllabus item 5.53 (depth podcast). A second, longer conversation about the 2024 engine. An alternative to item 0.2.
 Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-the-first-ever-dna-computer-engine-and-storage-device</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.53.mp3" length="185748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.53</guid>
@@ -1761,8 +1761,8 @@ Episode page: https://somewhereonearth.buzzsprout.com/2265960/episodes/15706356-
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.54 The Backup Plan</title>
-<description>Interviews with people building DNA storage companies, including one on DNA-based computation at Catalog. The commercial view of the field.
+<title>The Backup Plan</title>
+<description>Syllabus item 5.54 (depth podcast). Interviews with people building DNA storage companies, including one on DNA-based computation at Catalog. The commercial view of the field.
 Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-introduction</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.54.mp3" length="172462" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.54</guid>
@@ -1773,8 +1773,8 @@ Series page: https://shows.acast.com/the-back-up-plan/episodes/the-backup-plan-i
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.30 Enzyme-free nucleic acid dynamical systems</title>
-<description>A chemical oscillator built from strand displacement alone. The closest thing the field has to a clock.
+<title>Enzyme-free nucleic acid dynamical systems</title>
+<description>Syllabus item 5.30 (depth paper). A chemical oscillator built from strand displacement alone. The closest thing the field has to a clock.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/29242317/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1788,8 +1788,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.31 Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components</title>
-<description>The engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands.
+<title>Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components</title>
+<description>Syllabus item 5.31 (depth paper). The engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC5331218/
 Publisher page (DOI): https://doi.org/10.1038/ncomms14373
 
@@ -1804,8 +1804,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.32 Effective design principles for leakless strand displacement systems</title>
-<description>How to design gates so that a spurious output needs several unlikely events at once. Von Neumann's redundancy, in base pairs.
+<title>Effective design principles for leakless strand displacement systems</title>
+<description>Syllabus item 5.32 (depth paper). How to design gates so that a spurious output needs several unlikely events at once. Von Neumann's redundancy, in base pairs.
 Free full text (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC6310779/
 Publisher page (DOI): https://doi.org/10.1073/pnas.1806859115
 
@@ -1820,8 +1820,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.33 Analog computation by DNA strand displacement circuits</title>
-<description>Addition, subtraction and multiplication on concentrations. The analog alternative to seesaw logic.
+<title>Analog computation by DNA strand displacement circuits</title>
+<description>Syllabus item 5.33 (depth paper). Addition, subtraction and multiplication on concentrations. The analog alternative to seesaw logic.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/27363950/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1835,8 +1835,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.37 Chemical Boltzmann Machines</title>
-<description>You have this one. Stochastic reaction networks that sample from learned probability distributions.
+<title>Chemical Boltzmann Machines</title>
+<description>Syllabus item 5.37 (depth paper). You have this one. Stochastic reaction networks that sample from learned probability distributions.
 Publisher page (DOI): https://doi.org/10.1007/978-3-319-66799-7_14
 Caltech repository record: https://authors.library.caltech.edu/records/tgwe9-zwv34
 
@@ -1851,8 +1851,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.44 Synthetic analog computation in living cells</title>
-<description>Analog arithmetic with three genes instead of digital logic with dozens. Sarpeshkar's argument, demonstrated.
+<title>Synthetic analog computation in living cells</title>
+<description>Syllabus item 5.44 (depth paper). Analog arithmetic with three genes instead of digital logic with dozens. Sarpeshkar's argument, demonstrated.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/23676681/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1866,8 +1866,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.50 DNA Fountain enables a robust and efficient storage architecture</title>
-<description>Fountain codes applied to DNA, approaching the capacity of the channel. The coding side of lesson 1.8.
+<title>DNA Fountain enables a robust and efficient storage architecture</title>
+<description>Syllabus item 5.50 (depth paper). Fountain codes applied to DNA, approaching the capacity of the channel. The coding side of lesson 1.8.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/28254941/
 
 NotebookLM: Deep Dive, Default length. Focus prompt to paste:
@@ -1881,8 +1881,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.55 Tools of the trade: simulators, compilers and sequence design</title>
-<description>What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.</description>
+<title>Tools of the trade: simulators, compilers and sequence design</title>
+<description>Syllabus item 5.55 (depth lesson). What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.55.mp3" length="3027884" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.55</guid>
 <pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
@@ -1892,8 +1892,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5.56 Who's who: labs, meetings and how to read the field</title>
-<description>The groups, the conferences and a way of reading a new paper in ten minutes.</description>
+<title>Who's who: labs, meetings and how to read the field</title>
+<description>Syllabus item 5.56 (depth lesson). The groups, the conferences and a way of reading a new paper in ten minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/5.56.mp3" length="3065602" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-5.56</guid>
 <pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
@@ -1903,8 +1903,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.1 Sizing the problem</title>
-<description>What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.</description>
+<title>Sizing the problem</title>
+<description>Syllabus item 6.1 (core lesson). What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.1.mp3" length="3545375" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.1</guid>
 <pubDate>Mon, 16 Nov 2026 14:23:00 +0000</pubDate>
@@ -1914,8 +1914,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.2 The design space: seven routes to molecular AI</title>
-<description>Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
+<title>The design space: seven routes to molecular AI</title>
+<description>Syllabus item 6.2 (core lesson). Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.2.mp3" length="3663627" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.2</guid>
 <pubDate>Mon, 16 Nov 2026 14:24:00 +0000</pubDate>
@@ -1925,8 +1925,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.3 Training of physical neural networks</title>
-<description>The review of how people train neural networks that live in physical hardware: training in simulation, physics-aware training, equilibrium propagation, local rules and perturbation. Every method in it is a candidate for training chemistry, and none was written with chemistry in mind. That gap is an opportunity.
+<title>Training of physical neural networks</title>
+<description>Syllabus item 6.3 (core paper). The review of how people train neural networks that live in physical hardware: training in simulation, physics-aware training, equilibrium propagation, local rules and perturbation. Every method in it is a candidate for training chemistry, and none was written with chemistry in mind. That gap is an opportunity.
 PubMed record: https://pubmed.ncbi.nlm.nih.gov/40903603/
 Publisher page (DOI): https://doi.org/10.1038/s41586-025-09384-2
 
@@ -1941,8 +1941,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.4 The interface and the clock</title>
-<description>The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.</description>
+<title>The interface and the clock</title>
+<description>Syllabus item 6.4 (core lesson). The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.4.mp3" length="2665832" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.4</guid>
 <pubDate>Mon, 16 Nov 2026 14:26:00 +0000</pubDate>
@@ -1952,8 +1952,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.5 Open problems, and how to choose yours</title>
-<description>Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.</description>
+<title>Open problems, and how to choose yours</title>
+<description>Syllabus item 6.5 (core lesson). Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.5.mp3" length="2993299" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.5</guid>
 <pubDate>Mon, 16 Nov 2026 14:27:00 +0000</pubDate>
@@ -1963,8 +1963,8 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.6 Capstone at the desk: a two-page architecture memo</title>
-<description>Write the case for one architecture, with a resource estimate and kill criteria, and have Claude review it as a sceptical computer architect.
+<title>Capstone at the desk: a two-page architecture memo</title>
+<description>Syllabus item 6.6 (core lab). Write the case for one architecture, with a resource estimate and kill criteria, and have Claude review it as a sceptical computer architect.
 Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/main/labs/6.6</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.6.mp3" length="248527" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.6</guid>
@@ -1975,8 +1975,8 @@ Prompt and notebooks on GitHub: https://github.com/alcjudge81/dna-ai-audio/tree/
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.7 Molecular Programming Decadal Flightplan: Panel on collaboration, parts 1 and 2</title>
-<description>Recorded around the field's exercise to sketch its next ten years. Useful for hearing what working researchers think the bottlenecks are.
+<title>Molecular Programming Decadal Flightplan: Panel on collaboration, parts 1 and 2</title>
+<description>Syllabus item 6.7 (depth podcast). Recorded around the field's exercise to sketch its next ten years. Useful for hearing what working researchers think the bottlenecks are.
 Part 1 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717563314
 Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-programming-decadal-flightplan-panel-on-collaboration/id1555947480?i=1000717567584</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.7.mp3" length="204492" type="audio/mpeg"/>
@@ -1988,8 +1988,8 @@ Part 2 in Apple Podcasts: https://podcasts.apple.com/gb/podcast/molecular-progra
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6.8 What would change my mind: milestones and kill criteria</title>
-<description>How to set numbers in advance that would tell you a direction is working or dead.</description>
+<title>What would change my mind: milestones and kill criteria</title>
+<description>Syllabus item 6.8 (depth lesson). How to set numbers in advance that would tell you a direction is working or dead.</description>
 <enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/6.8.mp3" length="3347268" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-6.8</guid>
 <pubDate>Mon, 16 Nov 2026 14:30:00 +0000</pubDate>

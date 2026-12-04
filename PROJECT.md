@@ -114,8 +114,10 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
   just after the block of the item named in its `pairs` (that lesson plus the core items after it, before the next core lesson).
   A depth item paired with a lesson in another phase stays at the end of its own phase, and depth lessons stay where the syllabus
   puts them, because their quick recall answers the lesson before them in syllabus order. Season = phase (phases 0 and 1 share
-  season 1); episode number = listening position in the season; pubDates follow the same order. Titles keep the syllabus id, so
-  "Episode 12" can be "5.39". GUIDs never change, so a reorder never re-downloads anything.
+  season 1); episode number = listening position in the season; pubDates follow the same order. GUIDs never change, so a
+  reorder never re-downloads anything. Since 4 December 2026 (Alex saw "Episode 7" titled "1.13" and read it as misnumbered),
+  feed titles carry no syllabus id: the episode number is the only number in the title, and the notes open with
+  "Syllabus item <id> (<track> <kind>)", the id the spoken audio and the hub use. The public page shows both.
 - Every external link must be verified before it goes in the syllabus; record how in the link's `check` field, and pass the
   check date as `on` (for example `"25 Nov"`) when it is not 16 November. `doi()` means the DOI came from PubMed; for a DOI
   opened directly, use `web("Publisher page (DOI)", url, "opened", date)`.

@@ -40,16 +40,16 @@ for ph in PHASES:
         if not (os.path.exists(mp3) and os.path.exists(side)): continue
         gi += 1; season = max(1, ph["n"]); season_n[season] = season_n.get(season, 0) + 1
         s = json.load(open(side))
-        desc = it.get("sum") or it.get("why") or ""
+        desc = f"Syllabus item {it['id']} ({it['track']} {it['kind']}). " + (it.get("sum") or it.get("why") or "")
         for l in it.get("links") or []: desc += f"\n{l['label']}: {l['url']}"
         if it.get("nlm"):                       # same prompt as the hub's Copy prompt button
             n = it["nlm"]; desc += f"\n\nNotebookLM: {n['format']}, {n['length']} length. Focus prompt to paste:\n{NLM_PREAMBLE} {n['focus']}"
-        eps.append({"id": it["id"], "title": f"{it['id']} {it['title']}", "desc": desc, "season": season, "ep": season_n[season], "secs": s["seconds"],
+        eps.append({"id": it["id"], "title": it["title"], "desc": desc, "season": season, "ep": season_n[season], "secs": s["seconds"],
                     "bytes": os.path.getsize(mp3), "date": format_datetime(T0 + datetime.timedelta(minutes=gi)), "depth": it["track"] == "depth"})
 x = ['<?xml version="1.0" encoding="UTF-8"?>',
      '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">', "<channel>",
      "<title>DNA Computing Audio Course</title>", f"<link>{BASE}/</link>", "<language>en-us</language>",
-     "<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Episodes are numbered in listening order; the number at the start of each title is its place in the syllabus.</description>",
+     "<description>A personal audio course on computing, analog and digital machines, how AI models are built, and molecular computing. Episodes are numbered in listening order. Each episode's notes give its syllabus item number, which the spoken audio and the course hub use.</description>",
      "<itunes:author>DNA Computing Audio Course</itunes:author>", "<itunes:type>serial</itunes:type>", "<itunes:explicit>false</itunes:explicit>",
      f'<itunes:image href="{BASE}/cover.jpg"/>', '<itunes:category text="Education"/>', "<itunes:block>Yes</itunes:block>"]
 for e in eps:
@@ -64,7 +64,7 @@ h = ['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="vie
      "<style>body{font:17px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px 18px;color:#15202b;background:#f2f5f7}h1{font-size:28px;line-height:1.15}h2{font-size:17px;margin:22px 0 6px}audio{width:100%}code{word-break:break-all}p.m{color:#586675;font-size:15px}@media(prefers-color-scheme:dark){body{background:#0e141a;color:#e5ecf2}p.m{color:#9ba9b6}}</style></head><body>",
      "<h1>DNA Computing Audio Course</h1>", f"<p>Podcast feed address, for Follow a Show by URL in a podcast app:</p><p><code>{BASE}/feed.xml</code></p>",
      f"<p class='m'>{len(eps)} episodes, in listening order. Tap one to play it here.</p>"]
-for e in eps: h += [f"<h2>{escape(e['title'])}</h2>", f'<audio controls preload="none" src="audio/{e["id"]}.mp3"></audio>']
+for e in eps: h += [f"<h2>Season {e['season']}, episode {e['ep']}: {escape(e['title'])} <small>(syllabus {e['id']})</small></h2>", f'<audio controls preload="none" src="audio/{e["id"]}.mp3"></audio>']
 h.append("</body></html>")
 open(f"{ROOT}/index.html", "w", encoding="utf-8").write("\n".join(h) + "\n")
 print("feed built:", len(eps), "episodes,", round(sum(e["secs"] for e in eps) / 60), "min")
