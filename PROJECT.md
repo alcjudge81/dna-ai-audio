@@ -116,11 +116,11 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    concentration): 10 s at 10 nM, about 17 minutes at 1 nM, as 6.1 says; the 0.69 form holds only with one reactant in large
    excess) and its brief; 5.10's bits figure (four to five bits, by 1.8's rule); "this year" and similar phrases in
    0.1, 2.7, 5.1, 5.17 and 5.56 now name the year.
-   Phase reviews: WRITTEN for phases 1 to 3 (1.14, 2.21, 3.29); phases 4 to 6 (4.21, 5.60, 6.9) to follow. One per phase, kind
+   Phase reviews: WRITTEN 4 Dec for all six phases (1.14, 2.21, 3.29, 4.21, 5.60, 6.9), about 1,350 to 2,000 words each. One per phase, kind
    `review` (helper `review()` in `syllabus_data.py`), the last episode of its phase in the feed. Rules in `STYLE` under PHASE
    REVIEWS: every closing question that no later quick recall on the core path answers, minus any the next phase's first lesson
    asks, then two to four from earlier phases, then the phase goal; depth-lesson questions last, as optional; answers use only
-   what the lessons say.
+   what the lessons say. 6.9 also closes the course: after the phase goal it asks for the six abilities from 0.1.
    Lead-in names: TO DO. The names spoken in lead-ins were never pronunciation-audited; check them as in item 7.
    Re-render: IN PROGRESS. Every lesson's spoken text changed, so all 50 lessons re-render, then the reviews.
 

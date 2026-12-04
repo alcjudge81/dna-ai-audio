@@ -34,9 +34,14 @@ PHASE REVIEWS (one per phase, kind 'review', the last episode of its phase)
 - Purpose: spaced retrieval with answers. B asks; '[think]'; A answers in two to four sentences. A never lectures beyond the answer.
 - Questions: every self-check question of the phase's lessons that no later quick recall answers on the core path (skip one the
   next phase's first lesson asks, so its recall is not spoiled), then two to four key questions from earlier phases, then the
-  phase goal as a closing question. Depth lessons' questions go last, introduced as optional.
-- Facts: only what the lessons themselves say. Answers paraphrase the lesson that asked the question; name that lesson.
-- Length: 1,400 to 2,000 words (about ten to fourteen minutes with the pauses). No cold open beyond two sentences; no recap.
+  phase goal as a closing question. Depth lessons' questions go last, after a '---', introduced as optional. The phase 6
+  review ends the core path, so after its goal it also asks for the six abilities named in lesson 0.1.
+- Facts: only what the lessons themselves say. Answers paraphrase the lesson that asked the question. B names that lesson,
+  with a few words on its topic, at its first question ('Lesson two point two, on the price of precision.').
+- Opinion questions ('which row do you think...') get the lesson's own reasons, not a verdict; questions only the listener
+  can answer get the shape of a good answer.
+- Length: 1,400 to 2,000 words (about ten to fifteen minutes with the pauses). No cold open beyond two sentences; no recap.
+  Phase 4's review runs a little under, at about 1,350 words, because the phase has fewer lessons.
 """
 
 BRIEFS = {

@@ -1,0 +1,111 @@
+# 4.21 Phase 4 review
+
+This is the review for phase four, on building models like BINND, with Claude as your hands. As before: answer out loud in the silence, then listen for the answer and the lesson it came from.
+
+[B] Lesson four point two, the design review of BINND. Why were the two strands interleaved, and what would a filter see if they were not?
+
+[think]
+
+So that each base sits beside its would-be partner: position one of strand one, then position twenty of strand two, and so on, in a grid four rows by forty columns. A filter three or four columns wide then sees a candidate base pair with its neighbours, where the stacking that stabilises a duplex lives. Laid end to end, a base and its partner would sit at opposite ends of the input, and no small filter could look at both.
+
+[B] What does the sixty-six percent result tell you about simulated labels?
+
+[think]
+
+The same kind of network, trained on labels computed from free energies, scored sixty-six percent on the real data. Trained on measurements, it scored eighty-three. A model cannot learn what its labels do not contain, and the measured labels are what make the paper.
+
+[B] Lesson four point three, on the workflow and its silent failures. What is wrong with reporting the best test score out of twenty configurations?
+
+[think]
+
+That number is the best of twenty, which is not what a single run would give, so it flatters the model: you have tuned on the test set. The check is two held-out sets, one for tuning and one touched once.
+
+[B] How would you check whether the experimental batch is confounded with the label?
+
+[think]
+
+Record the batch, the plate and the date as columns, and test whether a model given only those can predict the label. If it can, your model may be learning the day rather than the binding, and your main result is in trouble. Every purely computational check passes this failure, which is why it so often survives to publication.
+
+[B] Lesson four point five, on the training script. What two things must change when you switch from training to evaluation, and what goes wrong if you forget each?
+
+[think]
+
+First, evaluation mode, which stops dropout switching units off and makes batch normalisation use its stored statistics. Forget it, and your validation score is quietly wrong and noisy. Second, no-grad, which stops the software recording operations for a backward pass. Forget it, and you waste memory, which on a large validation set can be the difference between fitting and not.
+
+[B] What does on logits mean in the name of a loss function, and what breaks if you ignore it?
+
+[think]
+
+It means: hand me the network's raw output, and I will apply the sigmoid myself, more accurately than doing it in two steps. If the model already applies a sigmoid and you use this loss, the squeeze happens twice, and training barely moves.
+
+[B] Lesson four point six, on sequence-to-function models. What are physics-based tools good at, and what are they blind to?
+
+[think]
+
+They are good at equilibrium duplexes in bulk solution, which is what their parameters were measured for. They are blind to kinetics, to surfaces, and to the artefacts of your particular assay. That gap is what BINND learned: about nine points of area under the curve over Primer3, and fifteen over NUPACK.
+
+[B] What does residual learning mean here, and when is it the right choice?
+
+[think]
+
+Take the physics prediction, and train a network to predict the difference between it and the truth. The model starts from everything the physics knows and spends its capacity only on what the physics misses. That is often the best use of a small measured set.
+
+[B] Lesson four point eight, on directing Claude. Name the six items on the one-page specification.
+
+[think]
+
+The decision the model serves. The data, with its schema. The metric, and the number that would count as success. The baselines, both the trivial one and the physical one. The split rule, with what you want to generalise to. And the compute budget.
+
+[B] Which three judgments do not delegate, and why is the split one of them?
+
+[think]
+
+The split, what counts as generalisation, and when to stop. The split is yours because deciding what would be a fair test of the thing you actually want to know is a scientific judgment about your domain, not a software decision. A random split is the common default, and only you know that your test has to hold out whole baits or whole sequence families.
+
+[B] Three from earlier phases. From lesson three point one: what is the difference between a validation set and a test set?
+
+[think]
+
+The validation set is held out from training and used to tune the settings and decide when to stop. The test set is held out further still, and used once, at the end, for the honest score. Mix the two up, and you get lesson four point three's failure: tuning on the test set.
+
+[B] From lesson three point four: recite the four demands that backpropagation makes of hardware.
+
+[think]
+
+The backward path must know the forward weights exactly. Every activation must be stored until the backward pass needs it. The error signals are signed, and they span a wide range. And the updates are tiny, and must add up faithfully over millions of steps. BINND was trained on graphics processors, which meet all four with ease.
+
+[B] From lesson one point seven: what would a design-rule checker for DNA have to tell you, and how could a model like BINND supply one?
+
+[think]
+
+It would have to say which sequences, at which concentrations, will not interfere with one another. Lesson four point six gave a route: run the predictor backwards and ask for a set of strands that do not interact. That gives you an orthogonal set, which every large circuit and every storage library needs.
+
+[B] And the goal of phase four. Read a paper like BINND as a set of design decisions, and say how you would direct Claude to build, test and criticise a model of that kind.
+
+[think]
+
+BINND's seven decisions are the question it answers, where the labels come from, the encoding, the architecture, the training, how it is judged, and what generalising means. To direct Claude: write the one-page specification, ask for a plan before code, and insist on the smallest end-to-end version. Then run four tests every time: shapes, overfit one batch, shuffled labels falling to chance, and a baseline comparison on the same split. Finish with an adversarial review in a fresh session, and keep the split, generalisation and when to stop for yourself.
+
+---
+
+That is the core of phase four. If you took the depth lesson on design and the wet-lab loop, here are its three questions. If not, you are done.
+
+[B] Lesson four point fourteen. Why does hard optimisation against a model tend to find its blind spots?
+
+[think]
+
+A network is accurate where it was trained and arbitrary everywhere else, and in those empty regions its surface still has peaks, which are artefacts of its own shape. An optimiser climbs to the highest point and cannot tell which peaks are real, so the harder you push, the more likely you are standing on an artefact. Screening tests the model where your data are; optimisation tests it where they are not.
+
+[B] What does disagreement across an ensemble tell you?
+
+[think]
+
+That you have probably left the region the data covered. Score every candidate with several models, trained with different seeds, architectures or folds; keep the candidates they all like, and distrust the ones where they disagree. The spread across the ensemble is your best cheap estimate of uncertainty.
+
+[B] Why is the best predicted candidate often not the most informative experiment?
+
+[think]
+
+The best predicted candidate is usually one the model is already confident about, so measuring it teaches you little. The most informative experiment is often one the model is unsure about, because the result will move it. Bayesian optimisation balances the two, preferring candidates that are predicted to be good, or poorly understood, or both.
+
+That is phase four. Phase five is the field of molecular computing itself.

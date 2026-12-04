@@ -153,7 +153,7 @@
      "kind": "lesson",
      "track": "core",
      "title": "Reliable computing from unreliable parts",
-     "mins": 8,
+     "mins": 9,
      "sum": "Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.",
      "pairs": null,
      "script": true,
@@ -1624,7 +1624,7 @@
      "mins": 11,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (the BINND design review, the project workflow, training scripts, sequence-to-function models and directing Claude), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
-     "script": false,
+     "script": true,
      "audio": false
     }
    ]
@@ -3006,7 +3006,7 @@
      "mins": 15,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (strand displacement, chemical programs, circuits, DNA neural networks, learning, surfaces, self-assembly and storage), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
-     "script": false,
+     "script": true,
      "audio": false
     }
    ]
@@ -3148,7 +3148,7 @@
      "mins": 12,
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
-     "script": false,
+     "script": true,
      "audio": false
     }
    ]

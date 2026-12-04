@@ -1,0 +1,119 @@
+# 6.9 Phase 6 review
+
+This is the review for phase six, and the last episode of the core path: the open questions from this phase, four from across the course, the phase goal, and then the six abilities the map promised. Answer each one out loud in the silence, then listen for the answer and the lesson it came from.
+
+[B] Lesson six point one, sizing the problem. Why does depth, and not throughput, rule out training by gradient descent in a tube?
+
+[think]
+
+Because training is a chain of about a million sequential updates, each depending on the last. At one hour per round, that is a hundred and fourteen years. At one minute per round, about as fast as a thermal cycler goes, it is still nearly two years. Molecules can supply almost any number of events at once, but no amount of width shortens a chain.
+
+[B] Lesson six point two, the seven routes. Name them.
+
+[think]
+
+One: train in software, run in chemistry. Two: put the tube in the training loop. Three: learning rules in the chemistry itself. Four: computing centred on storage. Five: evolution and selection as the learning algorithm. Six: let the answer be the equilibrium. And seven, the road surface under the rest: space, meaning tethering, compartments, enzymes and cells.
+
+[B] For route four, say which step is the molecular step, and why it is a bottleneck in the electronic version.
+
+[think]
+
+The molecular step is retrieval: find the stored items closest to a query, which hybridisation does across the whole archive at once. Modern AI leans on that operation constantly, and in silicon it is limited by memory, by how fast memory can be scanned. It also tolerates delay, which suits a slow machine.
+
+[B] What are the two open questions behind the idea of very wide, very shallow molecular networks?
+
+[think]
+
+The first belongs to machine learning: can a very wide, shallow model do what a deep one does? There is no settled answer. The second belongs to you: a wide layer needs a wide address space, and only the storage row of the scorecard has one, which leads back to routes four and seven.
+
+[B] Lesson six point four, on the interface and the clock. Name the four ways of writing information into molecules, and say which one avoids synthesis.
+
+[think]
+
+Synthesis, base by base, which is flexible, expensive and takes days. Enzymatic synthesis, advancing quickly but not yet the norm. Combining or marking ready-made pieces, like the twenty twenty-four scheme that set methyl marks on prefabricated DNA, the way a printer sets movable type. And dispensing strands that already exist. The third is the one that avoids synthesis altogether.
+
+[B] What plays the part of the clock in a molecular computer, and roughly how fast does it tick?
+
+[think]
+
+Whatever adds the next thing or changes the conditions: a robot pipetting in the next instruction strands, a thermal cycler, a pump. Call it a minute per tick, on a good day, against a billion ticks a second in silicon. That is why the robot is part of the computer.
+
+[B] Lesson six point five, on open problems. Which three problems does most of the field wait on, and why those?
+
+[think]
+
+Predicting cross-binding at scale, circuits that can be run again and again, and error-driven learning in chemistry. Nothing large can be built without predictable binding, nothing iterative without reuse, and nothing can be called training without learning from error.
+
+[B] Name four things a chemical engineer brings that this field is short of.
+
+[think]
+
+The lesson named five. Thinking in rates and residence times. Thinking in transport. Thinking in scale-up. Thinking in control, since a training loop with a tube in it is a control loop. And process economics: almost nobody in the field can give the cost per operation of their computer.
+
+[B] What would have to be true, by when, for you to drop the direction you are most excited about today?
+
+[think]
+
+That one is yours alone, and the lesson gave only its shape: a result, and a date, decided before you start, because it is much easier to be honest in advance than afterwards. If you have not written yours down yet, the desk capstone asks for three.
+
+[B] Four from across the course. From lesson two point two: where do the analog and digital cost curves cross, and how many bits does a bulk DNA signal carry?
+
+[think]
+
+They cross at around six to eight bits. A bulk DNA signal carries three to five, and lesson six point one set that against the four to eight bits that running a trained model needs, with more for training.
+
+[B] From lesson three point four: recite the four demands that backpropagation makes of hardware.
+
+[think]
+
+Exact mirrored weights on the backward path. Every activation stored until the backward pass needs it. Signed error signals spanning a wide range. And tiny updates that add up faithfully over millions of steps. Chemistry meets none of them easily, which is why routes three and five look for other ways to learn.
+
+[B] From lesson four point eight: which three judgments do not delegate?
+
+[think]
+
+The split, what counts as generalisation, and when to stop. Choosing your problem is the same kind of judgment, on a larger scale.
+
+[B] From lesson five point two: a fast strand displacement reaction, at one nanomolar. Roughly how long is its half-time?
+
+[think]
+
+About a thousand seconds: seventeen minutes. At a hundred nanomolar, ten seconds. And because total concentration is capped, a circuit with more species runs at lower concentrations, and slower. That is the dilution law of lesson six point one.
+
+[B] The goal of phase six. Estimate what an AI workload would demand of a molecular system, compare the architectures on offer, and say how you would choose a problem worth a PhD.
+
+[think]
+
+The workload is wide, deep and vast: about ten to the twenty-fifth operations for a large training run, a hundred layers per pass and a million sequential updates. Chemistry offers endless events at three to five bits, few species and slow steps, so throughput is not the bottleneck; organisation is: addressing, precision, depth, and input and output. Compare architectures with the seven routes and one test: which step is molecular, and is it the bottleneck in the electronic version? Then choose a problem by its importance, by whether a first experiment would teach you something either way, and by your own edge.
+
+[B] And the last question of the core path. The map promised six abilities. How many can you name?
+
+[think]
+
+One: explain computation without mentioning silicon, and what any physical system must provide to do it. Two: put numbers on the trade between analog and digital, and on what an operation costs in energy and time. Three: follow an AI model from data to weights to predictions, and say what each step demands of the hardware. Four: direct Claude to build, test and criticise a model like BINND, and know which judgments stay yours. Five: place any paper in molecular computing on the map within ten minutes. Six: estimate what an AI workload would demand of a molecular system, compare the architectures, and choose problems worth several years of your life.
+
+That is the core path. The desk capstone is where you put the six to work.
+
+---
+
+If you took the depth lesson on milestones and kill criteria, here are its three questions.
+
+[B] Lesson six point eight. Why must a kill criterion be written before the work starts?
+
+[think]
+
+Because the value you place on weak evidence rises once you have paid for it. Because an unwritten target drifts until success is whatever you achieved. And because ambiguity is comfortable, and it is the most expensive state a project can be in.
+
+[B] What is the difference between a milestone and a leading indicator?
+
+[think]
+
+A milestone is the goal itself: a number, a measurement method, and a date, perhaps eighteen months away. A leading indicator is a mechanism-level number that moves early, in the direction the milestone needs, so you have something to watch in the meantime. For reuse, the milestone might be a hundred rounds, and the indicator the fraction of signal lost per round over the first five.
+
+[B] For error-driven learning in chemistry, what single measurement would distinguish it from the additive kind?
+
+[think]
+
+Accuracy that rises measurably on a second pass through the same training examples. Additive learning cannot do that, because a second pass adds the same thing again. Error-driven learning can.
+
+That is the end of the course.

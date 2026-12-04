@@ -1,0 +1,171 @@
+# 5.60 Phase 5 review
+
+This is the review for phase five, the field of molecular computing. It is a long one, so keep each answer to a sentence or two out loud, then listen for mine and the lesson it came from.
+
+[B] Lesson five point one, the field in one sitting. Why did the search era end?
+
+[think]
+
+Because the arithmetic settled it by the end of the nineteen nineties. Adleman's method paid for every candidate in molecules, and exponential growth eats any constant factor, however many molecules a tube holds.
+
+[B] On the scoreboard, which row do you think most limits what can be built today, and why?
+
+[think]
+
+There is no single right answer, so judge yours by its reason. A strong case is the species count, a few hundred, held down by leak and crosstalk, which grow with every species added, and by dilution, which slows everything as species multiply. Another is learning, demonstrated once, of the additive kind, with no error signal.
+
+[B] Lesson five point two, on strand displacement. How large is the ratio between a fast displacement rate constant and the leak rate constant, and why does that number matter?
+
+[think]
+
+About a million to one: a few million per molar per second against one to ten for leak. That ratio is the dynamic range of the mechanism, and every scaling limit in the phase comes from it.
+
+[B] A reaction at a rate constant of a million per molar per second, with species at ten nanomolar. Roughly how long is its half-time?
+
+[think]
+
+About a hundred seconds. The rate constant times the concentration is a hundredth per second, and one divided by a hundredth is a hundred. That sits between the lesson's two anchors: ten seconds at a hundred nanomolar, seventeen minutes at one nanomolar.
+
+[B] Lesson five point four, on chemistry as a programming language. How does a single reaction compute the minimum of two amounts?
+
+[think]
+
+Let A and B react to make C, with nothing else going on. Whichever is in shorter supply runs out first, so the amount of C is the smaller of the two starting amounts. It does not matter how fast the reaction runs; only the amounts matter.
+
+[B] When does the stochastic reading of a reaction network matter, and why?
+
+[think]
+
+At low copy numbers. At one nanomolar in ten microlitres there are about six billion molecules, and smooth concentrations are fine. In a bacterium-sized volume, one nanomolar is less than one molecule, reactions fire one at a time at random, and identical tubes end up in different states. A design that works in a tube may not work in a droplet, because it is a different computational model.
+
+[B] Lesson five point six, on digital circuits and the scaling wall. Why is a NOT gate hard in chemistry, and how does dual-rail logic get round it?
+
+[think]
+
+A NOT gate must produce output when its input is absent, but in chemistry absence does nothing, and you cannot tell a zero from a signal that has not arrived yet. Dual-rail logic carries every bit on two strands, one meaning one and the other meaning zero, so NOT is just a swap of labels. The price is that every signal and every gate is doubled.
+
+[B] Name the six walls, and say which two would move if molecules had positions.
+
+[think]
+
+Leak, sequence space, speed, strand quality and cost, running only once, and not being able to see inside. Sequence space and speed are the two that come from the well-mixed tube, not from DNA, so they move the moment molecules have places to be.
+
+[B] Lesson five point eight, on DNA neurons. In a DNA neuron, what physical quantity is the weight, and why is the sum free?
+
+[think]
+
+The weight is the concentration of a weight molecule, set with a pipette: the input is in excess, so the weight molecule's amount fixes how much product forms. The sum is free because every product feeding a neuron is converted into the same sum strand, and identical strands pool, so their concentrations add.
+
+[B] What did winner-take-all remove from the design, and what reaction replaced it?
+
+[think]
+
+It removed the per-neuron thresholds that had to be tuned, and the negative weights that doubled the strand count. Pairwise annihilation replaced them: any two different sum strands destroy each other one for one, so the largest pile is the one left, and it is then amplified to a full-strength output.
+
+[B] Lesson five point ten, on learning in the tube. Describe the difference between what the learning network does during training and what gradient descent does.
+
+[think]
+
+Gradient descent makes a prediction, compares it with the right answer, measures the error, and changes each weight to shrink the error, a million times over. The twenty twenty-five network never predicts during training and never sees an error. A weight molecule switches on when its input bit and its class label are present together, so the memory builds up, example by example.
+
+[B] Name one property each of the three twenty twenty-five systems has, and one it lacks.
+
+[think]
+
+Cherry and Qian's network learns, of the additive kind, and runs by itself, but cannot be reused and has one layer. Song and Qian's circuit recharges with heat for sixteen rounds, but does not learn. CALCUL computes weighted sums to within a few percent, in three small layers, but does not run by itself, and was reused for only two rounds.
+
+[B] Lesson five point fifteen, beyond the well-mixed tube. What do enzymes add to a molecular circuit, and what do they cost?
+
+[think]
+
+A polymerase, a nicking enzyme and an exonuclease give continuous production and destruction, like a flow reactor with a feed and a drain, so oscillators and switches keep going for hours, with sharper thresholds too. The price is delicacy: enzymes need the right buffer and temperature, they age, and they vary from batch to batch.
+
+[B] Name the four things a cell has that a well-mixed tube lacks.
+
+[think]
+
+Recognition beyond base pairing. Location. Proofreading. And turnover, so mistakes are flushed away instead of piling up.
+
+[B] Lesson five point seventeen, on self-assembly. Why does the two-neighbour rule give tile assembly its own error correction?
+
+[think]
+
+One matching sticky end is weak enough to come apart on its own, and two are strong enough to stay. A wrongly placed tile is usually bound by only one edge, so it leaves again. That is error correction by thermodynamics, with the family likeness of proofreading: a wrong partner has to satisfy two conditions at once.
+
+[B] In the nucleation classifier, what is the input and what is the output?
+
+[think]
+
+The input is the mixture itself: each image presented as a pattern of tile concentrations. The output is which of the three possible structures nucleates and grows.
+
+[B] Lesson five point twenty, on DNA storage. Name the seven steps of the storage pipeline.
+
+[think]
+
+Encode bits into bases. Index every strand with an address. Add redundancy with error-correcting codes. Synthesise. Store, dry and cold. Access the strands you want. And read: sequence them and decode.
+
+[B] How does reading by transcription differ from reading by amplification, and why does it matter?
+
+[think]
+
+Amplification copies the stored DNA itself, using primers that match a file's address, and each access consumes or alters some of the archive. Transcription, from a promoter attached to each file, makes RNA copies and leaves the DNA in place. So the store can be read again and again without being used up.
+
+[B] In the similarity search work, what exactly did the neural network do, and what did the chemistry do?
+
+[think]
+
+The network turned each image into a DNA sequence, so that images that look alike got sequences that bind each other. It designed the molecules. The chemistry did the search: a probe made from the query image fished out its neighbours from a pool of one point six million images.
+
+[B] Two from earlier phases. From lesson two point two: state the hybrid strategy, and name the DNA design that follows it.
+
+[think]
+
+Compute a little in analog, restore the signal to clean levels, and repeat. The seesaw gate does exactly that: it adds concentrations in analog, for free, then applies a threshold and an amplifier.
+
+[B] From lesson two point nine: state the three design rules that follow from slow converters.
+
+[think]
+
+Few, fat steps. Read rarely. And keep the state in the molecules between steps. A DNA neural network that classifies in the tube and reports one fluorescent answer at the end obeys all three.
+
+[B] And the goal of phase five: place a paper on the map. Take the twenty eighteen winner-take-all network. What carries the signal, how is it restored, what limits its scale, and what would it take to make it learn?
+
+[think]
+
+Concentrations of strands carry the signal, with each weight the amount of a weight molecule. Restoration is annihilation followed by amplification to a full-strength output. Its scale is limited by the walls of the well-mixed tube, leak, sequence space and dilution, and an answer takes hours. To learn, its weights would have to be set inside the tube instead of averaged on a laptop, and in twenty twenty-five learning and reuse were each shown, separately, with no error signal yet.
+
+---
+
+That is the core of phase five. If you took the depth lessons on tools and on reading the field, here are five more. If not, you are done.
+
+[B] Lesson five point fifty-five. When would you reach for oxDNA rather than NUPACK?
+
+[think]
+
+When the question is about three-dimensional structure and mechanics: whether a nanostructure will fold and move as you think, how it bends, how a device moves. NUPACK answers equilibrium pairing questions. oxDNA follows the actual motion, at far greater cost.
+
+[B] What is every one of these tools silent about, and which lesson's missing tool would fill the gap?
+
+[think]
+
+Every one is a model with a domain of validity, set by the conditions its parameters came from, and none will tell you when you have left it. The missing tool is the one from lesson one point seven: a design-rule checker for sequence space, saying which of hundreds of real sequences, at working concentrations, will interfere.
+
+[B] Lesson five point fifty-six. Which three questions do you ask of any paper in this field?
+
+[think]
+
+The three from the map. What carries the signal? How is it kept clean? And what limits its size?
+
+[B] What does it tell you if a paper has no answer to the second question?
+
+[think]
+
+That it is a demonstration of a mechanism, not a design for a system, and that is worth knowing in the first two minutes.
+
+[B] Why should you treat a single demonstration in a small field as a single demonstration?
+
+[think]
+
+Because reviewers, collaborators and competitors are largely the same people. Claims tend to be careful, but few groups are racing to redo someone else's experiment, so a result can go a long time without being replicated.
+
+That is phase five. Phase six pulls everything together: what AI in DNA would really take.

@@ -140,10 +140,10 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <item>
 <title>Information, noise and error correction</title>
 <description>Syllabus item 1.8 (core lesson). Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3067316" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3216500" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.8</guid>
 <pubDate>Mon, 16 Nov 2026 12:12:00 +0000</pubDate>
-<itunes:duration>511</itunes:duration>
+<itunes:duration>536</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -163,10 +163,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Reliable computing from unreliable parts</title>
 <description>Syllabus item 1.9 (core lesson). Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3061125" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3215205" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:14:00 +0000</pubDate>
-<itunes:duration>510</itunes:duration>
+<itunes:duration>536</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -174,10 +174,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Search, hashing and nearest neighbours</title>
 <description>Syllabus item 1.11 (depth lesson). How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2814453" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2967237" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:15:00 +0000</pubDate>
-<itunes:duration>469</itunes:duration>
+<itunes:duration>494</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>15</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
