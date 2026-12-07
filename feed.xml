@@ -330,7 +330,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <description>Syllabus item 2.12 (depth video). The source of the mortal computation argument, from Hinton himself: why analog hardware could be far cheaper, why its knowledge cannot be copied, and what learning rule it would need. The first part is what matters for you; the rest is about AI risk.
 Lecture page: https://cser.ac.uk/news/geoff-hinton-public-lecture
 Video on YouTube: https://www.youtube.com/watch?v=rGgGOccMEiY</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.12.mp3" length="264776" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.12.mp3" length="265064" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.12</guid>
 <pubDate>Mon, 16 Nov 2026 12:27:00 +0000</pubDate>
 <itunes:duration>44</itunes:duration>
@@ -385,7 +385,7 @@ Episode page with player and transcript: https://www.thetransmitter.org/theoreti
 <item>
 <title>What a bit costs: the thermodynamics of computation</title>
 <description>Syllabus item 2.7 (core lesson). Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3355328" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.7.mp3" length="3356192" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.7</guid>
 <pubDate>Mon, 16 Nov 2026 12:31:00 +0000</pubDate>
 <itunes:duration>559</itunes:duration>
@@ -425,7 +425,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <item>
 <title>Where analog meets digital: converters and hybrid machines</title>
 <description>Syllabus item 2.9 (core lesson). Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.9.mp3" length="2833191" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.9.mp3" length="2834055" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:34:00 +0000</pubDate>
 <itunes:duration>472</itunes:duration>
@@ -436,7 +436,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <item>
 <title>A scorecard for any computing substrate</title>
 <description>Syllabus item 2.10 (core lesson). Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.10.mp3" length="3642742" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.10.mp3" length="3643174" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.10</guid>
 <pubDate>Mon, 16 Nov 2026 12:35:00 +0000</pubDate>
 <itunes:duration>607</itunes:duration>
@@ -558,7 +558,7 @@ Lessons on 3blue1brown.com: https://www.3blue1brown.com/topics/neural-networks</
 <item>
 <title>Making training work</title>
 <description>Syllabus item 3.5 (core lesson). Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.5.mp3" length="3379489" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.5.mp3" length="3378049" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:45:00 +0000</pubDate>
 <itunes:duration>563</itunes:duration>
