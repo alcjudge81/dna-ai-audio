@@ -37,7 +37,7 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <item>
 <title>Bits, gates and the digital abstraction</title>
 <description>Syllabus item 1.1 (core lesson). What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3364244" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.1.mp3" length="3366404" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:03:00 +0000</pubDate>
 <itunes:duration>561</itunes:duration>
@@ -48,10 +48,10 @@ Segment page with audio: https://www.sciencefriday.com/segments/dna-digital-data
 <item>
 <title>State, memory and time</title>
 <description>Syllabus item 1.2 (core lesson). How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3939075" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.2.mp3" length="3941379" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.2</guid>
 <pubDate>Mon, 16 Nov 2026 12:04:00 +0000</pubDate>
-<itunes:duration>656</itunes:duration>
+<itunes:duration>657</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -71,7 +71,7 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-pattern-on-the-st
 <item>
 <title>The stored-program machine and the memory hierarchy</title>
 <description>Syllabus item 1.4 (core lesson). How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.4.mp3" length="3027296" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.4.mp3" length="3026576" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.4</guid>
 <pubDate>Mon, 16 Nov 2026 12:06:00 +0000</pubDate>
 <itunes:duration>504</itunes:duration>
@@ -140,7 +140,7 @@ Episode page with player: https://player.fm/series/in-our-time-science/p-v-np</d
 <item>
 <title>Information, noise and error correction</title>
 <description>Syllabus item 1.8 (core lesson). Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3216500" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.8.mp3" length="3217076" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.8</guid>
 <pubDate>Mon, 16 Nov 2026 12:12:00 +0000</pubDate>
 <itunes:duration>536</itunes:duration>
@@ -163,7 +163,7 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Reliable computing from unreliable parts</title>
 <description>Syllabus item 1.9 (core lesson). Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3215205" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.9.mp3" length="3215493" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:14:00 +0000</pubDate>
 <itunes:duration>536</itunes:duration>
