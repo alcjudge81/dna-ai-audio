@@ -89,3 +89,16 @@
 \bNoheda\b	No-eh-da
 \bGaute\b	Gow-teh
 \bBrainScaleS\b	Brain Scales
+# 7 Dec 2026, from Alex's listening (1.1 and 1.2). Sources: Merriam-Webster, opened 7 Dec 2026: cascade (ˌ)kas-ˈkād,
+# asynchronous (ˌ)ā-ˈsiŋ-krə-nəs, copy ˈkä-pē, separate verb ˈse-pə-ˌrāt and adjective ˈse-p(ə-)rət.
+# Kokoro reduced the first vowel of cascadable, said copies/copied with a short i, and asynchronous as uh-SINK-ruh-nus.
+\b([Cc])ascadable\b	\1ass-cadable
+\b([Cc])opies\b	\1oppees
+\b([Cc])opied\b	\1oppeed
+\b([Aa])synchronous\b	\1-synchronous
+# separate: Kokoro always says the adjective (SEP-rit). Verb (SEP-uh-rate) only with a cue: a word before it (to, can, we,
+# that, which...), an object after it (the, them, two, a name's), or "separate timescales" not after a determiner or number.
+# Otherwise adjective. "that" assumes a relative clause ("housekeeping that separate code"); "that separate question" would be wrong.
+\b([Tt]o|[Cc]an|[Cc]ould|[Ww]ill|[Ww]ould|[Mm]ust|[Ss]hould|[Mm]ay|[Mm]ight|[Cc]annot|[Ww]e|[Yy]ou|[Tt]hey|I|[Nn]ever|[Tt]hen|[Ll]et['’]s|[Dd]on['’]t|[Dd]oesn['’]t|[Dd]idn['’]t|[Nn]ot|[Tt]hat|[Ww]hich|[Ww]ho) separate\b	\1 sepperate
+\b([Ss])eparate (?=(?:the|them|it|this|these|those|its|their|our|your|his|her|two|three|four|five|six|seven|eight|nine|ten|[A-Z][\w-]*['’]s)\b)	\1epperate 
+(?<!\ba )(?<!\btwo )(?<!\bthree )(?<!\bfour )(?<!\bmany )(?<!\bits )(?<!\btheir )(?<!\bthe )\b([Ss])eparate (?=time ?scales\b)	\1epperate 
