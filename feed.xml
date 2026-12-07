@@ -174,7 +174,7 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Search, hashing and nearest neighbours</title>
 <description>Syllabus item 1.11 (depth lesson). How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2967237" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.11.mp3" length="2967669" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.11</guid>
 <pubDate>Mon, 16 Nov 2026 12:15:00 +0000</pubDate>
 <itunes:duration>494</itunes:duration>
@@ -185,10 +185,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Phase 1 review</title>
 <description>Syllabus item 1.14 (core review). The phase's closing questions that no later lesson answers (gates, memory and time, the memory hierarchy, what can be computed, abstraction, information and reliable computing), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.14.mp3" length="4173645" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/1.14.mp3" length="4174797" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-1.14</guid>
 <pubDate>Mon, 16 Nov 2026 12:16:00 +0000</pubDate>
-<itunes:duration>695</itunes:duration>
+<itunes:duration>696</itunes:duration>
 <itunes:season>1</itunes:season>
 <itunes:episode>16</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -196,10 +196,10 @@ Audiobook listing: https://www.audiobooksnow.com/audiobook/the-information/31824
 <item>
 <title>Computing by analogy</title>
 <description>Syllabus item 2.1 (core lesson). What an analog computer is, how one was programmed, and why a reaction network is one.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3375457" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.1.mp3" length="3378625" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.1</guid>
 <pubDate>Mon, 16 Nov 2026 12:17:00 +0000</pubDate>
-<itunes:duration>562</itunes:duration>
+<itunes:duration>563</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
@@ -301,10 +301,10 @@ Episode in Apple Podcasts: https://podcasts.apple.com/us/podcast/ep-185-bringing
 <item>
 <title>Mortal computation: machines that learn in their own physics</title>
 <description>Syllabus item 2.5 (core lesson). Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2882873" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/2.5.mp3" length="2884169" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-2.5</guid>
 <pubDate>Mon, 16 Nov 2026 12:25:00 +0000</pubDate>
-<itunes:duration>480</itunes:duration>
+<itunes:duration>481</itunes:duration>
 <itunes:season>2</itunes:season>
 <itunes:episode>9</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
