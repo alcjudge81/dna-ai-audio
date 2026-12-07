@@ -607,7 +607,7 @@ Episode page with player: https://ocdevel.com/mlg/25</description>
 <item>
 <title>Sequences: from recurrence to attention</title>
 <description>Syllabus item 3.9 (core lesson). Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3157172" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.9.mp3" length="3157748" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.9</guid>
 <pubDate>Mon, 16 Nov 2026 12:49:00 +0000</pubDate>
 <itunes:duration>526</itunes:duration>
@@ -819,7 +819,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <item>
 <title>Reinforcement learning and evolution as optimisers</title>
 <description>Syllabus item 3.23 (depth lesson). Learning from reward and from selection, and why population methods suit hardware that can only run forwards.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.23.mp3" length="3167985" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/3.23.mp3" length="3168849" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-3.23</guid>
 <pubDate>Mon, 16 Nov 2026 13:05:00 +0000</pubDate>
 <itunes:duration>528</itunes:duration>
@@ -857,7 +857,7 @@ Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetic
 <item>
 <title>BINND dissected: a design review</title>
 <description>Syllabus item 4.2 (core lesson). The paper taken apart decision by decision: framing, data, encoding, architecture, training, evaluation and limits, with the questions to ask of any model like it.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.2.mp3" length="3588013" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.2.mp3" length="3587869" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.2</guid>
 <pubDate>Mon, 16 Nov 2026 13:08:00 +0000</pubDate>
 <itunes:duration>598</itunes:duration>
@@ -891,7 +891,7 @@ Blog post: https://karpathy.github.io/2019/04/25/recipe/</description>
 <item>
 <title>PyTorch by ear: the anatomy of a training script</title>
 <description>Syllabus item 4.5 (core lesson). Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences.</description>
-<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.5.mp3" length="3262733" type="audio/mpeg"/>
+<enclosure url="https://alcjudge81.github.io/dna-ai-audio/audio/4.5.mp3" length="3263885" type="audio/mpeg"/>
 <guid isPermaLink="false">dna-ai-audio-4.5</guid>
 <pubDate>Mon, 16 Nov 2026 13:11:00 +0000</pubDate>
 <itunes:duration>544</itunes:duration>
