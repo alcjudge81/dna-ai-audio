@@ -109,6 +109,14 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    Majikes, Buterez, Zibo, Erlich. Karishma Matange (first author of BINND) is a woman; checked 1 Dec 2026 that no script,
    brief or syllabus entry gives her a wrong first name or pronoun.
    A spoken sample of the fixes is in project files, pronunciation/fixed-names-sample-2026-11-30.mp3.
+   7 Dec 2026, from Alex's listening to 1.1 and 1.2: cascadable (first syllable as in cascade), copies and copied (KAH-peez,
+   KAH-peed), asynchronous (AY-SING-kruh-nus) and separate, all from Merriam-Webster. "separate" is a heteronym: Kokoro always
+   says the adjective (SEP-rit), so lexicon.tsv makes it the verb (SEP-uh-rate) only with a cue, the way reuse is handled: a
+   word before it (to, can, we, that, which...), an object after it (the, them, two, a name's), or "separate timescales"
+   after no determiner or number. Every script was checked: the verb rules hit 1.2 (twice), 1.14, 4.2, 4.5 and 5.1, and every
+   other "separate" is the adjective. A new script that uses "separate" as a verb without one of those cues needs a new rule.
+   25 episodes re-rendered (the words appear across all phases). Before-and-after sample in project files,
+   pronunciation/fixed-words-sample-2026-12-07.mp3.
 8. **Course improvements from the 1 December review**, which Alex approved on 4 December 2026.
    Thinking pauses: DONE 4 Dec. A `[think]` line in a script is 6.5 s of silence (about 7 s with the paragraph gap, under 6 s
    at 1.25x). Every lesson but 0.1 has one after its quick recall question and one after each closing question, each closing
