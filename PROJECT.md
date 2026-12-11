@@ -20,7 +20,7 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `hub_batches.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
 
 Feed address: `https://alcjudge81.github.io/dna-ai-audio/feed.xml` (Apple Podcasts: Library, the three-dot menu, Follow a Show by URL).
-Since 11 December 2026 the hub shows both near the top ("Listen in a podcast app"): the feed address with a Copy button, a link
+Since 11 December 2026 the hub shows both near the top in "Listen in a podcast app", a collapsible box closed by default (Alex, 11 Dec): the feed address with a Copy button, a link
 to the podcast page (`https://alcjudge81.github.io/dna-ai-audio/`), and Apple's steps for iPhone or iPad and for Mac. The
 addresses live in `PODCAST` in `engine/build_hub.py`; both were opened on 11 Dec 2026 (fetched: the page shows the feed address,
 the feed is RSS 2.0 whose first item is "The map"). The steps come from Apple's support pages, read that day: iPhone guide

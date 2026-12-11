@@ -63,8 +63,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,t
 .script{border-left:3px solid var(--line);padding-left:12px;display:flex;flex-direction:column;gap:10px;font-size:16px}
 .script p.vb{color:var(--accent);font-weight:500}.script hr{border:0;border-top:1px solid var(--line);width:100%;margin:2px 0}
 audio{width:100%;height:44px}
-.feed{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.feed .lab{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.feed{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.feed summary{cursor:pointer;font-weight:600}.feed .body{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin-top:10px}
 .feed input{width:100%;font-family:var(--font-mono);font-size:13.5px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
 .feed ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px}.feed .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:6px}
@@ -92,16 +92,16 @@ footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);paddin
 <button type="button" id="r-150" data-rate="1.5" aria-pressed="false">1.5×</button></div>
 </section>
 <section class="next" aria-label="Next up"><div class="lab">Next on the core path</div><div class="t" id="next-t">Loading.</div><div class="source" id="next-m"></div><button type="button" class="btn" id="next-b">Go to it</button></section>
-<section class="feed" aria-label="Podcast feed"><div class="lab">Listen in a podcast app</div>
+<details class="feed" id="feed"><summary>Listen in a podcast app</summary><div class="body">
 <p>Follow the course feed once and every episode arrives in your podcast app, in listening order.</p>
 <label class="source" for="feed-url">Feed address</label><input id="feed-url" type="text" readonly>
 <div class="btns"><button type="button" class="btn" id="feed-copy">Copy feed address</button><a class="btn ghost" id="feed-page" target="_blank" rel="noopener">Open the podcast page</a></div>
 <ol><li>iPhone or iPad, Apple Podcasts: tap Library, tap the More button (three dots), tap Follow a Show by URL, paste the address, then tap Follow.</li>
 <li>Mac, Podcasts app: choose File, then Follow a Show by URL, paste the address, then click Follow.</li></ol>
-<p class="chk" id="feed-chk"></p></section>
+<p class="chk" id="feed-chk"></p></div></details>
 <details class="how"><summary>How to use this page</summary>
 <ul>
-<li>Lessons play here. Once you follow the course feed in your podcast app (above), listen there instead: it keeps playing with the phone locked.</li>
+<li>Lessons play here. Once you follow the course feed in your podcast app (see Listen in a podcast app, above), listen there instead: it keeps playing with the phone locked.</li>
 <li>Papers: open the link, save the PDF, add it to a NotebookLM notebook, choose Deep Dive and the length shown, paste the focus prompt, and generate.</li>
 <li>Depth items are optional. Tick what you finish. Depth left lists the ones you skipped, so you can come back.</li>
 <li>Each link says how it was checked. A search link opens a search for the item until a direct link has been verified.</li>
