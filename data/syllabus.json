@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "preamble": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears.",
+ "podcast": {
+  "page": {
+   "label": "Podcast page",
+   "url": "https://alcjudge81.github.io/dna-ai-audio/",
+   "check": "opened",
+   "on": "11 Dec"
+  },
+  "feed": {
+   "label": "Feed address",
+   "url": "https://alcjudge81.github.io/dna-ai-audio/feed.xml",
+   "check": "opened",
+   "on": "11 Dec"
+  }
+ },
  "phases": [
   {
    "n": 0,

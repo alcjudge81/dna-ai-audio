@@ -12,7 +12,13 @@ for ph in PHASES:
         side = f"{ROOT}/audio/{it['id']}.json"
         it["audio"] = os.path.exists(f"{ROOT}/audio/{it['id']}.mp3") and os.path.exists(side); stats["audio"] += it["audio"]
         if it["audio"]: it["mins"] = max(1, round(json.load(open(side))["seconds"] / 60))
-data = {"updated": datetime.date.today().isoformat(), "preamble": NLM_PREAMBLE, "phases": PHASES}
+# The podcast's public page and feed (GitHub Pages, built from main; same BASE as build_feed.py). Both opened 11 Dec 2026.
+# Apple steps are from Apple's support pages, opened 11 Dec 2026: support.apple.com/guide/iphone/iph19bb8e705/ios ("Add shows by URL")
+# and support.apple.com/guide/podcasts/podf17151dc/mac.
+BASE = "https://alcjudge81.github.io/dna-ai-audio"
+PODCAST = {"page": {"label": "Podcast page", "url": f"{BASE}/", "check": "opened", "on": "11 Dec"},
+           "feed": {"label": "Feed address", "url": f"{BASE}/feed.xml", "check": "opened", "on": "11 Dec"}}
+data = {"updated": datetime.date.today().isoformat(), "preamble": NLM_PREAMBLE, "podcast": PODCAST, "phases": PHASES}
 json.dump(data, open(f"{ROOT}/data/syllabus.json", "w"), indent=1, ensure_ascii=False)
 tpl = open(f"{HERE}/index.template.html", encoding="utf-8").read()
 open(f"{ROOT}/site/index.html", "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
