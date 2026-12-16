@@ -17,7 +17,8 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `site/index.html` | The private course hub (a claude.ai artifact). `data/hub.json` holds its slug. |
 | `labs/<id>/` | Desk labs: `PROMPT.md` (paste into Claude Code), `starter.ipynb`, `reference.ipynb`. Generated from `labs/_src/`. |
 | `labs/dnalab.py` | The finished pieces of desk labs 1 and 2 (pair generation, free energies, encodings, the network, the training loop) that later labs import. `labs/_work/` is git-ignored: data, models and Alex's own notes and memo stay there. |
-| `engine/*.py` | `tts_lib.py`, `render_queue.py`, `build_hub.py`, `hub_batches.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
+| `engine/listening.py` | The one listening order (`listening_order`, `episodes`) that both the feed and the hub use, with season and episode numbers. |
+| `engine/*.py` | `tts_lib.py`, `listening.py`, `render_queue.py`, `build_hub.py`, `hub_batches.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
 
 Feed address: `https://alcjudge81.github.io/dna-ai-audio/feed.xml` (Apple Podcasts: Library, the three-dot menu, Follow a Show by URL).
 Since 11 December 2026 the hub shows both near the top in "Listen in a podcast app", a collapsible box closed by default (Alex, 11 Dec): the feed address with a Copy button, a link
@@ -147,7 +148,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
 
 ## Rules
 
-- Feed order (`engine/build_feed.py`, `listening_order`), set 1 December 2026 at Alex's request so lead-ins sit beside their
+- Feed and hub order (`engine/listening.py`, `listening_order`), set 1 December 2026 at Alex's request so lead-ins sit beside their
   lessons: within each phase, lessons, labs and core items keep syllabus order. Each depth item that is not a lesson moves up to
   just after the block of the item named in its `pairs` (that lesson plus the core items after it, before the next core lesson).
   A depth item paired with a lesson in another phase stays at the end of its own phase, and depth lessons stay where the syllabus
@@ -157,6 +158,10 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
   reorder never re-downloads anything. Since 4 December 2026 (Alex saw "Episode 7" titled "1.13" and read it as misnumbered),
   feed titles carry no syllabus id: the episode number is the only number in the title, and the notes open with
   "Syllabus item <id> (<track> <kind>)", the id the spoken audio and the hub use. The public page shows both.
+  Since 16 December 2026 (Alex found the hub and the feed in different orders) the hub lists items in this same listening
+  order, not syllabus order, and each row shows its podcast number (S1 E7) beside the syllabus id. Both builders take the
+  order from `engine/listening.py`, so they cannot drift; change the order there only. `data/syllabus.json` and
+  `briefs.md` keep syllabus order. A phase heading's goal and counts are unchanged.
 - Every external link must be verified before it goes in the syllabus; record how in the link's `check` field, and pass the
   check date as `on` (for example `"25 Nov"`) when it is not 16 November. `doi()` means the DOI came from PubMed; for a DOI
   opened directly, use `web("Publisher page (DOI)", url, "opened", date)`.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-16",
  "preamble": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears.",
  "podcast": {
   "page": {
@@ -30,7 +30,9 @@
      "sum": "What the course builds and in what order, and the three questions to ask of any computer: what carries the signal, how it is kept clean, and what limits its size.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 1
     },
     {
      "id": "0.2",
@@ -49,7 +51,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 1,
+     "ep": 2
     }
    ]
   },
@@ -67,7 +71,9 @@
      "sum": "What a bit is physically, why a handful of gates is enough to build anything, and the five things a physical system needs before it can be a logic family.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 3
     },
     {
      "id": "1.2",
@@ -78,7 +84,9 @@
      "sum": "How feedback turns logic into memory, why computers need a clock, and what a well-mixed tube does without one.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 4
     },
     {
      "id": "1.3",
@@ -97,7 +105,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible. The chapter split is approximate."
+     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible. The chapter split is approximate.",
+     "season": 1,
+     "ep": 5
     },
     {
      "id": "1.4",
@@ -108,7 +118,9 @@
      "sum": "How a processor, memory and storage divide the work, why moving data now costs more than arithmetic, and where DNA sits in the hierarchy.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 6
     },
     {
      "id": "1.5",
@@ -119,7 +131,9 @@
      "sum": "Turing machines, universality, and why Adleman's experiment could not scale: what massive parallelism buys and what it never will.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 8
     },
     {
      "id": "1.6",
@@ -138,7 +152,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible."
+     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible.",
+     "season": 1,
+     "ep": 9
     },
     {
      "id": "1.7",
@@ -149,7 +165,9 @@
      "sum": "How layers and contracts let small teams design chips with billions of transistors, and which of those layers molecular programming has and lacks.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 11
     },
     {
      "id": "1.8",
@@ -160,7 +178,9 @@
      "sum": "Bits as reduced uncertainty, the capacity of a noisy channel, how codes buy reliability, and how many bits one analog signal can carry.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 12
     },
     {
      "id": "1.9",
@@ -171,7 +191,9 @@
      "sum": "Von Neumann's answer to faulty components, biology's answer in kinetic proofreading, and what both imply for leak and error in DNA circuits.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 14
     },
     {
      "id": "1.10",
@@ -190,7 +212,9 @@
      ],
      "pairs": "1.5",
      "pick": false,
-     "note": "Also in Apple Podcasts under In Our Time: Science."
+     "note": "Also in Apple Podcasts under In Our Time: Science.",
+     "season": 1,
+     "ep": 10
     },
     {
      "id": "1.11",
@@ -201,7 +225,9 @@
      "sum": "How computers find things by content, why that is hard in many dimensions, and why hybridisation is a physical version of the same lookup.",
      "pairs": "1.5",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 15
     },
     {
      "id": "1.12",
@@ -221,7 +247,9 @@
      ],
      "pairs": "1.8",
      "pick": false,
-     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible."
+     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible.",
+     "season": 1,
+     "ep": 13
     },
     {
      "id": "1.13",
@@ -241,7 +269,9 @@
      ],
      "pairs": "1.4",
      "pick": false,
-     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive.",
+     "season": 1,
+     "ep": 7
     },
     {
      "id": "1.14",
@@ -252,7 +282,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (gates, memory and time, the memory hierarchy, what can be computed, abstraction, information and reliable computing), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 1,
+     "ep": 16
     }
    ]
   },
@@ -270,7 +302,9 @@
      "sum": "What an analog computer is, how one was programmed, and why a reaction network is one.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 1
     },
     {
      "id": "2.2",
@@ -281,7 +315,9 @@
      "sum": "Why each extra bit costs an analog system four times the energy and a digital system one more wire, where the crossover sits, and where the noise in a tube of DNA really comes from.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 2
     },
     {
      "id": "2.3",
@@ -305,7 +341,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: why the cost of precision grows differently in analog and digital systems; where the crossover sits; and the case for hybrid computing with periodic signal restoration. Skip circuit-level derivations. End with what this implies for computing with chemical concentrations."
-     }
+     },
+     "season": 2,
+     "ep": 3
     },
     {
      "id": "2.4",
@@ -316,7 +354,9 @@
      "sum": "How a grid of resistors multiplies a matrix in one step, what goes wrong when you build it, and what the same structure looks like in chemistry.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 5
     },
     {
      "id": "2.5",
@@ -327,7 +367,9 @@
      "sum": "Hinton's argument for hardware whose knowledge cannot be copied, the training methods it needs, and the odd position DNA holds, with a copyable part and a mortal part.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 9
     },
     {
      "id": "2.6",
@@ -356,7 +398,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how physics-aware training splits the work between the real physical system and a digital model; what the physical system must provide (controllable parameters, repeatability); and what limited accuracy. End with how the same method would apply to a chemical reaction network."
-     }
+     },
+     "season": 2,
+     "ep": 10
     },
     {
      "id": "2.7",
@@ -367,7 +411,9 @@
      "sum": "Landauer's limit, Bennett's reversible computers, the trade between speed, accuracy and energy, and an honest energy account for a DNA gate.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 15
     },
     {
      "id": "2.8",
@@ -391,7 +437,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "In Apple Podcasts, open the show and scroll to this episode (early 2021)."
+     "note": "In Apple Podcasts, open the show and scroll to this episode (early 2021).",
+     "season": 2,
+     "ep": 16
     },
     {
      "id": "2.9",
@@ -402,7 +450,9 @@
      "sum": "Why converters dominate the cost of analog machines, and what plays the part of writing, reading and the clock when the computer is a tube.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 18
     },
     {
      "id": "2.10",
@@ -413,7 +463,9 @@
      "sum": "Thirteen questions that size up any computer, applied to silicon, the brain, analog chips, a well-mixed DNA circuit and DNA storage.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 19
     },
     {
      "id": "2.11",
@@ -442,7 +494,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: the argument that Turing-style models fit digital hardware but not physical dynamics; the proposed alternative, fluent computing; and concrete examples of unconventional substrates. Keep the philosophy brief. End with how a chemical reaction network would be described in these terms."
-     }
+     },
+     "season": 2,
+     "ep": 20
     },
     {
      "id": "2.12",
@@ -466,7 +520,9 @@
      ],
      "pairs": "2.5",
      "pick": true,
-     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive.",
+     "season": 2,
+     "ep": 11
     },
     {
      "id": "2.13",
@@ -491,7 +547,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on the final sections on analog hardware and mortal computation, and on why the forward-forward rule avoids the needs of backpropagation. Summarise the algorithm itself in two minutes."
-     }
+     },
+     "season": 2,
+     "ep": 12
     },
     {
      "id": "2.14",
@@ -517,7 +575,9 @@
      ],
      "pairs": "2.4",
      "pick": false,
-     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive.",
+     "season": 2,
+     "ep": 6
     },
     {
      "id": "2.15",
@@ -546,7 +606,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the authors count bits and energy for translation and replication; how close each sits to the Landauer bound; and why cells pay more than the minimum. End with implications for the energy budget of an engineered molecular computer."
-     }
+     },
+     "season": 2,
+     "ep": 17
     },
     {
      "id": "2.16",
@@ -575,7 +637,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a crossbar array multiplies a matrix by a vector; device non-idealities and how they limit accuracy; the cost of analog-to-digital conversion; and the difference between training and inference on such hardware. Skip fabrication detail."
-     }
+     },
+     "season": 2,
+     "ep": 7
     },
     {
      "id": "2.17",
@@ -604,7 +668,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the claimed parallels between transistor circuits and chemical reaction circuits; why analog computation saves parts and energy in cells; and the worked examples. End with what this suggests for cell-free DNA circuits."
-     }
+     },
+     "season": 2,
+     "ep": 4
     },
     {
      "id": "2.18",
@@ -633,7 +699,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a network that settles to an energy minimum can compute gradients by comparing two settled states; why that needs only local information; and what physical systems could run it. Keep the equations verbal."
-     }
+     },
+     "season": 2,
+     "ep": 13
     },
     {
      "id": "2.19",
@@ -659,7 +727,9 @@
      ],
      "pairs": "2.5",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 2,
+     "ep": 14
     },
     {
      "id": "2.20",
@@ -679,7 +749,9 @@
      ],
      "pairs": "2.4",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 2,
+     "ep": 8
     },
     {
      "id": "2.21",
@@ -690,7 +762,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (analog machines, the price of precision, in-memory computing, mortal computation, energy, converters and the scorecard), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 2,
+     "ep": 21
     }
    ]
   },
@@ -708,7 +782,9 @@
      "sum": "What changes and what stays the same when you move from the tree-based methods you know to networks that learn their own features.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 1
     },
     {
      "id": "3.2",
@@ -719,7 +795,9 @@
      "sum": "Neurons, layers, the forward pass and how to count parameters, with the arithmetic a machine must do to run one.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 3
     },
     {
      "id": "3.3",
@@ -743,7 +821,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 4
     },
     {
      "id": "3.4",
@@ -754,7 +834,9 @@
      "sum": "How a network assigns blame to millions of weights in one backward sweep, and the four things that sweep demands of the hardware.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 5
     },
     {
      "id": "3.5",
@@ -765,7 +847,9 @@
      "sum": "Minibatches, learning rates, Adam, normalisation, dropout and early stopping: the knobs, what each is for, and which ones BINND turned.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 8
     },
     {
      "id": "3.6",
@@ -794,7 +878,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 9
     },
     {
      "id": "3.7",
@@ -805,7 +891,9 @@
      "sum": "Why sharing one small filter across a sequence works, how filters become motif detectors, and why BINND interleaves its two strands.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 10
     },
     {
      "id": "3.8",
@@ -829,7 +917,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 11
     },
     {
      "id": "3.9",
@@ -840,7 +930,9 @@
      "sum": "Why recurrent networks gave way to attention, what a transformer block computes, and why attention is a soft version of lookup by content.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 12
     },
     {
      "id": "3.10",
@@ -864,7 +956,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 13
     },
     {
      "id": "3.11",
@@ -875,7 +969,9 @@
      "sum": "Pretraining, fine-tuning and learning from examples in the prompt, plus what DNA and protein language models can and cannot do for synthetic oligos.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 15
     },
     {
      "id": "3.12",
@@ -904,7 +1000,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 16
     },
     {
      "id": "3.13",
@@ -928,7 +1026,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: why learned features beat hand-designed ones; how backpropagation trains multilayer networks; and what convolutional and recurrent networks each assume about data. Note what the 2015 view missed. Keep it conceptual."
-     }
+     },
+     "season": 3,
+     "ep": 17
     },
     {
      "id": "3.14",
@@ -939,7 +1039,9 @@
      "sum": "Counting the arithmetic in a training run, what a GPU provides, why memory traffic is the bottleneck, and the workload profile any new hardware has to meet.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 19
     },
     {
      "id": "3.15",
@@ -950,7 +1052,9 @@
      "sum": "Why inference survives on four to eight bits and training does not, what binary networks show, and why noise can help.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 20
     },
     {
      "id": "3.16",
@@ -974,7 +1078,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the definition of a hardware lottery; the historical examples, including why neural networks waited for GPUs; and the argument that specialised hardware narrows which ideas get tried. End with what the essay implies for a radically different substrate such as molecular computing."
-     }
+     },
+     "season": 3,
+     "ep": 21
     },
     {
      "id": "3.17",
@@ -985,7 +1091,9 @@
      "sum": "The menu of learning rules a physical system could run on itself, from Hebbian rules to evolution, and which have been tried in chemistry.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 23
     },
     {
      "id": "3.18",
@@ -1004,7 +1112,9 @@
      ],
      "pairs": "3.4",
      "pick": true,
-     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible."
+     "note": "Try Libby first (Wake County Public Libraries), then the audiobook hours in Spotify Premium, then Audible.",
+     "season": 3,
+     "ep": 6
     },
     {
      "id": "3.19",
@@ -1024,7 +1134,9 @@
      ],
      "pairs": "3.11",
      "pick": true,
-     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive.",
+     "season": 3,
+     "ep": 18
     },
     {
      "id": "3.20",
@@ -1048,7 +1160,9 @@
      ],
      "pairs": "3.1",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 2
     },
     {
      "id": "3.21",
@@ -1077,7 +1191,9 @@
      ],
      "pairs": "3.17",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 24
     },
     {
      "id": "3.22",
@@ -1088,7 +1204,9 @@
      "sum": "How models learn to generate, in enough detail to follow sequence-design papers.",
      "pairs": "3.11",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 27
     },
     {
      "id": "3.23",
@@ -1099,7 +1217,9 @@
      "sum": "Learning from reward and from selection, and why population methods suit hardware that can only run forwards.",
      "pairs": "3.17",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 28
     },
     {
      "id": "3.24",
@@ -1130,7 +1250,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: what self-attention computes, in words; why it parallelises better than recurrence; and the parts of a transformer block. Skip the translation benchmarks."
-     }
+     },
+     "season": 3,
+     "ep": 14
     },
     {
      "id": "3.25",
@@ -1159,7 +1281,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the weight transport problem; how random feedback weights still deliver useful error signals; and what that relaxes for a physical implementation. Keep the equations verbal."
-     }
+     },
+     "season": 3,
+     "ep": 25
     },
     {
      "id": "3.26",
@@ -1184,7 +1308,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a network with one-bit weights is trained while keeping hidden full-precision weights; what accuracy is lost; and why this matters for hardware. Keep it brief."
-     }
+     },
+     "season": 3,
+     "ep": 22
     },
     {
      "id": "3.27",
@@ -1215,7 +1341,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: what counts as physical learning; local learning rules and the contrast with backpropagation; examples in mechanical, flow and molecular systems; and the limits on what such systems can learn. End with open questions for molecular systems."
-     }
+     },
+     "season": 3,
+     "ep": 26
     },
     {
      "id": "3.28",
@@ -1241,7 +1369,9 @@
      ],
      "pairs": "3.4",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 3,
+     "ep": 7
     },
     {
      "id": "3.29",
@@ -1252,7 +1382,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (networks, backpropagation, training, convolution, attention, foundation models, compute, precision and learning rules), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 3,
+     "ep": 29
     }
    ]
   },
@@ -1288,7 +1420,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: the pulldown assay that generated the training data; how two 20-base sequences are encoded for the network; the architecture and why a convolutional network was chosen over a transformer; the baselines (NUPACK, Primer3); and how the model was used to design a hyperconnected network. End with limitations."
-     }
+     },
+     "season": 4,
+     "ep": 1
     },
     {
      "id": "4.2",
@@ -1299,7 +1433,9 @@
      "sum": "The paper taken apart decision by decision: framing, data, encoding, architecture, training, evaluation and limits, with the questions to ask of any model like it.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 2
     },
     {
      "id": "4.3",
@@ -1310,7 +1446,9 @@
      "sum": "The order of work on a modelling project, and ten failures that produce a good-looking number from a broken model, each with the check that catches it.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 3
     },
     {
      "id": "4.4",
@@ -1329,7 +1467,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "NotebookLM: Deep Dive, Default length. Focus prompt: walk through the recipe step by step, giving the reason for each step and the bug it catches."
+     "note": "NotebookLM: Deep Dive, Default length. Focus prompt: walk through the recipe step by step, giving the reason for each step and the bug it catches.",
+     "season": 4,
+     "ep": 4
     },
     {
      "id": "4.5",
@@ -1340,7 +1480,9 @@
      "sum": "Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 5
     },
     {
      "id": "4.6",
@@ -1351,7 +1493,9 @@
      "sum": "Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 7
     },
     {
      "id": "4.7",
@@ -1380,7 +1524,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the training labels were produced in silico; the architectures compared; the reported speed-ups over existing tools; and the limits of learning from simulated labels. Contrast with learning from measured binding data."
-     }
+     },
+     "season": 4,
+     "ep": 8
     },
     {
      "id": "4.8",
@@ -1391,7 +1537,9 @@
      "sum": "What to put in the brief, which tests to insist on, how to read the evidence, and which judgments stay yours.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 12
     },
     {
      "id": "4.9",
@@ -1407,7 +1555,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 13
     },
     {
      "id": "4.10",
@@ -1423,7 +1573,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 14
     },
     {
      "id": "4.11",
@@ -1439,7 +1591,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 15
     },
     {
      "id": "4.12",
@@ -1455,7 +1609,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 16
     },
     {
      "id": "4.13",
@@ -1471,7 +1627,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 17
     },
     {
      "id": "4.14",
@@ -1482,7 +1640,9 @@
      "sum": "Using a predictor to design sequences, why optimisers find a model's blind spots, and how to choose the next experiment.",
      "pairs": "4.6",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 18
     },
     {
      "id": "4.15",
@@ -1498,7 +1658,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 4,
+     "ep": 19
     },
     {
      "id": "4.16",
@@ -1517,7 +1679,9 @@
      ],
      "pairs": "4.6",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 4,
+     "ep": 9
     },
     {
      "id": "4.17",
@@ -1546,7 +1710,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: why hybridisation rates vary so widely between sequences of similar stability; what features the model used; how much data it needed; and how predictions were validated. End with what a kinetics predictor would add to a binding predictor."
-     }
+     },
+     "season": 4,
+     "ep": 10
     },
     {
      "id": "4.18",
@@ -1580,7 +1746,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the toehold-switch library was built and measured; how learned models compared with thermodynamic features; what the networks appeared to learn; and how predictions were used for design."
-     }
+     },
+     "season": 4,
+     "ep": 11
     },
     {
      "id": "4.19",
@@ -1609,7 +1777,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how sequences are encoded; how convolutional filters act as motif detectors; training and evaluation practice; and common pitfalls in genomic data."
-     }
+     },
+     "season": 4,
+     "ep": 20
     },
     {
      "id": "4.20",
@@ -1628,7 +1798,9 @@
      ],
      "pairs": "4.5",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 4,
+     "ep": 6
     },
     {
      "id": "4.21",
@@ -1639,7 +1811,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (the BINND design review, the project workflow, training scripts, sequence-to-function models and directing Claude), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 4,
+     "ep": 21
     }
    ]
   },
@@ -1657,7 +1831,9 @@
      "sum": "Thirty years from Adleman's tube to circuits that learn: the eras, the schools, and an honest scoreboard.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 1
     },
     {
      "id": "5.2",
@@ -1668,7 +1844,9 @@
      "sum": "Toeholds, branch migration, rate constants across six orders of magnitude, catalysis and leak, and the arithmetic of how long a reaction takes.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 4
     },
     {
      "id": "5.3",
@@ -1692,7 +1870,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: toehold-mediated strand displacement and what sets its rate; toehold exchange and reversibility; catalysis and amplification; and sources of leak. Give rate constants and concentrations wherever the paper does."
-     }
+     },
+     "season": 5,
+     "ep": 5
     },
     {
      "id": "5.4",
@@ -1703,7 +1883,9 @@
      "sum": "Reaction networks as programs, what they can compute, and why a chemical engineer starts with an advantage.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 8
     },
     {
      "id": "5.5",
@@ -1732,7 +1914,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how an arbitrary unimolecular or bimolecular reaction is emulated by strand displacement; the role of fuel species and rate constants; the worked examples; and what approximations limit accuracy."
-     }
+     },
+     "season": 5,
+     "ep": 9
     },
     {
      "id": "5.6",
@@ -1743,7 +1927,9 @@
      "sum": "How seesaw gates restore signals, what the square-root circuit proved, and the six reasons well-mixed circuits stop growing.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 12
     },
     {
      "id": "5.7",
@@ -1767,7 +1953,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "In Apple Podcasts, open the show and scroll to this episode (late 2020)."
+     "note": "In Apple Podcasts, open the show and scroll to this episode (late 2020).",
+     "season": 5,
+     "ep": 13
     },
     {
      "id": "5.8",
@@ -1778,7 +1966,9 @@
      "sum": "Weights as concentrations, sums for free, thresholds and winner-take-all, and what kind of classifier the 2018 network really is.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 16
     },
     {
      "id": "5.9",
@@ -1807,7 +1997,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how memories are stored as molecules; how weighted sums, pairwise annihilation and signal restoration implement winner-take-all; why this design reached nine classes of 100-bit patterns when earlier designs handled four; and how long each classification takes."
-     }
+     },
+     "season": 5,
+     "ep": 17
     },
     {
      "id": "5.10",
@@ -1818,7 +2010,9 @@
      "sum": "The three advances of 2025, what each really showed, and how far learning in chemistry still is from training.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 21
     },
     {
      "id": "5.11",
@@ -1847,7 +2041,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: what molecular events constitute learning here; how training and testing phases are separated; the scale (classes, pattern size, time); and how this differs from gradient-based learning. End with the authors' stated limits."
-     }
+     },
+     "season": 5,
+     "ep": 22
     },
     {
      "id": "5.12",
@@ -1876,7 +2072,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: why ordinary strand-displacement circuits are single-use; how heating and cooling returns the molecules to kinetically trapped, re-armed states; the scale and number of rounds shown; and what a universal power supply enables."
-     }
+     },
+     "season": 5,
+     "ep": 23
     },
     {
      "id": "5.13",
@@ -1900,7 +2098,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the CALCUL unit computes accurate analog weighted sums and represents weights; how negative weights and the ReLU step are done; the size of the networks shown; time per operation; and how reset works. End with the limits the authors state."
-     }
+     },
+     "season": 5,
+     "ep": 24
     },
     {
      "id": "5.14",
@@ -1929,7 +2129,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: what rate-independent computation means and why it is robust; how ReLU and binary weights map onto reactions; the compile-from-a-trained-network workflow; and the examples. End with the gap between this theory and a wet-lab implementation."
-     }
+     },
+     "season": 5,
+     "ep": 25
     },
     {
      "id": "5.15",
@@ -1940,7 +2142,9 @@
      "sum": "Why the stirred tube is the least scalable architecture, and what enzymes, tethering, droplets and living cells each buy.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 30
     },
     {
      "id": "5.16",
@@ -1969,7 +2173,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the enzymatic neurons implement weights, biases and a sharp threshold; the tasks solved, including majority voting on ten bits and a two-layer network; the role of droplets; and the costs relative to enzyme-free circuits."
-     }
+     },
+     "season": 5,
+     "ep": 31
     },
     {
      "id": "5.17",
@@ -1980,7 +2186,9 @@
      "sum": "Computation by growth, pattern recognition by nucleation, and the 2026 computer that works by settling to equilibrium.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 36
     },
     {
      "id": "5.18",
@@ -2009,7 +2217,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: how images are encoded as tile concentrations; why nucleation acts like a high-dimensional decision function; the 18-image experiment; and the link to associative memory. End with speed, reuse and scaling limits."
-     }
+     },
+     "season": 5,
+     "ep": 37
     },
     {
      "id": "5.19",
@@ -2038,7 +2248,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: what thermodynamically favoured computation means compared with kinetically controlled computation; how the scaffolded design encodes a program; why it needs no error correction; and the speed and reuse figures. End with limits on scale and what kinds of computation fit this style."
-     }
+     },
+     "season": 5,
+     "ep": 38
     },
     {
      "id": "5.20",
@@ -2049,7 +2261,9 @@
      "sum": "Writing, reading and random access, the NC State line of work, and the three ways people have computed on stored data.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 40
     },
     {
      "id": "5.21",
@@ -2073,7 +2287,9 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 41
     },
     {
      "id": "5.22",
@@ -2102,7 +2318,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: how the dendricolloid material holds DNA files; the operations demonstrated (write, read, erase, reload, compute); how files are read without being consumed; the computations shown and their scale; the lifetime figures; and what is still done outside the material."
-     }
+     },
+     "season": 5,
+     "ep": 42
     },
     {
      "id": "5.23",
@@ -2131,7 +2349,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the image-to-sequence encoding was learned so that hybridisation tracks image similarity; how queries work as probes; the 1.6-million-image experiment; and retrieval quality against software methods. End with what limits scale."
-     }
+     },
+     "season": 5,
+     "ep": 43
     },
     {
      "id": "5.24",
@@ -2160,7 +2380,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how data are stored in nicks on double-stranded DNA; how one instruction is applied to all registers at once; the programs demonstrated; the number of rounds and strand exchanges; and how errors accumulate."
-     }
+     },
+     "season": 5,
+     "ep": 44
     },
     {
      "id": "5.25",
@@ -2184,7 +2406,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the seesaw gate; how thresholding and catalysis restore signals; dual-rail logic; the square-root circuit; and how long the circuits took. End with the limits the authors foresaw."
-     }
+     },
+     "season": 5,
+     "ep": 14
     },
     {
      "id": "5.26",
@@ -2208,7 +2432,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how linear threshold gates were built from seesaw gates; how the associative memory was trained in silico; the scale; and what made it hard to enlarge."
-     }
+     },
+     "season": 5,
+     "ep": 18
     },
     {
      "id": "5.27",
@@ -2232,7 +2458,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the graph was encoded in DNA; the generate-and-filter steps; how long the experiment took; and the scaling argument."
-     }
+     },
+     "season": 5,
+     "ep": 2
     },
     {
      "id": "5.28",
@@ -2256,7 +2484,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the gate design; how restoration and amplification were achieved; circuit size; and speed."
-     }
+     },
+     "season": 5,
+     "ep": 6
     },
     {
      "id": "5.29",
@@ -2285,7 +2515,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how formal reactions were implemented; the consensus network; agreement between model and experiment; and sources of error."
-     }
+     },
+     "season": 5,
+     "ep": 10
     },
     {
      "id": "5.30",
@@ -2309,7 +2541,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the formal reaction network; how it was compiled to DNA; what limited the number of oscillations; and what the authors learned about leak."
-     }
+     },
+     "season": 5,
+     "ep": 51
     },
     {
      "id": "5.31",
@@ -2338,7 +2572,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: what the compiler automates; how unpurified strands were made to work; and the calibration needed."
-     }
+     },
+     "season": 5,
+     "ep": 52
     },
     {
      "id": "5.32",
@@ -2367,7 +2603,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: where leak comes from; the redundancy principle; measured leak reduction; and the cost in speed and strand count."
-     }
+     },
+     "season": 5,
+     "ep": 53
     },
     {
      "id": "5.33",
@@ -2391,7 +2629,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how arithmetic on concentrations was implemented; accuracy achieved; and how errors grow when gates are chained."
-     }
+     },
+     "season": 5,
+     "ep": 54
     },
     {
      "id": "5.34",
@@ -2415,7 +2655,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how localisation changes kinetics; reuse of sequences; circuit sizes shown; and remaining limits."
-     }
+     },
+     "season": 5,
+     "ep": 32
     },
     {
      "id": "5.35",
@@ -2439,7 +2681,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how tiles implement a circuit layer by layer; how reprogramming works; error rates; and speed."
-     }
+     },
+     "season": 5,
+     "ep": 39
     },
     {
      "id": "5.36",
@@ -2468,7 +2712,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: what can be computed rate-independently; how such networks are trained; and the examples."
-     }
+     },
+     "season": 5,
+     "ep": 26
     },
     {
      "id": "5.37",
@@ -2499,7 +2745,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements."
-     }
+     },
+     "season": 5,
+     "ep": 55
     },
     {
      "id": "5.38",
@@ -2523,7 +2771,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need."
-     }
+     },
+     "season": 5,
+     "ep": 27
     },
     {
      "id": "5.39",
@@ -2547,7 +2797,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the winner-take-all network step by step; the reservoir-computing proposal; and open problems."
-     }
+     },
+     "season": 5,
+     "ep": 19
     },
     {
      "id": "5.40",
@@ -2571,7 +2823,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a decision tree is implemented molecularly; memory and strand-count scaling; tasks shown; and how it compares with DNA neural networks."
-     }
+     },
+     "season": 5,
+     "ep": 28
     },
     {
      "id": "5.41",
@@ -2600,7 +2854,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how a neuron is built from coupled reactions; how networks and a Turing machine follow; and the assumptions about kinetics."
-     }
+     },
+     "season": 5,
+     "ep": 11
     },
     {
      "id": "5.42",
@@ -2629,7 +2885,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how proteins implement weights and winner-take-all; what was classified; and why proteins were used."
-     }
+     },
+     "season": 5,
+     "ep": 33
     },
     {
      "id": "5.43",
@@ -2658,7 +2916,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how weights and thresholds are set genetically; the functions computed; and limits on scale."
-     }
+     },
+     "season": 5,
+     "ep": 34
     },
     {
      "id": "5.44",
@@ -2682,7 +2942,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the logarithmic-domain circuits; dynamic range; and the parts saved relative to digital designs."
-     }
+     },
+     "season": 5,
+     "ep": 56
     },
     {
      "id": "5.45",
@@ -2706,7 +2968,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how the classifier was trained and translated to DNA; accuracy on samples; and practical limits."
-     }
+     },
+     "season": 5,
+     "ep": 20
     },
     {
      "id": "5.46",
@@ -2730,7 +2994,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: the write and read pipeline; density and durability; random access methods; error correction; and cost trends."
-     }
+     },
+     "season": 5,
+     "ep": 45
     },
     {
      "id": "5.47",
@@ -2754,7 +3020,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: primer design for random access; coverage needed for decoding; and what limited scale."
-     }
+     },
+     "season": 5,
+     "ep": 46
     },
     {
      "id": "5.48",
@@ -2788,7 +3056,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: the access mechanism and what operations it allows; how it differs from PCR-based access; and limits. Use one notebook per paper."
-     }
+     },
+     "season": 5,
+     "ep": 47
     },
     {
      "id": "5.49",
@@ -2817,7 +3087,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how bits are written as methylation; the movable-type idea; read-out by nanopore; throughput; and what this changes about write cost."
-     }
+     },
+     "season": 5,
+     "ep": 48
     },
     {
      "id": "5.50",
@@ -2841,7 +3113,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: what a fountain code is; how it handles dropout and constraints on sequences; and the density achieved."
-     }
+     },
+     "season": 5,
+     "ep": 57
     },
     {
      "id": "5.51",
@@ -2860,7 +3134,9 @@
      ],
      "pairs": "5.2",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 7
     },
     {
      "id": "5.52",
@@ -2879,7 +3155,9 @@
      ],
      "pairs": "5.15",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 35
     },
     {
      "id": "5.53",
@@ -2898,7 +3176,9 @@
      ],
      "pairs": "5.22",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 49
     },
     {
      "id": "5.54",
@@ -2917,7 +3197,9 @@
      ],
      "pairs": "5.20",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 50
     },
     {
      "id": "5.55",
@@ -2928,7 +3210,9 @@
      "sum": "What NUPACK, Visual DSD, Peppercorn and oxDNA each do, and when to reach for which.",
      "pairs": "1.7",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 58
     },
     {
      "id": "5.56",
@@ -2939,7 +3223,9 @@
      "sum": "The groups, the conferences and a way of reading a new paper in ten minutes.",
      "pairs": "5.1",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 59
     },
     {
      "id": "5.57",
@@ -2964,7 +3250,9 @@
       "format": "Deep Dive",
       "length": "Default",
       "focus": "Focus on: how convolution was implemented; the number of classes; and time per classification."
-     }
+     },
+     "season": 5,
+     "ep": 29
     },
     {
      "id": "5.58",
@@ -2990,7 +3278,9 @@
      ],
      "pairs": "5.1",
      "pick": true,
-     "note": null
+     "note": null,
+     "season": 5,
+     "ep": 3
     },
     {
      "id": "5.59",
@@ -3010,7 +3300,9 @@
      ],
      "pairs": "5.6",
      "pick": false,
-     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive."
+     "note": "No YouTube Premium: keep the screen on, or add the YouTube link to NotebookLM as a source and generate a Deep Dive.",
+     "season": 5,
+     "ep": 15
     },
     {
      "id": "5.60",
@@ -3021,7 +3313,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (strand displacement, chemical programs, circuits, DNA neural networks, learning, surfaces, self-assembly and storage), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 5,
+     "ep": 60
     }
    ]
   },
@@ -3039,7 +3333,9 @@
      "sum": "What an AI workload costs in operations, memory, precision and sequential steps, and what chemistry offers in each of those currencies.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 1
     },
     {
      "id": "6.2",
@@ -3050,7 +3346,9 @@
      "sum": "Seven architectures, each scored on what has been shown, what binds it, and where a tenfold gain could come from.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 2
     },
     {
      "id": "6.3",
@@ -3079,7 +3377,9 @@
       "format": "Deep Dive",
       "length": "Longer",
       "focus": "Focus on: the families of training methods for physical neural networks; what each requires of the hardware; the scales reached so far; and open problems. End with which methods could suit a slow, noisy substrate that is hard to reset."
-     }
+     },
+     "season": 6,
+     "ep": 3
     },
     {
      "id": "6.4",
@@ -3090,7 +3390,9 @@
      "sum": "The cost and delay of writing and reading molecules, and how to design computations around a cycle time of minutes.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 4
     },
     {
      "id": "6.5",
@@ -3101,7 +3403,9 @@
      "sum": "Ten open problems, what a result on each would look like, and a way of choosing among them that uses what a chemical engineer is good at.",
      "pairs": null,
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 5
     },
     {
      "id": "6.6",
@@ -3117,7 +3421,9 @@
        "check": "record",
        "on": "30 Nov"
       }
-     ]
+     ],
+     "season": 6,
+     "ep": 6
     },
     {
      "id": "6.7",
@@ -3141,7 +3447,9 @@
      ],
      "pairs": "6.5",
      "pick": false,
-     "note": null
+     "note": null,
+     "season": 6,
+     "ep": 7
     },
     {
      "id": "6.8",
@@ -3152,7 +3460,9 @@
      "sum": "How to set numbers in advance that would tell you a direction is working or dead.",
      "pairs": "6.5",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 8
     },
     {
      "id": "6.9",
@@ -3163,7 +3473,9 @@
      "pairs": null,
      "sum": "The phase's closing questions that no later lesson answers (sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course), then a few from earlier phases and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last.",
      "script": true,
-     "audio": true
+     "audio": true,
+     "season": 6,
+     "ep": 9
     }
    ]
   }

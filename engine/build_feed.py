@@ -4,50 +4,21 @@ from email.utils import format_datetime
 from xml.sax.saxutils import escape
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 from syllabus_data import PHASES, NLM_PREAMBLE
+from listening import episodes
 BASE = "https://alcjudge81.github.io/dna-ai-audio"
 T0 = datetime.datetime(2026, 11, 16, 12, 0, tzinfo=datetime.timezone.utc)
-def listening_order(items, phase_n):
-    """Feed order for one phase. Lessons, labs and core items keep syllabus order. A depth item that is not a lesson
-    (paper, podcast, video, book) moves up to sit right after the block it pairs with: the lesson (or core item) named in
-    its `pairs`, plus the core items that follow that lesson. A depth item whose pair is in another phase stays where the
-    syllabus puts it, at the end of its own phase. Depth lessons stay put because their quick recall answers the lesson
-    before them in syllabus order. A phase review (kind "review") always comes last in its phase, after any depth lessons,
-    because it asks the questions those lessons left unanswered."""
-    reviews = [it for it in items if it["kind"] == "review"]
-    items = [it for it in items if it["kind"] != "review"]
-    def movable(it):
-        return it["track"] == "depth" and it["kind"] not in ("lesson", "lab") and it.get("pairs") \
-            and it["pairs"].split(".")[0] == str(phase_n)
-    blocks, rest = [], []                      # blocks: lists starting at a core lesson
-    for it in items:
-        if it["track"] == "core" and it["kind"] == "lesson": blocks.append([it])
-        elif it["track"] == "core" and blocks: blocks[-1].append(it)
-        elif it["track"] == "core": blocks.append([it])
-        elif not movable(it): rest.append(it)
-    home = {it["id"]: b for b in blocks for it in b}
-    extras = {id(b): [] for b in blocks}
-    for it in items:
-        if movable(it):
-            if it["pairs"] in home: extras[id(home[it["pairs"]])].append(it)
-            else: rest.append(it)
-    out = [x for b in blocks for x in b + extras[id(b)]]
-    rest_ids = {it["id"] for it in rest}
-    return out + [it for it in items if it["id"] in rest_ids] + reviews
-
-eps, gi, season_n = [], 0, {}
-for ph in PHASES:
-    order = listening_order(ph["items"], ph["n"])
-    assert sorted(i["id"] for i in order) == sorted(i["id"] for i in ph["items"])
+eps, gi = [], 0
+for ph, order in episodes(PHASES, ROOT):
     for it in order:
+        if "ep" not in it: continue
         mp3, side = f"{ROOT}/audio/{it['id']}.mp3", f"{ROOT}/audio/{it['id']}.json"
-        if not (os.path.exists(mp3) and os.path.exists(side)): continue
-        gi += 1; season = max(1, ph["n"]); season_n[season] = season_n.get(season, 0) + 1
+        gi += 1; season = it["season"]
         s = json.load(open(side))
         desc = f"Syllabus item {it['id']} ({it['track']} {it['kind']}). " + (it.get("sum") or it.get("why") or "")
         for l in it.get("links") or []: desc += f"\n{l['label']}: {l['url']}"
         if it.get("nlm"):                       # same prompt as the hub's Copy prompt button
             n = it["nlm"]; desc += f"\n\nNotebookLM: {n['format']}, {n['length']} length. Focus prompt to paste:\n{NLM_PREAMBLE} {n['focus']}"
-        eps.append({"id": it["id"], "title": it["title"], "desc": desc, "season": season, "ep": season_n[season], "secs": s["seconds"],
+        eps.append({"id": it["id"], "title": it["title"], "desc": desc, "season": season, "ep": it["ep"], "secs": s["seconds"],
                     "bytes": os.path.getsize(mp3), "date": format_datetime(T0 + datetime.timedelta(minutes=gi)), "depth": it["track"] == "depth"})
 x = ['<?xml version="1.0" encoding="UTF-8"?>',
      '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">', "<channel>",

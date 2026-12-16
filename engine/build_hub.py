@@ -3,6 +3,7 @@ import json, os, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 from syllabus_data import PHASES, NLM_PREAMBLE
 from briefs_data import BRIEFS, STYLE
+from listening import episodes
 stats = {"lessons": 0, "scripts": 0, "audio": 0}
 for ph in PHASES:
     for it in ph["items"]:
@@ -18,10 +19,14 @@ for ph in PHASES:
 BASE = "https://alcjudge81.github.io/dna-ai-audio"
 PODCAST = {"page": {"label": "Podcast page", "url": f"{BASE}/", "check": "opened", "on": "11 Dec"},
            "feed": {"label": "Feed address", "url": f"{BASE}/feed.xml", "check": "opened", "on": "11 Dec"}}
+# The hub lists items in the feed's listening order (engine/listening.py), with the same season and episode numbers;
+# data/syllabus.json keeps syllabus order.
+ordered = [dict(ph, items=items) for ph, items in episodes(PHASES, ROOT)]
 data = {"updated": datetime.date.today().isoformat(), "preamble": NLM_PREAMBLE, "podcast": PODCAST, "phases": PHASES}
 json.dump(data, open(f"{ROOT}/data/syllabus.json", "w"), indent=1, ensure_ascii=False)
 tpl = open(f"{HERE}/index.template.html", encoding="utf-8").read()
-open(f"{ROOT}/site/index.html", "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
+hub = dict(data, phases=ordered)
+open(f"{ROOT}/site/index.html", "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(hub, ensure_ascii=False).replace("</", "<\\/")))
 with open(f"{ROOT}/briefs.md", "w", encoding="utf-8") as f:
     f.write("# Lesson briefs\n\n```\n" + STYLE.strip() + "\n```\n")
     for ph in PHASES:
@@ -29,7 +34,7 @@ with open(f"{ROOT}/briefs.md", "w", encoding="utf-8") as f:
         for it in ph["items"]:
             if it["id"] in BRIEFS: f.write(f"\n### {it['id']} {it['title']} ({it['track']}, about {it['mins']} min)\n\n{BRIEFS[it['id']]}\n")
 files = [{"as": "index.html", "path": f"{ROOT}/site/index.html"}]
-for ph in PHASES:
+for ph in ordered:
     for it in ph["items"]:
         if it.get("script"): files.append({"as": f"scripts/{it['id']}.txt", "path": f"{ROOT}/scripts/{it['id']}.txt"})
         if it.get("audio"): files.append({"as": f"audio/{it['id']}.mp3", "path": f"{ROOT}/audio/{it['id']}.mp3"})
