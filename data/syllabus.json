@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16",
- "preamble": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears.",
+ "updated": "2026-12-18",
+ "nlm_background": {
+  "0": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears.",
+  "2": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear.",
+  "3": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear.",
+  "4": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly.",
+  "5": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers.",
+  "6": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, building DNA binding models, and molecular computing (strand displacement, reaction networks as programs, seesaw circuits, DNA neural networks, enzymatic and cellular circuits, self-assembly and DNA storage). Treat the listener as a colleague: use computing, machine-learning and molecular-programming terms without defining them, and spend the time on the argument, the numbers and the open problems.",
+  "1": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, new to computer science and machine learning. Explain each computing or machine-learning term in plain words the first time it appears."
+ },
  "podcast": {
   "page": {
    "label": "Podcast page",
@@ -325,7 +333,7 @@
      "track": "core",
      "title": "Analog versus digital: extrapolating from electronics to neurobiology",
      "source": "Sarpeshkar, Neural Computation 10:1601 (1998)",
-     "mins": 30,
+     "mins": 60,
      "why": "The classic quantitative comparison. Sarpeshkar derives why analog is cheaper at low precision and digital at high precision, and argues that the best machines, brains included, are hybrids that alternate analog computing with digital restoration. That hybrid picture is the template for most serious DNA architectures.",
      "links": [
       {
@@ -340,7 +348,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: why the cost of precision grows differently in analog and digital systems; where the crossover sits; and the case for hybrid computing with periodic signal restoration. Skip circuit-level derivations. End with what this implies for computing with chemical concentrations."
+      "focus": "Focus on: why the cost of precision grows differently in analog and digital systems; where the crossover sits; and the case for hybrid computing with periodic signal restoration. Skip circuit-level derivations. End with what this implies for computing with chemical concentrations.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: why the cost of precision grows differently in analog and digital systems; where the crossover sits; and the case for hybrid computing with periodic signal restoration. Skip circuit-level derivations. End with what this implies for computing with chemical concentrations."
      },
      "season": 2,
      "ep": 3
@@ -377,7 +386,7 @@
      "track": "core",
      "title": "Deep physical neural networks trained with backpropagation",
      "source": "Wright et al., Nature 601:549 (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "The cleanest demonstration that an arbitrary physical system, here optics, a vibrating plate and an electronic circuit, can be trained as a neural network by pairing it with a digital model during training. Hold on to the method, physics-aware training, because it transfers directly to a tube of DNA.",
      "links": [
       {
@@ -397,7 +406,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how physics-aware training splits the work between the real physical system and a digital model; what the physical system must provide (controllable parameters, repeatability); and what limited accuracy. End with how the same method would apply to a chemical reaction network."
+      "focus": "Focus on: how physics-aware training splits the work between the real physical system and a digital model; what the physical system must provide (controllable parameters, repeatability); and what limited accuracy. End with how the same method would apply to a chemical reaction network.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: how physics-aware training splits the work between the real physical system and a digital model; what the physical system must provide (controllable parameters, repeatability); and what limited accuracy. End with how the same method would apply to a chemical reaction network."
      },
      "season": 2,
      "ep": 10
@@ -473,7 +483,7 @@
      "track": "core",
      "title": "Toward a formal theory for computing machines made out of whatever physics offers",
      "source": "Jaeger, Noheda and van der Wiel, Nature Communications 14:4911 (2023)",
-     "mins": 30,
+     "mins": 60,
      "why": "A theory paper that asks what computing should even mean once you stop assuming digital logic. It is abstract in places, but it gives you vocabulary for systems that compute with their natural dynamics, which is what a reaction network does.",
      "links": [
       {
@@ -493,7 +503,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: the argument that Turing-style models fit digital hardware but not physical dynamics; the proposed alternative, fluent computing; and concrete examples of unconventional substrates. Keep the philosophy brief. End with how a chemical reaction network would be described in these terms."
+      "focus": "Focus on: the argument that Turing-style models fit digital hardware but not physical dynamics; the proposed alternative, fluent computing; and concrete examples of unconventional substrates. Keep the philosophy brief. End with how a chemical reaction network would be described in these terms.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: the argument that Turing-style models fit digital hardware but not physical dynamics; the proposed alternative, fluent computing; and concrete examples of unconventional substrates. Keep the philosophy brief. End with how a chemical reaction network would be described in these terms."
      },
      "season": 2,
      "ep": 20
@@ -530,7 +541,7 @@
      "track": "depth",
      "title": "The Forward-Forward Algorithm: Some Preliminary Investigations",
      "source": "Hinton, arXiv (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "The paper behind lesson 2.5. The algorithm matters less to you than its closing sections on analog hardware and mortal computation.",
      "links": [
       {
@@ -546,7 +557,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on the final sections on analog hardware and mortal computation, and on why the forward-forward rule avoids the needs of backpropagation. Summarise the algorithm itself in two minutes."
+      "focus": "Focus on the final sections on analog hardware and mortal computation, and on why the forward-forward rule avoids the needs of backpropagation. Summarise the algorithm itself in two minutes.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on the final sections on analog hardware and mortal computation, and on why the forward-forward rule avoids the needs of backpropagation. Summarise the algorithm itself in two minutes."
      },
      "season": 2,
      "ep": 12
@@ -585,7 +597,7 @@
      "track": "depth",
      "title": "The thermodynamic efficiency of computations made in cells across the range of life",
      "source": "Kempes, Wolpert, Cohen and Pérez-Mercader, Phil. Trans. R. Soc. A 375:20160343 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "Estimates how close real cells run to the Landauer limit, and argues that translation sits within roughly an order of magnitude of it. A reference point for what molecular machinery can achieve.",
      "links": [
       {
@@ -605,7 +617,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the authors count bits and energy for translation and replication; how close each sits to the Landauer bound; and why cells pay more than the minimum. End with implications for the energy budget of an engineered molecular computer."
+      "focus": "Focus on: how the authors count bits and energy for translation and replication; how close each sits to the Landauer bound; and why cells pay more than the minimum. End with implications for the energy budget of an engineered molecular computer.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: how the authors count bits and energy for translation and replication; how close each sits to the Landauer bound; and why cells pay more than the minimum. End with implications for the energy budget of an engineered molecular computer."
      },
      "season": 2,
      "ep": 17
@@ -616,7 +629,7 @@
      "track": "depth",
      "title": "Hardware implementation of memristor-based artificial neural networks",
      "source": "Aguirre et al., Nature Communications 15:1974 (2024)",
-     "mins": 18,
+     "mins": 20,
      "why": "A long, practical review of how analog neural-network chips are built, from devices to converters. Dip in for the sections on non-idealities: variability, drift and the cost of conversion.",
      "links": [
       {
@@ -636,7 +649,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a crossbar array multiplies a matrix by a vector; device non-idealities and how they limit accuracy; the cost of analog-to-digital conversion; and the difference between training and inference on such hardware. Skip fabrication detail."
+      "focus": "Focus on: how a crossbar array multiplies a matrix by a vector; device non-idealities and how they limit accuracy; the cost of analog-to-digital conversion; and the difference between training and inference on such hardware. Skip fabrication detail.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: how a crossbar array multiplies a matrix by a vector; device non-idealities and how they limit accuracy; the cost of analog-to-digital conversion; and the difference between training and inference on such hardware. Skip fabrication detail."
      },
      "season": 2,
      "ep": 7
@@ -647,7 +661,7 @@
      "track": "depth",
      "title": "Analog synthetic biology",
      "source": "Sarpeshkar, Phil. Trans. R. Soc. A 372:20130110 (2014)",
-     "mins": 18,
+     "mins": 20,
      "why": "Sarpeshkar carries his analog-versus-digital argument into living cells and claims cells compute mostly in analog because it saves parts and energy. A bridge between this phase and the cell-based circuits of Phase 5.",
      "links": [
       {
@@ -667,7 +681,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the claimed parallels between transistor circuits and chemical reaction circuits; why analog computation saves parts and energy in cells; and the worked examples. End with what this suggests for cell-free DNA circuits."
+      "focus": "Focus on: the claimed parallels between transistor circuits and chemical reaction circuits; why analog computation saves parts and energy in cells; and the worked examples. End with what this suggests for cell-free DNA circuits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: the claimed parallels between transistor circuits and chemical reaction circuits; why analog computation saves parts and energy in cells; and the worked examples. End with what this suggests for cell-free DNA circuits."
      },
      "season": 2,
      "ep": 4
@@ -678,7 +693,7 @@
      "track": "depth",
      "title": "Equilibrium Propagation: bridging the gap between energy-based models and backpropagation",
      "source": "Scellier and Bengio, Frontiers in Computational Neuroscience 11:24 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "A learning rule for systems that settle to an energy minimum: compare two settled states and you have the gradient. One of the few rules that a physical system at equilibrium could run on itself.",
      "links": [
       {
@@ -698,7 +713,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a network that settles to an energy minimum can compute gradients by comparing two settled states; why that needs only local information; and what physical systems could run it. Keep the equations verbal."
+      "focus": "Focus on: how a network that settles to an energy minimum can compute gradients by comparing two settled states; why that needs only local information; and what physical systems could run it. Keep the equations verbal.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep learning are still new: explain their terms in plain words the first time they appear. Focus on: how a network that settles to an energy minimum can compute gradients by comparing two settled states; why that needs only local information; and what physical systems could run it. Keep the equations verbal."
      },
      "season": 2,
      "ep": 13
@@ -1010,7 +1026,7 @@
      "track": "core",
      "title": "Deep learning",
      "source": "LeCun, Bengio and Hinton, Nature 521:436 (2015)",
-     "mins": 30,
+     "mins": 60,
      "why": "The field's own summary by three of its founders, written just before transformers. Dense and authoritative. Good consolidation once lessons 3.1 to 3.9 are behind you.",
      "links": [
       {
@@ -1025,7 +1041,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: why learned features beat hand-designed ones; how backpropagation trains multilayer networks; and what convolutional and recurrent networks each assume about data. Note what the 2015 view missed. Keep it conceptual."
+      "focus": "Focus on: why learned features beat hand-designed ones; how backpropagation trains multilayer networks; and what convolutional and recurrent networks each assume about data. Note what the 2015 view missed. Keep it conceptual.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: why learned features beat hand-designed ones; how backpropagation trains multilayer networks; and what convolutional and recurrent networks each assume about data. Note what the 2015 view missed. Keep it conceptual."
      },
      "season": 3,
      "ep": 17
@@ -1062,7 +1079,7 @@
      "track": "core",
      "title": "The Hardware Lottery",
      "source": "Hooker, arXiv:2009.06489 (2020)",
-     "mins": 18,
+     "mins": 20,
      "why": "A short essay arguing that which AI ideas win has depended on which hardware happened to exist. Read it as a licence: if the hardware were molecular, different architectures might win. Read it also as a warning about how hard an incumbent is to dislodge.",
      "links": [
       {
@@ -1077,7 +1094,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the definition of a hardware lottery; the historical examples, including why neural networks waited for GPUs; and the argument that specialised hardware narrows which ideas get tried. End with what the essay implies for a radically different substrate such as molecular computing."
+      "focus": "Focus on: the definition of a hardware lottery; the historical examples, including why neural networks waited for GPUs; and the argument that specialised hardware narrows which ideas get tried. End with what the essay implies for a radically different substrate such as molecular computing.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: the definition of a hardware lottery; the historical examples, including why neural networks waited for GPUs; and the argument that specialised hardware narrows which ideas get tried. End with what the essay implies for a radically different substrate such as molecular computing."
      },
      "season": 3,
      "ep": 21
@@ -1227,7 +1245,7 @@
      "track": "depth",
      "title": "Attention Is All You Need",
      "source": "Vaswani et al., NeurIPS (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "The transformer paper. Short and readable once lesson 3.9 has given you the vocabulary.",
      "links": [
       {
@@ -1249,7 +1267,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: what self-attention computes, in words; why it parallelises better than recurrence; and the parts of a transformer block. Skip the translation benchmarks."
+      "focus": "Focus on: what self-attention computes, in words; why it parallelises better than recurrence; and the parts of a transformer block. Skip the translation benchmarks.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: what self-attention computes, in words; why it parallelises better than recurrence; and the parts of a transformer block. Skip the translation benchmarks."
      },
      "season": 3,
      "ep": 14
@@ -1260,7 +1279,7 @@
      "track": "depth",
      "title": "Random synaptic feedback weights support error backpropagation for deep learning",
      "source": "Lillicrap et al., Nature Communications 7:13276 (2016)",
-     "mins": 18,
+     "mins": 20,
      "why": "Shows that the backward pass does not need a perfect copy of the forward weights: fixed random feedback still trains a network. One of the results that makes learning in physical hardware look less hopeless.",
      "links": [
       {
@@ -1280,7 +1299,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the weight transport problem; how random feedback weights still deliver useful error signals; and what that relaxes for a physical implementation. Keep the equations verbal."
+      "focus": "Focus on: the weight transport problem; how random feedback weights still deliver useful error signals; and what that relaxes for a physical implementation. Keep the equations verbal.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: the weight transport problem; how random feedback weights still deliver useful error signals; and what that relaxes for a physical implementation. Keep the equations verbal."
      },
      "season": 3,
      "ep": 25
@@ -1291,7 +1311,7 @@
      "track": "depth",
      "title": "Binarized Neural Networks",
      "source": "Courbariaux et al., arXiv (2016)",
-     "mins": 18,
+     "mins": 20,
      "why": "Networks whose weights and activations are plus or minus one. The software result behind the molecular networks in item 5.15.",
      "links": [
       {
@@ -1307,7 +1327,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a network with one-bit weights is trained while keeping hidden full-precision weights; what accuracy is lost; and why this matters for hardware. Keep it brief."
+      "focus": "Focus on: how a network with one-bit weights is trained while keeping hidden full-precision weights; what accuracy is lost; and why this matters for hardware. Keep it brief.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: how a network with one-bit weights is trained while keeping hidden full-precision weights; what accuracy is lost; and why this matters for hardware. Keep it brief."
      },
      "season": 3,
      "ep": 22
@@ -1318,7 +1339,7 @@
      "track": "depth",
      "title": "Learning without neurons in physical systems",
      "source": "Stern and Murugan, Annual Review of Condensed Matter Physics 14:417 (2023)",
-     "mins": 30,
+     "mins": 60,
      "why": "A physicist's review of how materials and molecular systems can learn by local physical rules instead of a computer's instructions. The most relevant conceptual frame for chemistry that trains itself.",
      "links": [
       {
@@ -1340,7 +1361,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: what counts as physical learning; local learning rules and the contrast with backpropagation; examples in mechanical, flow and molecular systems; and the limits on what such systems can learn. End with open questions for molecular systems."
+      "focus": "Focus on: what counts as physical learning; local learning rules and the contrast with backpropagation; examples in mechanical, flow and molecular systems; and the limits on what such systems can learn. End with open questions for molecular systems.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain its terms in plain words the first time they appear. Focus on: what counts as physical learning; local learning rules and the contrast with backpropagation; examples in mechanical, flow and molecular systems; and the limits on what such systems can learn. End with open questions for molecular systems."
      },
      "season": 3,
      "ep": 26
@@ -1399,7 +1421,7 @@
      "track": "core",
      "title": "Deep learning predicts dissimilar DNA-DNA binding and engineers hyperconnected networks (BINND)",
      "source": "Matange, Brihadiswaran, Tuck and Keung, Nature Communications (2026)",
-     "mins": 30,
+     "mins": 60,
      "why": "Listen once before the dissection in 4.2. BINND is a compact convolutional classifier that predicts whether two 20-base strands bind, trained on about 144.6 million measured pairs. Listen for three decisions: how the two sequences are laid out for the network, how the data were generated, and what the model was compared against.",
      "links": [
       {
@@ -1419,7 +1441,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: the pulldown assay that generated the training data; how two 20-base sequences are encoded for the network; the architecture and why a convolutional network was chosen over a transformer; the baselines (NUPACK, Primer3); and how the model was used to design a hyperconnected network. End with limitations."
+      "focus": "Focus on: the pulldown assay that generated the training data; how two 20-base sequences are encoded for the network; the architecture and why a convolutional network was chosen over a transformer; the baselines (NUPACK, Primer3); and how the model was used to design a hyperconnected network. End with limitations.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: the pulldown assay that generated the training data; how two 20-base sequences are encoded for the network; the architecture and why a convolutional network was chosen over a transformer; the baselines (NUPACK, Primer3); and how the model was used to design a hyperconnected network. End with limitations."
      },
      "season": 4,
      "ep": 1
@@ -1456,7 +1479,7 @@
      "track": "core",
      "title": "A Recipe for Training Neural Networks",
      "source": "Andrej Karpathy, blog post, April 2019",
-     "mins": 15,
+     "mins": 20,
      "why": "The practitioner's checklist that lesson 4.3 builds on. Its two premises are that training is a leaky abstraction and that it fails silently. Make it a NotebookLM Deep Dive.",
      "links": [
       {
@@ -1467,7 +1490,13 @@
      ],
      "pairs": null,
      "pick": false,
-     "note": "NotebookLM: Deep Dive, Default length. Focus prompt: walk through the recipe step by step, giving the reason for each step and the bug it catches.",
+     "note": null,
+     "nlm": {
+      "format": "Deep Dive",
+      "length": "Default",
+      "focus": "Focus on: walking through the recipe step by step, giving the reason for each step and the bug it catches.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: walking through the recipe step by step, giving the reason for each step and the bug it catches."
+     },
      "season": 4,
      "ep": 4
     },
@@ -1503,7 +1532,7 @@
      "track": "core",
      "title": "Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning",
      "source": "Buterez, Scientific Reports 11:20517 (2021)",
-     "mins": 18,
+     "mins": 20,
      "why": "The closest earlier work to BINND: deep networks trained on more than 2.5 million sequence pairs labelled by simulation instead of experiment. Compare the two papers on one question: where did the labels come from, and what does that do to what the model can learn?",
      "links": [
       {
@@ -1523,7 +1552,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the training labels were produced in silico; the architectures compared; the reported speed-ups over existing tools; and the limits of learning from simulated labels. Contrast with learning from measured binding data."
+      "focus": "Focus on: how the training labels were produced in silico; the architectures compared; the reported speed-ups over existing tools; and the limits of learning from simulated labels. Contrast with learning from measured binding data.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: how the training labels were produced in silico; the architectures compared; the reported speed-ups over existing tools; and the limits of learning from simulated labels. Contrast with learning from measured binding data."
      },
      "season": 4,
      "ep": 8
@@ -1689,7 +1719,7 @@
      "track": "depth",
      "title": "Predicting DNA hybridization kinetics from sequence",
      "source": "Zhang et al., Nature Chemistry 10:91 (2018)",
-     "mins": 18,
+     "mins": 20,
      "why": "Predicts how fast two strands hybridise, not only whether they do. A reminder that rate is a separate question from affinity, and that a modest, carefully measured dataset can support a useful model.",
      "links": [
       {
@@ -1709,7 +1739,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: why hybridisation rates vary so widely between sequences of similar stability; what features the model used; how much data it needed; and how predictions were validated. End with what a kinetics predictor would add to a binding predictor."
+      "focus": "Focus on: why hybridisation rates vary so widely between sequences of similar stability; what features the model used; how much data it needed; and how predictions were validated. End with what a kinetics predictor would add to a binding predictor.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: why hybridisation rates vary so widely between sequences of similar stability; what features the model used; how much data it needed; and how predictions were validated. End with what a kinetics predictor would add to a binding predictor."
      },
      "season": 4,
      "ep": 10
@@ -1720,7 +1751,7 @@
      "track": "depth",
      "title": "A deep learning approach to programmable RNA switches, with its companion paper on riboregulators",
      "source": "Angenent-Mari et al. and Valeri et al., Nature Communications 11 (2020)",
-     "mins": 18,
+     "mins": 20,
      "why": "A matched pair of papers that trained deep networks on a large measured library of toehold switches. The best worked example of sequence-to-function learning for an engineered nucleic-acid device.",
      "links": [
       {
@@ -1745,7 +1776,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the toehold-switch library was built and measured; how learned models compared with thermodynamic features; what the networks appeared to learn; and how predictions were used for design."
+      "focus": "Focus on: how the toehold-switch library was built and measured; how learned models compared with thermodynamic features; what the networks appeared to learn; and how predictions were used for design.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: how the toehold-switch library was built and measured; how learned models compared with thermodynamic features; what the networks appeared to learn; and how predictions were used for design."
      },
      "season": 4,
      "ep": 11
@@ -1756,7 +1788,7 @@
      "track": "depth",
      "title": "A primer on deep learning in genomics",
      "source": "Zou et al., Nature Genetics 51:12 (2019)",
-     "mins": 18,
+     "mins": 20,
      "why": "A tutorial written for biologists, with a worked example of a convolutional network finding a motif. Useful revision of Phase 3 in genomic vocabulary.",
      "links": [
       {
@@ -1776,7 +1808,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how sequences are encoded; how convolutional filters act as motif detectors; training and evaluation practice; and common pitfalls in genomic data."
+      "focus": "Focus on: how sequences are encoded; how convolutional filters act as motif detectors; training and evaluation practice; and common pitfalls in genomic data.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining them; define only terms beyond those, briefly. Focus on: how sequences are encoded; how convolutional filters act as motif detectors; training and evaluation practice; and common pitfalls in genomic data."
      },
      "season": 4,
      "ep": 20
@@ -1854,7 +1887,7 @@
      "track": "core",
      "title": "Dynamic DNA nanotechnology using strand-displacement reactions",
      "source": "Zhang and Seelig, Nature Chemistry 3:103 (2011)",
-     "mins": 30,
+     "mins": 60,
      "why": "The standard review of the mechanism under almost every circuit in this phase. If you have already listened to it, go straight to 5.4.",
      "links": [
       {
@@ -1869,7 +1902,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: toehold-mediated strand displacement and what sets its rate; toehold exchange and reversibility; catalysis and amplification; and sources of leak. Give rate constants and concentrations wherever the paper does."
+      "focus": "Focus on: toehold-mediated strand displacement and what sets its rate; toehold exchange and reversibility; catalysis and amplification; and sources of leak. Give rate constants and concentrations wherever the paper does.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: toehold-mediated strand displacement and what sets its rate; toehold exchange and reversibility; catalysis and amplification; and sources of leak. Give rate constants and concentrations wherever the paper does."
      },
      "season": 5,
      "ep": 5
@@ -1893,7 +1927,7 @@
      "track": "core",
      "title": "DNA as a universal substrate for chemical kinetics",
      "source": "Soloveichik, Seelig and Winfree, PNAS 107:5393 (2010)",
-     "mins": 18,
+     "mins": 20,
      "why": "The result that makes reaction networks a real programming language: any set of mass-action equations you can write down can, in principle, be built from strand displacement. For a chemical engineer this is the most natural doorway into the field.",
      "links": [
       {
@@ -1913,7 +1947,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how an arbitrary unimolecular or bimolecular reaction is emulated by strand displacement; the role of fuel species and rate constants; the worked examples; and what approximations limit accuracy."
+      "focus": "Focus on: how an arbitrary unimolecular or bimolecular reaction is emulated by strand displacement; the role of fuel species and rate constants; the worked examples; and what approximations limit accuracy.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how an arbitrary unimolecular or bimolecular reaction is emulated by strand displacement; the role of fuel species and rate constants; the worked examples; and what approximations limit accuracy."
      },
      "season": 5,
      "ep": 9
@@ -1976,7 +2011,7 @@
      "track": "core",
      "title": "Scaling up molecular pattern recognition with DNA-based winner-take-all neural networks",
      "source": "Cherry and Qian, Nature 559:370 (2018)",
-     "mins": 18,
+     "mins": 20,
      "why": "You have this one. Listen again after lesson 5.8 and Phase 3, with the prompt below, and it becomes a paper about architecture choice: why winner-take-all, and what that bought in scale.",
      "links": [
       {
@@ -1996,7 +2031,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how memories are stored as molecules; how weighted sums, pairwise annihilation and signal restoration implement winner-take-all; why this design reached nine classes of 100-bit patterns when earlier designs handled four; and how long each classification takes."
+      "focus": "Focus on: how memories are stored as molecules; how weighted sums, pairwise annihilation and signal restoration implement winner-take-all; why this design reached nine classes of 100-bit patterns when earlier designs handled four; and how long each classification takes.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how memories are stored as molecules; how weighted sums, pairwise annihilation and signal restoration implement winner-take-all; why this design reached nine classes of 100-bit patterns when earlier designs handled four; and how long each classification takes."
      },
      "season": 5,
      "ep": 17
@@ -2020,7 +2056,7 @@
      "track": "core",
      "title": "Supervised learning in DNA neural networks",
      "source": "Cherry and Qian, Nature 645:639 (2025)",
-     "mins": 30,
+     "mins": 60,
      "why": "The first enzyme-free DNA network that learns from examples in the tube instead of having its weights computed on a laptop. Training examples arrive as molecules and are written into concentrations that later classify 100-bit patterns. Listen closely for what kind of learning this is, and what kind it is not.",
      "links": [
       {
@@ -2040,7 +2076,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: what molecular events constitute learning here; how training and testing phases are separated; the scale (classes, pattern size, time); and how this differs from gradient-based learning. End with the authors' stated limits."
+      "focus": "Focus on: what molecular events constitute learning here; how training and testing phases are separated; the scale (classes, pattern size, time); and how this differs from gradient-based learning. End with the authors' stated limits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what molecular events constitute learning here; how training and testing phases are separated; the scale (classes, pattern size, time); and how this differs from gradient-based learning. End with the authors' stated limits."
      },
      "season": 5,
      "ep": 22
@@ -2051,7 +2088,7 @@
      "track": "core",
      "title": "Heat-rechargeable computation in DNA logic circuits and neural networks",
      "source": "Song and Qian, Nature 646:315 (2025)",
-     "mins": 18,
+     "mins": 20,
      "why": "Most DNA circuits run once and die. Here a temperature ramp resets circuits of more than 200 species within minutes, for at least 16 rounds of computation with new inputs each time. Reuse is the precondition for anything iterative, training included.",
      "links": [
       {
@@ -2071,7 +2108,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: why ordinary strand-displacement circuits are single-use; how heating and cooling returns the molecules to kinetically trapped, re-armed states; the scale and number of rounds shown; and what a universal power supply enables."
+      "focus": "Focus on: why ordinary strand-displacement circuits are single-use; how heating and cooling returns the molecules to kinetically trapped, re-armed states; the scale and number of rounds shown; and what a universal power supply enables.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: why ordinary strand-displacement circuits are single-use; how heating and cooling returns the molecules to kinetically trapped, re-armed states; the scale and number of rounds shown; and what a universal power supply enables."
      },
      "season": 5,
      "ep": 23
@@ -2082,7 +2120,7 @@
      "track": "core",
      "title": "Deep convolutional and fully-connected DNA neural networks",
      "source": "Liu et al., Nature Communications (November 2025)",
-     "mins": 18,
+     "mins": 20,
      "why": "A design aimed at the weak point of earlier DNA networks: analog accuracy. It reports weighted sums accurate to a few percent, small convolutional and fully connected networks, and a reset step. Compare its claims with the Caltech papers on precision, depth and reuse, and note how slow the nonlinear step is.",
      "links": [
       {
@@ -2097,7 +2135,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the CALCUL unit computes accurate analog weighted sums and represents weights; how negative weights and the ReLU step are done; the size of the networks shown; time per operation; and how reset works. End with the limits the authors state."
+      "focus": "Focus on: how the CALCUL unit computes accurate analog weighted sums and represents weights; how negative weights and the ReLU step are done; the size of the networks shown; time per operation; and how reset works. End with the limits the authors state.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the CALCUL unit computes accurate analog weighted sums and represents weights; how negative weights and the ReLU step are done; the size of the networks shown; time per operation; and how reset works. End with the limits the authors state."
      },
      "season": 5,
      "ep": 24
@@ -2108,7 +2147,7 @@
      "track": "core",
      "title": "Deep Molecular Programming: a natural implementation of binary-weight ReLU neural networks",
      "source": "Vasić, Chalk, Khurshid and Soloveichik, ICML (2020)",
-     "mins": 18,
+     "mins": 20,
      "why": "The cleanest theoretical bridge between Phase 3 and this phase: a binary-weight network trained normally in software compiles directly into a reaction network whose answer does not depend on reaction rates. Train in silico, deploy in chemistry.",
      "links": [
       {
@@ -2128,7 +2167,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: what rate-independent computation means and why it is robust; how ReLU and binary weights map onto reactions; the compile-from-a-trained-network workflow; and the examples. End with the gap between this theory and a wet-lab implementation."
+      "focus": "Focus on: what rate-independent computation means and why it is robust; how ReLU and binary weights map onto reactions; the compile-from-a-trained-network workflow; and the examples. End with the gap between this theory and a wet-lab implementation.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what rate-independent computation means and why it is robust; how ReLU and binary weights map onto reactions; the compile-from-a-trained-network workflow; and the examples. End with the gap between this theory and a wet-lab implementation."
      },
      "season": 5,
      "ep": 25
@@ -2152,7 +2192,7 @@
      "track": "core",
      "title": "Nonlinear decision-making with enzymatic neural networks",
      "source": "Okumura et al., Nature 610:496 (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "Neural networks built from DNA templates and enzymes instead of strand displacement alone. Enzymes buy a sharp nonlinearity and multilayer networks, at the price of a more delicate system. Listen for that trade, and for the use of cell-sized droplets.",
      "links": [
       {
@@ -2172,7 +2212,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the enzymatic neurons implement weights, biases and a sharp threshold; the tasks solved, including majority voting on ten bits and a two-layer network; the role of droplets; and the costs relative to enzyme-free circuits."
+      "focus": "Focus on: how the enzymatic neurons implement weights, biases and a sharp threshold; the tasks solved, including majority voting on ten bits and a two-layer network; the role of droplets; and the costs relative to enzyme-free circuits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the enzymatic neurons implement weights, biases and a sharp threshold; the tasks solved, including majority voting on ten bits and a two-layer network; the role of droplets; and the costs relative to enzyme-free circuits."
      },
      "season": 5,
      "ep": 31
@@ -2196,7 +2237,7 @@
      "track": "core",
      "title": "Pattern recognition in the nucleation kinetics of non-equilibrium self-assembly",
      "source": "Evans, O'Brien, Winfree and Murugan, Nature 625:500 (2024)",
-     "mins": 30,
+     "mins": 60,
      "why": "Pattern recognition with no circuit at all: 917 DNA tiles that can assemble three ways, where the pattern of tile concentrations decides which structure nucleates. The physics of nucleation does the work of a neural network. It is slow, 150 hours, and it is the best example of computation falling out of a physical process.",
      "links": [
       {
@@ -2216,7 +2257,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: how images are encoded as tile concentrations; why nucleation acts like a high-dimensional decision function; the 18-image experiment; and the link to associative memory. End with speed, reuse and scaling limits."
+      "focus": "Focus on: how images are encoded as tile concentrations; why nucleation acts like a high-dimensional decision function; the 18-image experiment; and the link to associative memory. End with speed, reuse and scaling limits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how images are encoded as tile concentrations; why nucleation acts like a high-dimensional decision function; the 18-image experiment; and the link to associative memory. End with speed, reuse and scaling limits."
      },
      "season": 5,
      "ep": 37
@@ -2227,7 +2269,7 @@
      "track": "core",
      "title": "A thermodynamically favoured molecular computer",
      "source": "Stérin, Eshra, Evans, Adio and Woods, Nature 657:646 (2026)",
-     "mins": 30,
+     "mins": 60,
      "why": "Published September 2026. A scaffolded DNA computer that computes by relaxing to equilibrium instead of being driven away from it. It runs ten programs, including adding two 25-bit numbers, is reusable dozens of times, and finishes small instances in under a minute. It is the experimental answer to the question lesson 2.7 raises, and it challenges the assumption that molecular computing must be slow and single-use.",
      "links": [
       {
@@ -2247,7 +2289,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: what thermodynamically favoured computation means compared with kinetically controlled computation; how the scaffolded design encodes a program; why it needs no error correction; and the speed and reuse figures. End with limits on scale and what kinds of computation fit this style."
+      "focus": "Focus on: what thermodynamically favoured computation means compared with kinetically controlled computation; how the scaffolded design encodes a program; why it needs no error correction; and the speed and reuse figures. End with limits on scale and what kinds of computation fit this style.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what thermodynamically favoured computation means compared with kinetically controlled computation; how the scaffolded design encodes a program; why it needs no error correction; and the speed and reuse figures. End with limits on scale and what kinds of computation fit this style."
      },
      "season": 5,
      "ep": 38
@@ -2297,7 +2340,7 @@
      "track": "core",
      "title": "A primordial DNA store and compute engine",
      "source": "Lin et al., Nature Nanotechnology 19:1654 (2024)",
-     "mins": 30,
+     "mins": 60,
      "why": "Your lab's flagship. Listen as if you had to defend it to a computer architect: what is the memory, what is the processor, which operations exist, how many times can they repeat, and how long does each take?",
      "links": [
       {
@@ -2317,7 +2360,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: how the dendricolloid material holds DNA files; the operations demonstrated (write, read, erase, reload, compute); how files are read without being consumed; the computations shown and their scale; the lifetime figures; and what is still done outside the material."
+      "focus": "Focus on: how the dendricolloid material holds DNA files; the operations demonstrated (write, read, erase, reload, compute); how files are read without being consumed; the computations shown and their scale; the lifetime figures; and what is still done outside the material.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the dendricolloid material holds DNA files; the operations demonstrated (write, read, erase, reload, compute); how files are read without being consumed; the computations shown and their scale; the lifetime figures; and what is still done outside the material."
      },
      "season": 5,
      "ep": 42
@@ -2328,7 +2372,7 @@
      "track": "core",
      "title": "Molecular-level similarity search brings computing to DNA data storage",
      "source": "Bee et al., Nature Communications 12:4764 (2021)",
-     "mins": 18,
+     "mins": 20,
      "why": "The most convincing AI-shaped workload yet run in DNA: a neural network learns to turn images into DNA sequences so that similar images hybridise, and the search over 1.6 million images happens by chemistry. With BINND it is a second case of machine learning used to design the molecules.",
      "links": [
       {
@@ -2348,7 +2392,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the image-to-sequence encoding was learned so that hybridisation tracks image similarity; how queries work as probes; the 1.6-million-image experiment; and retrieval quality against software methods. End with what limits scale."
+      "focus": "Focus on: how the image-to-sequence encoding was learned so that hybridisation tracks image similarity; how queries work as probes; the 1.6-million-image experiment; and retrieval quality against software methods. End with what limits scale.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the image-to-sequence encoding was learned so that hybridisation tracks image similarity; how queries work as probes; the 1.6-million-image experiment; and retrieval quality against software methods. End with what limits scale."
      },
      "season": 5,
      "ep": 43
@@ -2359,7 +2404,7 @@
      "track": "core",
      "title": "Parallel molecular computation on digital data stored in DNA",
      "source": "Wang et al., PNAS 120:e2217330120 (2023)",
-     "mins": 18,
+     "mins": 20,
      "why": "Computation on the stored data itself: strand-displacement programs that run in parallel on every register in the tube, including the universal cellular automaton Rule 110. The clearest statement of what parallelism inside storage does and does not give you.",
      "links": [
       {
@@ -2379,7 +2424,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how data are stored in nicks on double-stranded DNA; how one instruction is applied to all registers at once; the programs demonstrated; the number of rounds and strand exchanges; and how errors accumulate."
+      "focus": "Focus on: how data are stored in nicks on double-stranded DNA; how one instruction is applied to all registers at once; the programs demonstrated; the number of rounds and strand exchanges; and how errors accumulate.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how data are stored in nicks on double-stranded DNA; how one instruction is applied to all registers at once; the programs demonstrated; the number of rounds and strand exchanges; and how errors accumulate."
      },
      "season": 5,
      "ep": 44
@@ -2390,7 +2436,7 @@
      "track": "depth",
      "title": "Scaling up digital circuit computation with DNA strand displacement cascades",
      "source": "Qian and Winfree, Science 332:1196 (2011)",
-     "mins": 18,
+     "mins": 20,
      "why": "You have read this. Re-listen after lesson 5.6 and hear it as a paper about signal restoration.",
      "links": [
       {
@@ -2405,7 +2451,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the seesaw gate; how thresholding and catalysis restore signals; dual-rail logic; the square-root circuit; and how long the circuits took. End with the limits the authors foresaw."
+      "focus": "Focus on: the seesaw gate; how thresholding and catalysis restore signals; dual-rail logic; the square-root circuit; and how long the circuits took. End with the limits the authors foresaw.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the seesaw gate; how thresholding and catalysis restore signals; dual-rail logic; the square-root circuit; and how long the circuits took. End with the limits the authors foresaw."
      },
      "season": 5,
      "ep": 14
@@ -2416,7 +2463,7 @@
      "track": "depth",
      "title": "Neural network computation with DNA strand displacement cascades",
      "source": "Qian, Winfree and Bruck, Nature 475:368 (2011)",
-     "mins": 18,
+     "mins": 20,
      "why": "The four-neuron associative memory. Compare it with the 2018 winner-take-all design to see why the architecture changed.",
      "links": [
       {
@@ -2431,7 +2478,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how linear threshold gates were built from seesaw gates; how the associative memory was trained in silico; the scale; and what made it hard to enlarge."
+      "focus": "Focus on: how linear threshold gates were built from seesaw gates; how the associative memory was trained in silico; the scale; and what made it hard to enlarge.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how linear threshold gates were built from seesaw gates; how the associative memory was trained in silico; the scale; and what made it hard to enlarge."
      },
      "season": 5,
      "ep": 18
@@ -2442,7 +2490,7 @@
      "track": "depth",
      "title": "Molecular computation of solutions to combinatorial problems",
      "source": "Adleman, Science 266:1021 (1994)",
-     "mins": 18,
+     "mins": 20,
      "why": "The origin story, four pages long. Worth hearing once for how simple the idea was.",
      "links": [
       {
@@ -2457,7 +2505,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the graph was encoded in DNA; the generate-and-filter steps; how long the experiment took; and the scaling argument."
+      "focus": "Focus on: how the graph was encoded in DNA; the generate-and-filter steps; how long the experiment took; and the scaling argument.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the graph was encoded in DNA; the generate-and-filter steps; how long the experiment took; and the scaling argument."
      },
      "season": 5,
      "ep": 2
@@ -2468,7 +2517,7 @@
      "track": "depth",
      "title": "Enzyme-free nucleic acid logic circuits",
      "source": "Seelig, Soloveichik, Zhang and Winfree, Science 314:1585 (2006)",
-     "mins": 18,
+     "mins": 20,
      "why": "The first strand-displacement logic circuits with signal restoration. The start of the line that leads to seesaw gates.",
      "links": [
       {
@@ -2483,7 +2532,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the gate design; how restoration and amplification were achieved; circuit size; and speed."
+      "focus": "Focus on: the gate design; how restoration and amplification were achieved; circuit size; and speed.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the gate design; how restoration and amplification were achieved; circuit size; and speed."
      },
      "season": 5,
      "ep": 6
@@ -2494,7 +2544,7 @@
      "track": "depth",
      "title": "Programmable chemical controllers made from DNA",
      "source": "Chen et al., Nature Nanotechnology 8:755 (2013)",
-     "mins": 18,
+     "mins": 20,
      "why": "Reaction networks compiled to DNA and run: the experimental follow-through on item 5.5, including a consensus algorithm.",
      "links": [
       {
@@ -2514,7 +2564,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how formal reactions were implemented; the consensus network; agreement between model and experiment; and sources of error."
+      "focus": "Focus on: how formal reactions were implemented; the consensus network; agreement between model and experiment; and sources of error.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how formal reactions were implemented; the consensus network; agreement between model and experiment; and sources of error."
      },
      "season": 5,
      "ep": 10
@@ -2525,7 +2576,7 @@
      "track": "depth",
      "title": "Enzyme-free nucleic acid dynamical systems",
      "source": "Srinivas et al., Science 358:eaal2052 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "A chemical oscillator built from strand displacement alone. The closest thing the field has to a clock.",
      "links": [
       {
@@ -2540,7 +2591,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the formal reaction network; how it was compiled to DNA; what limited the number of oscillations; and what the authors learned about leak."
+      "focus": "Focus on: the formal reaction network; how it was compiled to DNA; what limited the number of oscillations; and what the authors learned about leak.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the formal reaction network; how it was compiled to DNA; what limited the number of oscillations; and what the authors learned about leak."
      },
      "season": 5,
      "ep": 51
@@ -2551,7 +2603,7 @@
      "track": "depth",
      "title": "Compiler-aided systematic construction of large-scale DNA strand displacement circuits using unpurified components",
      "source": "Thubagere et al., Nature Communications 8:14373 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "The engineering paper behind large seesaw circuits: a compiler, and a way to use cheap unpurified strands.",
      "links": [
       {
@@ -2571,7 +2623,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: what the compiler automates; how unpurified strands were made to work; and the calibration needed."
+      "focus": "Focus on: what the compiler automates; how unpurified strands were made to work; and the calibration needed.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what the compiler automates; how unpurified strands were made to work; and the calibration needed."
      },
      "season": 5,
      "ep": 52
@@ -2582,7 +2635,7 @@
      "track": "depth",
      "title": "Effective design principles for leakless strand displacement systems",
      "source": "Wang, Thachuk, Ellington, Winfree and Soloveichik, PNAS 115:E12182 (2018)",
-     "mins": 18,
+     "mins": 20,
      "why": "How to design gates so that a spurious output needs several unlikely events at once. Von Neumann's redundancy, in base pairs.",
      "links": [
       {
@@ -2602,7 +2655,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: where leak comes from; the redundancy principle; measured leak reduction; and the cost in speed and strand count."
+      "focus": "Focus on: where leak comes from; the redundancy principle; measured leak reduction; and the cost in speed and strand count.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: where leak comes from; the redundancy principle; measured leak reduction; and the cost in speed and strand count."
      },
      "season": 5,
      "ep": 53
@@ -2613,7 +2667,7 @@
      "track": "depth",
      "title": "Analog computation by DNA strand displacement circuits",
      "source": "Song et al., ACS Synthetic Biology 5:898 (2016)",
-     "mins": 18,
+     "mins": 20,
      "why": "Addition, subtraction and multiplication on concentrations. The analog alternative to seesaw logic.",
      "links": [
       {
@@ -2628,7 +2682,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how arithmetic on concentrations was implemented; accuracy achieved; and how errors grow when gates are chained."
+      "focus": "Focus on: how arithmetic on concentrations was implemented; accuracy achieved; and how errors grow when gates are chained.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how arithmetic on concentrations was implemented; accuracy achieved; and how errors grow when gates are chained."
      },
      "season": 5,
      "ep": 54
@@ -2639,7 +2694,7 @@
      "track": "depth",
      "title": "A spatially localized architecture for fast and modular DNA computing",
      "source": "Chatterjee et al., Nature Nanotechnology 12:920 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "Gates tethered to DNA origami so that signals pass between neighbours. Faster, and the same sequences can be reused in different places.",
      "links": [
       {
@@ -2654,7 +2709,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how localisation changes kinetics; reuse of sequences; circuit sizes shown; and remaining limits."
+      "focus": "Focus on: how localisation changes kinetics; reuse of sequences; circuit sizes shown; and remaining limits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how localisation changes kinetics; reuse of sequences; circuit sizes shown; and remaining limits."
      },
      "season": 5,
      "ep": 32
@@ -2665,7 +2721,7 @@
      "track": "depth",
      "title": "Diverse and robust molecular algorithms using reprogrammable DNA self-assembly",
      "source": "Woods et al., Nature 567:366 (2019)",
-     "mins": 18,
+     "mins": 20,
      "why": "One set of tiles, many six-bit algorithms. Self-assembly as a reprogrammable computer.",
      "links": [
       {
@@ -2680,7 +2736,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how tiles implement a circuit layer by layer; how reprogramming works; error rates; and speed."
+      "focus": "Focus on: how tiles implement a circuit layer by layer; how reprogramming works; error rates; and speed.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how tiles implement a circuit layer by layer; how reprogramming works; error rates; and speed."
      },
      "season": 5,
      "ep": 39
@@ -2691,7 +2748,7 @@
      "track": "depth",
      "title": "Programming and training rate-independent chemical reaction networks",
      "source": "Vasić et al., PNAS 119:e2111552119 (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "The follow-up to item 5.14: training reaction networks directly.",
      "links": [
       {
@@ -2711,7 +2768,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: what can be computed rate-independently; how such networks are trained; and the examples."
+      "focus": "Focus on: what can be computed rate-independently; how such networks are trained; and the examples.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what can be computed rate-independently; how such networks are trained; and the examples."
      },
      "season": 5,
      "ep": 26
@@ -2722,7 +2780,7 @@
      "track": "depth",
      "title": "Chemical Boltzmann Machines",
      "source": "Poole et al., DNA 23 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "You have this one. Stochastic reaction networks that sample from learned probability distributions.",
      "links": [
       {
@@ -2744,7 +2802,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements."
+      "focus": "Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how a reaction network represents a probability distribution; inference by clamping; proposed learning rules; and molecule-count requirements."
      },
      "season": 5,
      "ep": 55
@@ -2755,7 +2814,7 @@
      "track": "depth",
      "title": "Neural CRNs: a natural implementation of learning in chemical reaction networks",
      "source": "arXiv:2409.00034 (2024)",
-     "mins": 18,
+     "mins": 20,
      "why": "A proposal for reaction networks that learn by their own dynamics. Theory, and a good map of earlier chemical-learning proposals.",
      "links": [
       {
@@ -2770,7 +2829,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need."
+      "focus": "Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how learning is expressed as reaction dynamics; what tasks are shown in simulation; and what an implementation would need."
      },
      "season": 5,
      "ep": 27
@@ -2781,7 +2841,7 @@
      "track": "depth",
      "title": "Neural networks consisting of DNA",
      "source": "arXiv:2501.03235 (2025)",
-     "mins": 18,
+     "mins": 20,
      "why": "A short tutorial chapter that walks through the winner-take-all network and DNA reservoir computing.",
      "links": [
       {
@@ -2796,7 +2856,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the winner-take-all network step by step; the reservoir-computing proposal; and open problems."
+      "focus": "Focus on: the winner-take-all network step by step; the reservoir-computing proposal; and open problems.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the winner-take-all network step by step; the reservoir-computing proposal; and open problems."
      },
      "season": 5,
      "ep": 19
@@ -2807,7 +2868,7 @@
      "track": "depth",
      "title": "Interpretable molecular decision-making with DNA-based scalable and memory-efficient tree computation",
      "source": "Liu et al., Nature Communications (November 2025)",
-     "mins": 18,
+     "mins": 20,
      "why": "Decision trees in DNA. Your tree-based background meets strand displacement.",
      "links": [
       {
@@ -2822,7 +2883,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a decision tree is implemented molecularly; memory and strand-count scaling; tasks shown; and how it compares with DNA neural networks."
+      "focus": "Focus on: how a decision tree is implemented molecularly; memory and strand-count scaling; tasks shown; and how it compares with DNA neural networks.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how a decision tree is implemented molecularly; memory and strand-count scaling; tasks shown; and how it compares with DNA neural networks."
      },
      "season": 5,
      "ep": 28
@@ -2833,7 +2895,7 @@
      "track": "depth",
      "title": "Chemical implementation of neural networks and Turing machines",
      "source": "Hjelmfelt, Weinberger and Ross, PNAS 88:10983 (1991)",
-     "mins": 18,
+     "mins": 20,
      "why": "The 1991 origin of chemical neural networks, written in the language of reaction kinetics you already speak.",
      "links": [
       {
@@ -2853,7 +2915,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how a neuron is built from coupled reactions; how networks and a Turing machine follow; and the assumptions about kinetics."
+      "focus": "Focus on: how a neuron is built from coupled reactions; how networks and a Turing machine follow; and the assumptions about kinetics.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how a neuron is built from coupled reactions; how networks and a Turing machine follow; and the assumptions about kinetics."
      },
      "season": 5,
      "ep": 11
@@ -2864,7 +2927,7 @@
      "track": "depth",
      "title": "A synthetic protein-level neural network in mammalian cells",
      "source": "Chen et al., Science 386:1243 (2024)",
-     "mins": 18,
+     "mins": 20,
      "why": "Winner-take-all computation built from designed proteins inside cells. The same architecture as item 5.9, in a different chemistry.",
      "links": [
       {
@@ -2884,7 +2947,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how proteins implement weights and winner-take-all; what was classified; and why proteins were used."
+      "focus": "Focus on: how proteins implement weights and winner-take-all; what was classified; and why proteins were used.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how proteins implement weights and winner-take-all; what was classified; and why proteins were used."
      },
      "season": 5,
      "ep": 33
@@ -2895,7 +2959,7 @@
      "track": "depth",
      "title": "Synthetic neuromorphic computing in living cells",
      "source": "Rizik et al., Nature Communications 13:5602 (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "Perceptron-like gene circuits in bacteria.",
      "links": [
       {
@@ -2915,7 +2979,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how weights and thresholds are set genetically; the functions computed; and limits on scale."
+      "focus": "Focus on: how weights and thresholds are set genetically; the functions computed; and limits on scale.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how weights and thresholds are set genetically; the functions computed; and limits on scale."
      },
      "season": 5,
      "ep": 34
@@ -2926,7 +2991,7 @@
      "track": "depth",
      "title": "Synthetic analog computation in living cells",
      "source": "Daniel et al., Nature 497:619 (2013)",
-     "mins": 18,
+     "mins": 20,
      "why": "Analog arithmetic with three genes instead of digital logic with dozens. Sarpeshkar's argument, demonstrated.",
      "links": [
       {
@@ -2941,7 +3006,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the logarithmic-domain circuits; dynamic range; and the parts saved relative to digital designs."
+      "focus": "Focus on: the logarithmic-domain circuits; dynamic range; and the parts saved relative to digital designs.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the logarithmic-domain circuits; dynamic range; and the parts saved relative to digital designs."
      },
      "season": 5,
      "ep": 56
@@ -2952,7 +3018,7 @@
      "track": "depth",
      "title": "A molecular multi-gene classifier for disease diagnostics",
      "source": "Lopez, Wang and Seelig, Nature Chemistry 10:746 (2018)",
-     "mins": 18,
+     "mins": 20,
      "why": "A classifier trained in software and run in DNA on expression signatures. The diagnostic use case, where a molecular computer goes where electronics cannot.",
      "links": [
       {
@@ -2967,7 +3033,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how the classifier was trained and translated to DNA; accuracy on samples; and practical limits."
+      "focus": "Focus on: how the classifier was trained and translated to DNA; accuracy on samples; and practical limits.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how the classifier was trained and translated to DNA; accuracy on samples; and practical limits."
      },
      "season": 5,
      "ep": 20
@@ -2978,7 +3045,7 @@
      "track": "depth",
      "title": "Molecular digital data storage using DNA",
      "source": "Ceze, Nivala and Strauss, Nature Reviews Genetics 20:456 (2019)",
-     "mins": 30,
+     "mins": 60,
      "why": "The standard review of DNA storage: encoding, synthesis, random access, sequencing and cost.",
      "links": [
       {
@@ -2993,7 +3060,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: the write and read pipeline; density and durability; random access methods; error correction; and cost trends."
+      "focus": "Focus on: the write and read pipeline; density and durability; random access methods; error correction; and cost trends.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the write and read pipeline; density and durability; random access methods; error correction; and cost trends."
      },
      "season": 5,
      "ep": 45
@@ -3004,7 +3072,7 @@
      "track": "depth",
      "title": "Random access in large-scale DNA data storage",
      "source": "Organick et al., Nature Biotechnology 36:242 (2018)",
-     "mins": 18,
+     "mins": 20,
      "why": "The 200-megabyte demonstration with primer-based random access.",
      "links": [
       {
@@ -3019,7 +3087,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: primer design for random access; coverage needed for decoding; and what limited scale."
+      "focus": "Focus on: primer design for random access; coverage needed for decoding; and what limited scale.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: primer design for random access; coverage needed for decoding; and what limited scale."
      },
      "season": 5,
      "ep": 46
@@ -3030,7 +3099,7 @@
      "track": "depth",
      "title": "Three NC State storage papers: dynamic access, file operations and stability",
      "source": "Lin et al. (2020), Tomek et al. (2021) and Matange et al. (2021), Nature Communications",
-     "mins": 18,
+     "mins": 20,
      "why": "The NC State line before the 2024 engine: reading files without destroying them, primers that select groups of files, and why chemical stability belongs in the design from the start.",
      "links": [
       {
@@ -3055,7 +3124,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: the access mechanism and what operations it allows; how it differs from PCR-based access; and limits. Use one notebook per paper."
+      "focus": "Focus on: the access mechanism and what operations it allows; how it differs from PCR-based access; and limits. Use one notebook per paper.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: the access mechanism and what operations it allows; how it differs from PCR-based access; and limits. Use one notebook per paper."
      },
      "season": 5,
      "ep": 47
@@ -3066,7 +3136,7 @@
      "track": "depth",
      "title": "Parallel molecular data storage by printing epigenetic bits on DNA",
      "source": "Zhang et al., Nature 634:824 (2024)",
-     "mins": 18,
+     "mins": 20,
      "why": "Writing data by methylating premade DNA instead of synthesising new strands: 350 bits per reaction. A different answer to the cost of writing.",
      "links": [
       {
@@ -3086,7 +3156,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how bits are written as methylation; the movable-type idea; read-out by nanopore; throughput; and what this changes about write cost."
+      "focus": "Focus on: how bits are written as methylation; the movable-type idea; read-out by nanopore; throughput; and what this changes about write cost.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how bits are written as methylation; the movable-type idea; read-out by nanopore; throughput; and what this changes about write cost."
      },
      "season": 5,
      "ep": 48
@@ -3097,7 +3168,7 @@
      "track": "depth",
      "title": "DNA Fountain enables a robust and efficient storage architecture",
      "source": "Erlich and Zielinski, Science 355:950 (2017)",
-     "mins": 18,
+     "mins": 20,
      "why": "Fountain codes applied to DNA, approaching the capacity of the channel. The coding side of lesson 1.8.",
      "links": [
       {
@@ -3112,7 +3183,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: what a fountain code is; how it handles dropout and constraints on sequences; and the density achieved."
+      "focus": "Focus on: what a fountain code is; how it handles dropout and constraints on sequences; and the density achieved.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: what a fountain code is; how it handles dropout and constraints on sequences; and the density achieved."
      },
      "season": 5,
      "ep": 57
@@ -3233,7 +3305,7 @@
      "track": "depth",
      "title": "Molecular convolutional neural networks with DNA regulatory circuits",
      "source": "Xiong et al., Nature Machine Intelligence 4:625 (2022)",
-     "mins": 18,
+     "mins": 20,
      "why": "An earlier convolutional DNA network. Compare with item 5.13.",
      "links": [
       {
@@ -3249,7 +3321,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Default",
-      "focus": "Focus on: how convolution was implemented; the number of classes; and time per classification."
+      "focus": "Focus on: how convolution was implemented; the number of classes; and time per classification.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch (including data leakage, train-test splits and active learning). Use computing and machine-learning terms without defining them, and spend the time on the molecular mechanisms and the numbers. Focus on: how convolution was implemented; the number of classes; and time per classification."
      },
      "season": 5,
      "ep": 29
@@ -3356,7 +3429,7 @@
      "track": "core",
      "title": "Training of physical neural networks",
      "source": "Momeni et al., Nature 645:53 (2025)",
-     "mins": 30,
+     "mins": 60,
      "why": "The review of how people train neural networks that live in physical hardware: training in simulation, physics-aware training, equilibrium propagation, local rules and perturbation. Every method in it is a candidate for training chemistry, and none was written with chemistry in mind. That gap is an opportunity.",
      "links": [
       {
@@ -3376,7 +3449,8 @@
      "nlm": {
       "format": "Deep Dive",
       "length": "Longer",
-      "focus": "Focus on: the families of training methods for physical neural networks; what each requires of the hardware; the scales reached so far; and open problems. End with which methods could suit a slow, noisy substrate that is hard to reset."
+      "focus": "Focus on: the families of training methods for physical neural networks; what each requires of the hardware; the scales reached so far; and open problems. End with which methods could suit a slow, noisy substrate that is hard to reset.",
+      "prompt": "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport, and familiar with classical supervised learning such as random forests and boosting. Has finished course units on computing fundamentals, analog versus digital computing and the physics of computation, deep learning, building DNA binding models, and molecular computing (strand displacement, reaction networks as programs, seesaw circuits, DNA neural networks, enzymatic and cellular circuits, self-assembly and DNA storage). Treat the listener as a colleague: use computing, machine-learning and molecular-programming terms without defining them, and spend the time on the argument, the numbers and the open problems. Focus on: the families of training methods for physical neural networks; what each requires of the hardware; the scales reached so far; and open problems. End with which methods could suit a slow, noisy substrate that is hard to reset."
      },
      "season": 6,
      "ep": 3

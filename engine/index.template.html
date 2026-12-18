@@ -103,7 +103,7 @@ footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);paddin
 <details class="how"><summary>How to use this page</summary>
 <ul>
 <li>Lessons play here. Once you follow the course feed in your podcast app (see Listen in a podcast app, above), listen there instead: it keeps playing with the phone locked.</li>
-<li>Papers: open the link, save the PDF, add it to a NotebookLM notebook, choose Deep Dive and the length shown, paste the focus prompt, and generate.</li>
+<li>Papers: open the link, save the PDF, add it to a NotebookLM notebook, choose Deep Dive and the length shown, paste the prompt from Copy prompt, and generate. Each prompt tells NotebookLM what the earlier phases covered, so it stops defining terms you already know.</li>
 <li>Items are listed in the podcast feed's order. S1 E7 is season 1, episode 7 in your podcast app; the other number is the syllabus item the audio names.</li>
 <li>Depth items are optional. Tick what you finish. Depth left lists the ones you skipped, so you can come back.</li>
 <li>Each link says how it was checked. A search link opens a search for the item until a direct link has been verified.</li>
@@ -144,7 +144,7 @@ if(!box.getAttribute("data-loaded")){box.textContent="Loading.";fetch("scripts/"
 t.split(/\n\s*\n/).forEach(function(par){par=par.trim();if(!par||par.charAt(0)==="#"){return;}if(par==="---"){box.appendChild(el("hr"));return;}if(par==="[think]"){return;}var isB=par.indexOf("[B]")===0;box.appendChild(el("p",isB?"vb":null,par.replace(/^\[[AB]\]\s*/,"")));});
 }).catch(function(e){box.textContent="The script could not load ("+e.message+").";});}});
 p.appendChild(b);p.appendChild(box);}}
-if(it.nlm){var n=el("div","nlm"),full=D.preamble+" "+it.nlm.focus,ta=el("textarea"),c=el("button","btn","Copy prompt");
+if(it.nlm){var n=el("div","nlm"),full=it.nlm.prompt,ta=el("textarea"),c=el("button","btn","Copy prompt");
 n.appendChild(el("div","nlm-h","NotebookLM · "+it.nlm.format+" · "+it.nlm.length+" length"));
 ta.readOnly=true;ta.value=full;ta.rows=7;ta.id="nlm-"+it.id.replace(".","-");ta.setAttribute("aria-label","NotebookLM focus prompt");c.type="button";
 c.addEventListener("click",function(){function ok(){c.textContent="Copied";setTimeout(function(){c.textContent="Copy prompt";},1500);}function manual(){ta.focus();ta.select();c.textContent="Select all, then copy";}

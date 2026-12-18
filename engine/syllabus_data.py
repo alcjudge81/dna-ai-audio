@@ -2,9 +2,41 @@
 # Edit this file, then run build_hub.py. Lesson briefs live in briefs_data.py.
 from urllib.parse import quote_plus
 
-NLM_PREAMBLE = ("Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, "
-                "thermodynamics and transport, new to computer science and machine learning. "
-                "Explain each computing or machine-learning term in plain words the first time it appears.")
+# NotebookLM prompt = the background for the item's phase + the item's focus. The background says what the earlier phases
+# covered, so it changes from phase to phase and stays the same within a phase (Alex, 18 Dec 2026).
+_WHO = "Audience: a chemical engineer starting a PhD in DNA computing; strong in kinetics, thermodynamics and transport"
+_ML = ", and familiar with classical supervised learning such as random forests and boosting."
+NLM_BACKGROUND = {
+ 0: _WHO + ", new to computer science and machine learning. "
+    "Explain each computing or machine-learning term in plain words the first time it appears.",
+ 2: _WHO + _ML + " Has finished a course unit on computing fundamentals: bits, logic gates and the digital abstraction; "
+    "memory and clocks; the stored-program machine, the memory hierarchy and the von Neumann bottleneck; Turing machines, "
+    "universality and tractability; Shannon information, channel capacity and error-correcting codes; and reliable computing "
+    "from unreliable parts. Use those terms without defining them. Analog computing, the physics of computation and deep "
+    "learning are still new: explain their terms in plain words the first time they appear.",
+ 3: _WHO + _ML + " Has finished course units on computing fundamentals (logic gates, the memory hierarchy and the von Neumann "
+    "bottleneck, Turing machines, information theory and error correction) and on analog versus digital computing (the "
+    "precision cost of each, signal restoration, in-memory computing on resistor crossbars, mortal computation, Landauer's "
+    "limit and reversible computing, converters). Use those terms without defining them. Deep learning is still new: explain "
+    "its terms in plain words the first time they appear.",
+ 4: _WHO + _ML + " Has finished course units on computing fundamentals, analog versus digital computing and the physics of "
+    "computation, and deep learning (layers as matrix multiplications, backpropagation, optimisers and training practice, "
+    "convolutions, attention and transformers, embeddings and foundation models, training compute, low-precision and binary "
+    "networks, learning rules without backpropagation). Use standard computing and deep-learning terms without defining "
+    "them; define only terms beyond those, briefly.",
+ 5: _WHO + _ML + " Has finished course units on computing fundamentals, analog versus digital computing and the physics of "
+    "computation, deep learning, and building and evaluating sequence-to-function models of DNA binding in PyTorch "
+    "(including data leakage, train-test splits and active learning). Use computing and machine-learning terms without "
+    "defining them, and spend the time on the molecular mechanisms and the numbers.",
+ 6: _WHO + _ML + " Has finished course units on computing fundamentals, analog versus digital computing and the physics of "
+    "computation, deep learning, building DNA binding models, and molecular computing (strand displacement, reaction "
+    "networks as programs, seesaw circuits, DNA neural networks, enzymatic and cellular circuits, self-assembly and DNA "
+    "storage). Treat the listener as a colleague: use computing, machine-learning and molecular-programming terms without "
+    "defining them, and spend the time on the argument, the numbers and the open problems.",
+}
+NLM_BACKGROUND[1] = NLM_BACKGROUND[0]
+# NotebookLM Deep Dive lengths (Alex, 18 Dec 2026): Default is about 20 minutes, Longer about 60.
+NLM_MINS = {"Default": 20, "Longer": 60}
 
 APPLE_MLG = "https://podcasts.apple.com/podcast/id1204521130"
 APPLE_MOLPIGS = "https://podcasts.apple.com/gb/podcast/the-molpigs-podcast/id1555947480"
@@ -28,12 +60,15 @@ def review(id, n, mins, topics):
     return {"id": id, "kind": "review", "track": "core", "title": f"Phase {n} review", "mins": mins, "pairs": None,
             "sum": f"The phase's closing questions that no later lesson answers ({topics}), then a few from earlier phases "
                    "and the phase goal. Answer each out loud in the pause, then hear the answer. Depth-lesson questions come last."}
-def ext(id, kind, title, source, mins, why, links, track="core", pairs=None, pick=False, note=None):
-    return {"id": id, "kind": kind, "track": track, "title": title, "source": source, "mins": mins,
-            "why": why, "links": links, "pairs": pairs, "pick": pick, "note": note}
+def ext(id, kind, title, source, mins, why, links, track="core", pairs=None, pick=False, note=None, nlm=None):
+    # nlm=(length, focus) for an item to be heard as a NotebookLM Deep Dive; mins then follows the Deep Dive length.
+    d = {"id": id, "kind": kind, "track": track, "title": title, "source": source, "mins": mins,
+         "why": why, "links": links, "pairs": pairs, "pick": pick, "note": note}
+    if nlm: d.update(mins=NLM_MINS[nlm[0]], nlm={"format": "Deep Dive", "length": nlm[0], "focus": nlm[1]})
+    return d
 def paper(id, cite, title, why, focus, links, length="Default", track="core", pairs=None, pick=False, note=None):
     return {"id": id, "kind": "paper", "track": track, "title": title, "source": cite,
-            "mins": 30 if length == "Longer" else 18, "why": why, "links": links, "pairs": pairs, "pick": pick,
+            "mins": NLM_MINS[length], "why": why, "links": links, "pairs": pairs, "pick": pick,
             "note": note, "nlm": {"format": "Deep Dive", "length": length, "focus": focus}}
 def lab(id, title, mins, sum, track="core"):
     # Each lab is a folder in the repository: PROMPT.md to paste into Claude Code, starter.ipynb, reference.ipynb.
@@ -227,7 +262,7 @@ PHASES = [
    ext("4.4", "article", "A Recipe for Training Neural Networks", "Andrej Karpathy, blog post, April 2019", 15,
        "The practitioner's checklist that lesson 4.3 builds on. Its two premises are that training is a leaky abstraction and that it fails silently. Make it a NotebookLM Deep Dive.",
        [web("Blog post", "https://karpathy.github.io/2019/04/25/recipe/", "indexed")],
-       note="NotebookLM: Deep Dive, Default length. Focus prompt: walk through the recipe step by step, giving the reason for each step and the bug it catches."),
+       nlm=("Default", "Focus on: walking through the recipe step by step, giving the reason for each step and the bug it catches.")),
    lesson("4.5", "PyTorch by ear: the anatomy of a training script", 14, "Tensors, datasets, modules, the optimiser and the five-line loop, so that code Claude writes reads like sentences."),
    lesson("4.6", "Sequence-to-function models for nucleic acids", 15, "Physics-based baselines, learned models, and the choices of encoding, architecture and label that separate them."),
    paper("4.7", "Buterez, Scientific Reports 11:20517 (2021)", "Scaling up DNA digital data storage by efficiently predicting DNA hybridisation using deep learning",
@@ -488,3 +523,8 @@ PHASES = [
    review("6.9", 6, 12, "sizing the problem, the seven routes, the interface and the clock, and open problems; this one also reviews the whole course"),
   ]},
 ]
+
+# The full prompt for each NotebookLM item: its phase's background, then its focus (the hub's Copy prompt and the feed notes).
+for _ph in PHASES:
+    for _it in _ph["items"]:
+        if _it.get("nlm"): _it["nlm"]["prompt"] = NLM_BACKGROUND[_ph["n"]] + " " + _it["nlm"]["focus"]

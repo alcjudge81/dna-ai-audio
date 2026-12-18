@@ -77,7 +77,7 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    NotebookLM setting. Render them; `build_feed.py` already puts links in the episode notes.
    DONE 1 December 2026: all 93 lead-ins written, including the four depth items added under item 6 and all 93 rendered on 1 December 2026 (feed: 143 episodes). Each is voice A only and uses only the
    facts in the item's syllabus entry; papers end with the NotebookLM length and point to the hub's Copy prompt button.
-   1 Dec 2026, at Alex's request so the feed alone covers the course: each paper's NotebookLM prompt (the same preamble plus
+   1 Dec 2026, at Alex's request so the feed alone covers the course: each paper's NotebookLM prompt (the same background plus
    focus as the hub's Copy prompt button) is now in its episode notes, and the seven desk labs (4.9 to 4.13, 4.15, 6.6) have
    spoken lead-ins of 100 to 120 words from their syllabus entry and `PROMPT.md`: what you build, how long, the question to
    answer at the end, and to paste the prompt file into Claude Code (4.9 also gives the one-time setup). Rendered on
@@ -162,6 +162,18 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
   order, not syllabus order, and each row shows its podcast number (S1 E7) beside the syllabus id. Both builders take the
   order from `engine/listening.py`, so they cannot drift; change the order there only. `data/syllabus.json` and
   `briefs.md` keep syllabus order. A phase heading's goal and counts are unchanged.
+- NotebookLM prompts (18 December 2026, Alex): each prompt is the background for its item's phase (`NLM_BACKGROUND` in
+  `engine/syllabus_data.py`) followed by the item's focus, built once into `nlm.prompt`, which the hub's Copy prompt button
+  and the feed notes both use. The background says what earlier phases covered and stops NotebookLM defining those terms
+  (after Phase 1: gates, Turing machines, the von Neumann bottleneck; after Phase 2: Landauer's limit and the rest of the
+  physics of computation; and so on), so it changes from phase to phase and stays fixed within one. Phases 0 and 1 keep the
+  original "new to computer science" wording. Every background also says Alex knows classical supervised learning (random
+  forests, boosting), as brief 3.1 assumes. When a phase's lessons change what they cover, update its background.
+  Item 4.4 (Karpathy's recipe, an article heard as a Deep Dive) now has a prompt too, through `ext(..., nlm=(length, focus))`.
+- Time estimates for NotebookLM items (18 December 2026, Alex): a Deep Dive at Default length is about 20 minutes and at
+  Longer length about 60 (`NLM_MINS`); papers and 4.4 take their minutes from it, so hub totals follow. No character limit
+  for the NotebookLM focus box is documented on Google's help page (checked 18 Dec); the longest prompt is about 1,030
+  characters.
 - Every external link must be verified before it goes in the syllabus; record how in the link's `check` field, and pass the
   check date as `on` (for example `"25 Nov"`) when it is not 16 November. `doi()` means the DOI came from PubMed; for a DOI
   opened directly, use `web("Publisher page (DOI)", url, "opened", date)`.

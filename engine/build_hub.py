@@ -1,7 +1,7 @@
 """Build site/index.html (the hub), data/syllabus.json and briefs.md from the syllabus and whatever scripts and audio exist."""
 import json, os, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-from syllabus_data import PHASES, NLM_PREAMBLE
+from syllabus_data import PHASES, NLM_BACKGROUND
 from briefs_data import BRIEFS, STYLE
 from listening import episodes
 stats = {"lessons": 0, "scripts": 0, "audio": 0}
@@ -22,7 +22,7 @@ PODCAST = {"page": {"label": "Podcast page", "url": f"{BASE}/", "check": "opened
 # The hub lists items in the feed's listening order (engine/listening.py), with the same season and episode numbers;
 # data/syllabus.json keeps syllabus order.
 ordered = [dict(ph, items=items) for ph, items in episodes(PHASES, ROOT)]
-data = {"updated": datetime.date.today().isoformat(), "preamble": NLM_PREAMBLE, "podcast": PODCAST, "phases": PHASES}
+data = {"updated": datetime.date.today().isoformat(), "nlm_background": NLM_BACKGROUND, "podcast": PODCAST, "phases": PHASES}
 json.dump(data, open(f"{ROOT}/data/syllabus.json", "w"), indent=1, ensure_ascii=False)
 tpl = open(f"{HERE}/index.template.html", encoding="utf-8").read()
 hub = dict(data, phases=ordered)
