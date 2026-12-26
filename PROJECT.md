@@ -18,6 +18,7 @@ nothing about Alex's own unpublished research ideas goes in it.
 | `labs/<id>/` | Desk labs: `PROMPT.md` (paste into Claude Code), `starter.ipynb`, `reference.ipynb`. Generated from `labs/_src/`. |
 | `labs/dnalab.py` | The finished pieces of desk labs 1 and 2 (pair generation, free energies, encodings, the network, the training loop) that later labs import. `labs/_work/` is git-ignored: data, models and Alex's own notes and memo stay there. |
 | `engine/listening.py` | The one listening order (`listening_order`, `episodes`) that both the feed and the hub use, with season and episode numbers. |
+| `engine/build_obsidian.py` | Builds or updates Alex's Obsidian notes for the course (lesson, item, phase and paper notes) in a vault on Alex's computer. Alex's own notes never go in this repository. |
 | `engine/*.py` | `tts_lib.py`, `listening.py`, `render_queue.py`, `build_hub.py`, `hub_batches.py`, `build_feed.py`, `split_bundle.py`, `make_cover.py`, `smoke.py`, `build_labs.py`. |
 
 Feed address: `https://alcjudge81.github.io/dna-ai-audio/feed.xml` (Apple Podcasts: Library, the three-dot menu, Follow a Show by URL).
@@ -145,6 +146,19 @@ Since then: all 50 lesson scripts are written (30 November 2026). Lead-ins (item
    Re-render: DONE 4 Dec. All 50 lessons, the six reviews and the 9 lead-ins (65 episodes); feed 156 episodes, 586 min.
    Hub republished 4 Dec (113 files). One artifact publish takes at most 64 MB, so the files went in four publishes of under
    58 MB each: the page with every script and the first audio files, then the rest of the audio; files left out are kept.
+
+## Obsidian notes (26 December 2026)
+
+Alex keeps notes in an Obsidian vault meant for the whole PhD, with the course as one folder in it (Alex, 26 Dec).
+`python3 engine/build_obsidian.py --vault "<vault folder>"` writes `DNA computing course/` (Course map, one note per phase,
+one note per lesson, review, lab, podcast, video, audiobook and article, in phase folders) and `Papers/` (one note per paper,
+named author and year, linked to the lessons it goes with), plus `Start here.md` and an empty `Ideas/` once. Each note has
+an audio player for its episode, its links and NotebookLM prompt, and for lessons the three-sentence recap and closing
+questions taken from the script. Rerun it after any syllabus or script change: it rewrites only the part between the
+`%% course:start` and `%% course:end %%` markers and its own frontmatter keys, finds notes by their `course-id` property
+wherever Alex has moved or renamed them, adds new items, and never deletes anything. `--dry-run` shows what would change.
+The script uses only the standard library. The first build is in project files as `obsidian/PhD vault.zip`. Zotero stays
+manual: Alex adds each paper by hand when downloading it for NotebookLM, so no Zotero import file is built.
 
 ## Rules
 
